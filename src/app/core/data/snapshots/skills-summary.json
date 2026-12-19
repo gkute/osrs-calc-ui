@@ -1,0 +1,365 @@
+{
+  "agility": {
+    "methodCount": 23,
+    "categories": [
+      "Course",
+      "Hallowed Sepulchre",
+      "Rooftop"
+    ],
+    "minLevel": 1,
+    "maxLevel": 92,
+    "membersCount": 22,
+    "freeCount": 1,
+    "quests": [
+      "Song of the Elves",
+      "Sins of the Father"
+    ],
+    "outfitName": null
+  },
+  "construction": {
+    "methodCount": 24,
+    "categories": [
+      "Mahogany",
+      "Oak",
+      "Plank",
+      "Special",
+      "Teak"
+    ],
+    "minLevel": 1,
+    "maxLevel": 85,
+    "membersCount": 24,
+    "freeCount": 0,
+    "quests": [
+      "Dragon Slayer II"
+    ],
+    "outfitName": null
+  },
+  "cooking": {
+    "methodCount": 110,
+    "categories": [
+      "Bread",
+      "Cake",
+      "Dairy",
+      "Hot Drink",
+      "Kebab",
+      "Meat / Fish",
+      "Pie",
+      "Pizza",
+      "Stew",
+      "Vegetable",
+      "Wine"
+    ],
+    "minLevel": 1,
+    "maxLevel": 95,
+    "membersCount": 84,
+    "freeCount": 26,
+    "quests": [],
+    "outfitName": null
+  },
+  "crafting": {
+    "methodCount": 100,
+    "categories": [
+      "Battlestaff",
+      "Dragonhide",
+      "Gem",
+      "Glass",
+      "Gold Jewellery",
+      "Leather",
+      "Pottery",
+      "Silver Jewellery",
+      "Snakeskin",
+      "Spinning"
+    ],
+    "minLevel": 1,
+    "maxLevel": 98,
+    "membersCount": 52,
+    "freeCount": 48,
+    "quests": [],
+    "outfitName": null
+  },
+  "farming": {
+    "methodCount": 72,
+    "categories": [
+      "Allotment",
+      "Bush",
+      "Compost",
+      "Crystal",
+      "Flower",
+      "Fruit Tree",
+      "Hardwood",
+      "Herb",
+      "Hop",
+      "Mushroom",
+      "Special",
+      "Tree"
+    ],
+    "minLevel": 1,
+    "maxLevel": 92,
+    "membersCount": 0,
+    "freeCount": 72,
+    "quests": [
+      "Priest in Peril",
+      "Bone Voyage",
+      "My Arm's Big Adventure",
+      "Making Friends with My Arm",
+      "Mourning's End Part I",
+      "Song of the Elves",
+      "Children of the Sun",
+      "The Ribbiting Tale of a Lily Pad Labour Dispute"
+    ],
+    "outfitName": null
+  },
+  "firemaking": {
+    "methodCount": 22,
+    "categories": [
+      "Log",
+      "Pyre Log"
+    ],
+    "minLevel": 1,
+    "maxLevel": 95,
+    "membersCount": 17,
+    "freeCount": 5,
+    "quests": [],
+    "outfitName": "Pyromancer"
+  },
+  "fishing": {
+    "methodCount": 40,
+    "categories": [
+      "Aerial",
+      "Bait",
+      "Barbarian",
+      "Big Net",
+      "Cage",
+      "Camdozaal",
+      "Drift Net",
+      "Harpoon",
+      "Karambwan",
+      "Lure",
+      "Net",
+      "Special",
+      "Tempoross"
+    ],
+    "minLevel": 1,
+    "maxLevel": 91,
+    "membersCount": 26,
+    "freeCount": 14,
+    "quests": [
+      "Below Ice Mountain",
+      "Swan Song",
+      "Tai Bwo Wannai Trio"
+    ],
+    "outfitName": "Angler"
+  },
+  "fletching": {
+    "methodCount": 112,
+    "categories": [
+      "Arrow",
+      "Ballista",
+      "Battlestaff",
+      "Blowpipe",
+      "Bolt",
+      "Crossbow",
+      "Dart",
+      "Javelin",
+      "Ogre Arrow",
+      "Shield",
+      "Strung Bow",
+      "Unstrung Bow"
+    ],
+    "minLevel": 1,
+    "maxLevel": 95,
+    "membersCount": 85,
+    "freeCount": 27,
+    "quests": [
+      "The Tourist Trap",
+      "Big Chompy Bird Hunting",
+      "Zogre Flesh Eaters",
+      "Monkey Madness I",
+      "Monkey Madness II"
+    ],
+    "outfitName": null
+  },
+  "herblore": {
+    "methodCount": 101,
+    "categories": [
+      "Clean Herb",
+      "Potion",
+      "Tar",
+      "Unfinished Potion"
+    ],
+    "minLevel": 3,
+    "maxLevel": 98,
+    "membersCount": 0,
+    "freeCount": 101,
+    "quests": [],
+    "outfitName": null
+  },
+  "hunter": {
+    "methodCount": 59,
+    "categories": [
+      "Bird Snare",
+      "Birdhouse",
+      "Box Trap",
+      "Butterfly",
+      "Deadfall",
+      "Falconry",
+      "Impling",
+      "Net Trap",
+      "Pitfall",
+      "Special",
+      "Tracking"
+    ],
+    "minLevel": 1,
+    "maxLevel": 89,
+    "membersCount": 59,
+    "freeCount": 0,
+    "quests": [
+      "Eagles' Peak",
+      "Song of the Elves",
+      "Bone Voyage"
+    ],
+    "outfitName": null
+  },
+  "magic": {
+    "methodCount": 72,
+    "categories": [
+      "Alchemy",
+      "Ancient Combat",
+      "Enchant",
+      "Enchant Bolt",
+      "Lunar",
+      "Standard Combat",
+      "Teleport",
+      "Utility"
+    ],
+    "minLevel": 1,
+    "maxLevel": 95,
+    "membersCount": 43,
+    "freeCount": 29,
+    "quests": [
+      "Desert Treasure I",
+      "Lunar Diplomacy",
+      "Dream Mentor"
+    ],
+    "outfitName": null
+  },
+  "mining": {
+    "methodCount": 41,
+    "categories": [
+      "Essence",
+      "Gem",
+      "Ore",
+      "Sandstone & Granite",
+      "Special"
+    ],
+    "minLevel": 1,
+    "maxLevel": 92,
+    "membersCount": 27,
+    "freeCount": 14,
+    "quests": [
+      "Lunar Diplomacy",
+      "Perilous Moons"
+    ],
+    "outfitName": "Prospector"
+  },
+  "prayer": {
+    "methodCount": 48,
+    "categories": [
+      "Ashes",
+      "Bones",
+      "Ensouled Head"
+    ],
+    "minLevel": 1,
+    "maxLevel": 93,
+    "membersCount": 43,
+    "freeCount": 5,
+    "quests": [],
+    "outfitName": null
+  },
+  "runecrafting": {
+    "methodCount": 35,
+    "categories": [
+      "Combo Rune",
+      "Minigame",
+      "Rune",
+      "Special",
+      "Tiara"
+    ],
+    "minLevel": 1,
+    "maxLevel": 95,
+    "membersCount": 21,
+    "freeCount": 14,
+    "quests": [
+      "Dragon Slayer II",
+      "Sins of the Father"
+    ],
+    "outfitName": null
+  },
+  "sailing": {
+    "methodCount": 59,
+    "categories": [
+      "Courier Task",
+      "Salvaging",
+      "Salvaging + Sorting"
+    ],
+    "minLevel": 1,
+    "maxLevel": 87,
+    "membersCount": 0,
+    "freeCount": 59,
+    "quests": [],
+    "outfitName": null
+  },
+  "smithing": {
+    "methodCount": 184,
+    "categories": [
+      "Adamant",
+      "Bronze",
+      "Gold",
+      "Iron",
+      "Mithril",
+      "Rune",
+      "Smelting",
+      "Steel"
+    ],
+    "minLevel": 1,
+    "maxLevel": 99,
+    "membersCount": 73,
+    "freeCount": 111,
+    "quests": [
+      "Legends' Quest"
+    ],
+    "outfitName": "Goldsmith Gauntlets"
+  },
+  "thieving": {
+    "methodCount": 44,
+    "categories": [
+      "Chest",
+      "Other",
+      "Pickpocket",
+      "Stall"
+    ],
+    "minLevel": 1,
+    "maxLevel": 91,
+    "membersCount": 32,
+    "freeCount": 12,
+    "quests": [
+      "The Feud",
+      "Song of the Elves"
+    ],
+    "outfitName": null
+  },
+  "woodcutting": {
+    "methodCount": 16,
+    "categories": [
+      "Sailing",
+      "Special",
+      "Tree"
+    ],
+    "minLevel": 1,
+    "maxLevel": 90,
+    "membersCount": 11,
+    "freeCount": 5,
+    "quests": [],
+    "outfitName": "Lumberjack"
+  }
+}

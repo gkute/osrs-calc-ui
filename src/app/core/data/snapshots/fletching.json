@@ -1,0 +1,2243 @@
+{
+  "skill": "fletching",
+  "actions": [
+    {
+      "name": "Arrow shaft (×15)",
+      "category": "Arrow",
+      "levelRequired": 1,
+      "experience": 5,
+      "members": false,
+      "notes": "Knife + Logs; yields 15",
+      "itemId": 52,
+      "ingredients": [
+        {
+          "name": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 52
+    },
+    {
+      "name": "Headless arrow (×15)",
+      "category": "Arrow",
+      "levelRequired": 1,
+      "experience": 15,
+      "members": false,
+      "notes": "Arrow shaft + Feather; yields 15",
+      "itemId": 53,
+      "ingredients": [
+        {
+          "name": "Arrow shaft",
+          "itemId": 52,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 53
+    },
+    {
+      "name": "Bronze arrow (×15)",
+      "category": "Arrow",
+      "levelRequired": 1,
+      "experience": 19.5,
+      "members": false,
+      "itemId": 882,
+      "ingredients": [
+        {
+          "name": "Headless arrow",
+          "itemId": 53,
+          "quantity": 1
+        },
+        {
+          "name": "Bronze arrowtips",
+          "itemId": 39,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 882
+    },
+    {
+      "name": "Iron arrow (×15)",
+      "category": "Arrow",
+      "levelRequired": 15,
+      "experience": 37.5,
+      "members": false,
+      "itemId": 884,
+      "ingredients": [
+        {
+          "name": "Headless arrow",
+          "itemId": 53,
+          "quantity": 1
+        },
+        {
+          "name": "Iron arrowtips",
+          "itemId": 40,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 884
+    },
+    {
+      "name": "Steel arrow (×15)",
+      "category": "Arrow",
+      "levelRequired": 30,
+      "experience": 75,
+      "members": false,
+      "itemId": 886,
+      "ingredients": [
+        {
+          "name": "Headless arrow",
+          "itemId": 53,
+          "quantity": 1
+        },
+        {
+          "name": "Steel arrowtips",
+          "itemId": 41,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 886
+    },
+    {
+      "name": "Mithril arrow (×15)",
+      "category": "Arrow",
+      "levelRequired": 45,
+      "experience": 112.5,
+      "members": false,
+      "itemId": 888,
+      "ingredients": [
+        {
+          "name": "Headless arrow",
+          "itemId": 53,
+          "quantity": 1
+        },
+        {
+          "name": "Mithril arrowtips",
+          "itemId": 42,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 888
+    },
+    {
+      "name": "Broad arrow (×15)",
+      "category": "Arrow",
+      "levelRequired": 52,
+      "experience": 150,
+      "members": true,
+      "notes": "Requires broader fletching unlock",
+      "itemId": 4160,
+      "ingredients": [
+        {
+          "name": "Headless arrow",
+          "itemId": 53,
+          "quantity": 1
+        },
+        {
+          "name": "Broad arrowheads",
+          "itemId": 4158,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4160
+    },
+    {
+      "name": "Adamant arrow (×15)",
+      "category": "Arrow",
+      "levelRequired": 60,
+      "experience": 150,
+      "members": false,
+      "itemId": 890,
+      "ingredients": [
+        {
+          "name": "Headless arrow",
+          "itemId": 53,
+          "quantity": 1
+        },
+        {
+          "name": "Adamant arrowtips",
+          "itemId": 43,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 890
+    },
+    {
+      "name": "Rune arrow (×15)",
+      "category": "Arrow",
+      "levelRequired": 75,
+      "experience": 187.5,
+      "members": false,
+      "itemId": 892,
+      "ingredients": [
+        {
+          "name": "Headless arrow",
+          "itemId": 53,
+          "quantity": 1
+        },
+        {
+          "name": "Rune arrowtips",
+          "itemId": 44,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 892
+    },
+    {
+      "name": "Amethyst arrow (×15)",
+      "category": "Arrow",
+      "levelRequired": 82,
+      "experience": 202.5,
+      "members": true,
+      "itemId": 21326,
+      "ingredients": [
+        {
+          "name": "Headless arrow",
+          "itemId": 53,
+          "quantity": 1
+        },
+        {
+          "name": "Amethyst arrowtips",
+          "itemId": 21350,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 21326
+    },
+    {
+      "name": "Dragon arrow (×15)",
+      "category": "Arrow",
+      "levelRequired": 90,
+      "experience": 225,
+      "members": true,
+      "itemId": 11212,
+      "ingredients": [
+        {
+          "name": "Headless arrow",
+          "itemId": 53,
+          "quantity": 1
+        },
+        {
+          "name": "Dragon arrowtips",
+          "itemId": 11237,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 11212
+    },
+    {
+      "name": "Ogre arrow shaft (×4 avg)",
+      "category": "Ogre Arrow",
+      "levelRequired": 5,
+      "experience": 6.4,
+      "members": true,
+      "notes": "Achey logs; avg 4 per log",
+      "itemId": 2865,
+      "questRequirement": "Big Chompy Bird Hunting",
+      "ingredients": [
+        {
+          "name": "Achey tree logs",
+          "itemId": 2862,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2865
+    },
+    {
+      "name": "Flighted ogre arrow",
+      "category": "Ogre Arrow",
+      "levelRequired": 5,
+      "experience": 0.9,
+      "members": true,
+      "itemId": 2866,
+      "questRequirement": "Big Chompy Bird Hunting",
+      "ingredients": [
+        {
+          "name": "Ogre arrow shaft",
+          "itemId": 2865,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 4
+        }
+      ],
+      "outputItemId": 2866
+    },
+    {
+      "name": "Ogre arrow",
+      "category": "Ogre Arrow",
+      "levelRequired": 5,
+      "experience": 1,
+      "members": true,
+      "itemId": 2867,
+      "questRequirement": "Big Chompy Bird Hunting",
+      "ingredients": [
+        {
+          "name": "Flighted ogre arrow",
+          "itemId": 2866,
+          "quantity": 1
+        },
+        {
+          "name": "Wolfbone arrowtips",
+          "itemId": 2861,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2867
+    },
+    {
+      "name": "Bronze brutal",
+      "category": "Ogre Arrow",
+      "levelRequired": 7,
+      "experience": 1.4,
+      "members": true,
+      "itemId": 4773,
+      "questRequirement": "Zogre Flesh Eaters",
+      "ingredients": [
+        {
+          "name": "Flighted ogre arrow",
+          "itemId": 2866,
+          "quantity": 1
+        },
+        {
+          "name": "Bronze nails",
+          "itemId": 4819,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4773
+    },
+    {
+      "name": "Iron brutal",
+      "category": "Ogre Arrow",
+      "levelRequired": 18,
+      "experience": 2.6,
+      "members": true,
+      "itemId": 4778,
+      "questRequirement": "Zogre Flesh Eaters",
+      "ingredients": [
+        {
+          "name": "Flighted ogre arrow",
+          "itemId": 2866,
+          "quantity": 1
+        },
+        {
+          "name": "Iron nails",
+          "itemId": 4820,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4778
+    },
+    {
+      "name": "Steel brutal",
+      "category": "Ogre Arrow",
+      "levelRequired": 33,
+      "experience": 5.1,
+      "members": true,
+      "itemId": 4783,
+      "questRequirement": "Zogre Flesh Eaters",
+      "ingredients": [
+        {
+          "name": "Flighted ogre arrow",
+          "itemId": 2866,
+          "quantity": 1
+        },
+        {
+          "name": "Steel nails",
+          "itemId": 1539,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4783
+    },
+    {
+      "name": "Black brutal",
+      "category": "Ogre Arrow",
+      "levelRequired": 38,
+      "experience": 6.5,
+      "members": true,
+      "itemId": 4788,
+      "questRequirement": "Zogre Flesh Eaters",
+      "ingredients": [
+        {
+          "name": "Flighted ogre arrow",
+          "itemId": 2866,
+          "quantity": 1
+        },
+        {
+          "name": "Black nails",
+          "itemId": 4821,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4788
+    },
+    {
+      "name": "Mithril brutal",
+      "category": "Ogre Arrow",
+      "levelRequired": 49,
+      "experience": 7.5,
+      "members": true,
+      "itemId": 4793,
+      "questRequirement": "Zogre Flesh Eaters",
+      "ingredients": [
+        {
+          "name": "Flighted ogre arrow",
+          "itemId": 2866,
+          "quantity": 1
+        },
+        {
+          "name": "Mithril nails",
+          "itemId": 4822,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4793
+    },
+    {
+      "name": "Adamant brutal",
+      "category": "Ogre Arrow",
+      "levelRequired": 62,
+      "experience": 10.2,
+      "members": true,
+      "itemId": 4798,
+      "questRequirement": "Zogre Flesh Eaters",
+      "ingredients": [
+        {
+          "name": "Flighted ogre arrow",
+          "itemId": 2866,
+          "quantity": 1
+        },
+        {
+          "name": "Adamantite nails",
+          "itemId": 4823,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4798
+    },
+    {
+      "name": "Rune brutal",
+      "category": "Ogre Arrow",
+      "levelRequired": 77,
+      "experience": 12.5,
+      "members": true,
+      "itemId": 4803,
+      "questRequirement": "Zogre Flesh Eaters",
+      "ingredients": [
+        {
+          "name": "Flighted ogre arrow",
+          "itemId": 2866,
+          "quantity": 1
+        },
+        {
+          "name": "Rune nails",
+          "itemId": 4824,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4803
+    },
+    {
+      "name": "Bronze dart (×10)",
+      "category": "Dart",
+      "levelRequired": 10,
+      "experience": 18,
+      "members": false,
+      "itemId": 806,
+      "questRequirement": "The Tourist Trap",
+      "ingredients": [
+        {
+          "name": "Bronze dart tip",
+          "itemId": 819,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 806
+    },
+    {
+      "name": "Iron dart (×10)",
+      "category": "Dart",
+      "levelRequired": 22,
+      "experience": 38,
+      "members": false,
+      "itemId": 807,
+      "questRequirement": "The Tourist Trap",
+      "ingredients": [
+        {
+          "name": "Iron dart tip",
+          "itemId": 820,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 807
+    },
+    {
+      "name": "Steel dart (×10)",
+      "category": "Dart",
+      "levelRequired": 37,
+      "experience": 75,
+      "members": false,
+      "itemId": 808,
+      "questRequirement": "The Tourist Trap",
+      "ingredients": [
+        {
+          "name": "Steel dart tip",
+          "itemId": 821,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 808
+    },
+    {
+      "name": "Mithril dart (×10)",
+      "category": "Dart",
+      "levelRequired": 52,
+      "experience": 112,
+      "members": false,
+      "itemId": 809,
+      "questRequirement": "The Tourist Trap",
+      "ingredients": [
+        {
+          "name": "Mithril dart tip",
+          "itemId": 822,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 809
+    },
+    {
+      "name": "Adamant dart (×10)",
+      "category": "Dart",
+      "levelRequired": 67,
+      "experience": 150,
+      "members": false,
+      "itemId": 810,
+      "questRequirement": "The Tourist Trap",
+      "ingredients": [
+        {
+          "name": "Adamant dart tip",
+          "itemId": 823,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 810
+    },
+    {
+      "name": "Rune dart (×10)",
+      "category": "Dart",
+      "levelRequired": 81,
+      "experience": 188,
+      "members": false,
+      "itemId": 811,
+      "questRequirement": "The Tourist Trap",
+      "ingredients": [
+        {
+          "name": "Rune dart tip",
+          "itemId": 824,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 811
+    },
+    {
+      "name": "Amethyst dart (×10)",
+      "category": "Dart",
+      "levelRequired": 90,
+      "experience": 210,
+      "members": true,
+      "itemId": 25849,
+      "questRequirement": "The Tourist Trap",
+      "ingredients": [
+        {
+          "name": "Amethyst dart tip",
+          "itemId": 25853,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 25849
+    },
+    {
+      "name": "Dragon dart (×10)",
+      "category": "Dart",
+      "levelRequired": 95,
+      "experience": 250,
+      "members": true,
+      "itemId": 11230,
+      "questRequirement": "The Tourist Trap",
+      "ingredients": [
+        {
+          "name": "Dragon dart tip",
+          "itemId": 11232,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 11230
+    },
+    {
+      "name": "Shortbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 5,
+      "experience": 5,
+      "members": false,
+      "itemId": 50,
+      "ingredients": [
+        {
+          "name": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 50
+    },
+    {
+      "name": "Longbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 10,
+      "experience": 10,
+      "members": false,
+      "itemId": 48,
+      "ingredients": [
+        {
+          "name": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 48
+    },
+    {
+      "name": "Oak shortbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 20,
+      "experience": 16.5,
+      "members": true,
+      "itemId": 54,
+      "ingredients": [
+        {
+          "name": "Oak logs",
+          "itemId": 1521,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 54
+    },
+    {
+      "name": "Oak longbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 25,
+      "experience": 25,
+      "members": true,
+      "itemId": 56,
+      "ingredients": [
+        {
+          "name": "Oak logs",
+          "itemId": 1521,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 56
+    },
+    {
+      "name": "Unstrung comp bow",
+      "category": "Unstrung Bow",
+      "levelRequired": 30,
+      "experience": 45,
+      "members": true,
+      "notes": "Achey logs + Wolf bones",
+      "itemId": 4825,
+      "questRequirement": "Zogre Flesh Eaters",
+      "ingredients": [
+        {
+          "name": "Achey tree logs",
+          "itemId": 2862,
+          "quantity": 1
+        },
+        {
+          "name": "Wolf bones",
+          "itemId": 2859,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4825
+    },
+    {
+      "name": "Willow shortbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 35,
+      "experience": 33.3,
+      "members": true,
+      "itemId": 60,
+      "ingredients": [
+        {
+          "name": "Willow logs",
+          "itemId": 1519,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 60
+    },
+    {
+      "name": "Willow longbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 40,
+      "experience": 41.5,
+      "members": true,
+      "itemId": 58,
+      "ingredients": [
+        {
+          "name": "Willow logs",
+          "itemId": 1519,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 58
+    },
+    {
+      "name": "Maple shortbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 50,
+      "experience": 50,
+      "members": true,
+      "itemId": 64,
+      "ingredients": [
+        {
+          "name": "Maple logs",
+          "itemId": 1517,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 64
+    },
+    {
+      "name": "Maple longbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 55,
+      "experience": 58.3,
+      "members": true,
+      "itemId": 62,
+      "ingredients": [
+        {
+          "name": "Maple logs",
+          "itemId": 1517,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 62
+    },
+    {
+      "name": "Yew shortbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 65,
+      "experience": 67.5,
+      "members": true,
+      "itemId": 68,
+      "ingredients": [
+        {
+          "name": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 68
+    },
+    {
+      "name": "Yew longbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 70,
+      "experience": 75,
+      "members": true,
+      "itemId": 66,
+      "ingredients": [
+        {
+          "name": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 66
+    },
+    {
+      "name": "Magic shortbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 80,
+      "experience": 83.3,
+      "members": true,
+      "itemId": 72,
+      "ingredients": [
+        {
+          "name": "Magic logs",
+          "itemId": 1513,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 72
+    },
+    {
+      "name": "Magic longbow (u)",
+      "category": "Unstrung Bow",
+      "levelRequired": 85,
+      "experience": 91.5,
+      "members": true,
+      "itemId": 70,
+      "ingredients": [
+        {
+          "name": "Magic logs",
+          "itemId": 1513,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 70
+    },
+    {
+      "name": "Shortbow",
+      "category": "Strung Bow",
+      "levelRequired": 5,
+      "experience": 5,
+      "members": false,
+      "itemId": 841,
+      "ingredients": [
+        {
+          "name": "Shortbow (u)",
+          "itemId": 50,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 841
+    },
+    {
+      "name": "Longbow",
+      "category": "Strung Bow",
+      "levelRequired": 10,
+      "experience": 10,
+      "members": false,
+      "itemId": 839,
+      "ingredients": [
+        {
+          "name": "Longbow (u)",
+          "itemId": 48,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 839
+    },
+    {
+      "name": "Oak shortbow",
+      "category": "Strung Bow",
+      "levelRequired": 20,
+      "experience": 16.5,
+      "members": true,
+      "itemId": 843,
+      "ingredients": [
+        {
+          "name": "Oak shortbow (u)",
+          "itemId": 54,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 843
+    },
+    {
+      "name": "Oak longbow",
+      "category": "Strung Bow",
+      "levelRequired": 25,
+      "experience": 25,
+      "members": true,
+      "itemId": 845,
+      "ingredients": [
+        {
+          "name": "Oak longbow (u)",
+          "itemId": 56,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 845
+    },
+    {
+      "name": "Comp ogre bow",
+      "category": "Strung Bow",
+      "levelRequired": 30,
+      "experience": 45,
+      "members": true,
+      "itemId": 4827,
+      "questRequirement": "Zogre Flesh Eaters",
+      "ingredients": [
+        {
+          "name": "Unstrung comp bow",
+          "itemId": 4825,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4827
+    },
+    {
+      "name": "Willow shortbow",
+      "category": "Strung Bow",
+      "levelRequired": 35,
+      "experience": 33.2,
+      "members": true,
+      "itemId": 849,
+      "ingredients": [
+        {
+          "name": "Willow shortbow (u)",
+          "itemId": 60,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 849
+    },
+    {
+      "name": "Willow longbow",
+      "category": "Strung Bow",
+      "levelRequired": 40,
+      "experience": 41.5,
+      "members": true,
+      "itemId": 847,
+      "ingredients": [
+        {
+          "name": "Willow longbow (u)",
+          "itemId": 58,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 847
+    },
+    {
+      "name": "Maple shortbow",
+      "category": "Strung Bow",
+      "levelRequired": 50,
+      "experience": 50,
+      "members": true,
+      "itemId": 853,
+      "ingredients": [
+        {
+          "name": "Maple shortbow (u)",
+          "itemId": 64,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 853
+    },
+    {
+      "name": "Maple longbow",
+      "category": "Strung Bow",
+      "levelRequired": 55,
+      "experience": 58.2,
+      "members": true,
+      "itemId": 851,
+      "ingredients": [
+        {
+          "name": "Maple longbow (u)",
+          "itemId": 62,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 851
+    },
+    {
+      "name": "Yew shortbow",
+      "category": "Strung Bow",
+      "levelRequired": 65,
+      "experience": 67.5,
+      "members": true,
+      "itemId": 857,
+      "ingredients": [
+        {
+          "name": "Yew shortbow (u)",
+          "itemId": 68,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 857
+    },
+    {
+      "name": "Yew longbow",
+      "category": "Strung Bow",
+      "levelRequired": 70,
+      "experience": 75,
+      "members": true,
+      "itemId": 855,
+      "ingredients": [
+        {
+          "name": "Yew longbow (u)",
+          "itemId": 66,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 855
+    },
+    {
+      "name": "Magic shortbow",
+      "category": "Strung Bow",
+      "levelRequired": 80,
+      "experience": 83.2,
+      "members": true,
+      "itemId": 861,
+      "ingredients": [
+        {
+          "name": "Magic shortbow (u)",
+          "itemId": 72,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 861
+    },
+    {
+      "name": "Magic longbow",
+      "category": "Strung Bow",
+      "levelRequired": 85,
+      "experience": 91.5,
+      "members": true,
+      "itemId": 859,
+      "ingredients": [
+        {
+          "name": "Magic longbow (u)",
+          "itemId": 70,
+          "quantity": 1
+        },
+        {
+          "name": "Bow string",
+          "itemId": 1777,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 859
+    },
+    {
+      "name": "Wooden stock",
+      "category": "Crossbow",
+      "levelRequired": 9,
+      "experience": 6,
+      "members": false,
+      "itemId": 9440,
+      "ingredients": [
+        {
+          "name": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9440
+    },
+    {
+      "name": "Oak stock",
+      "category": "Crossbow",
+      "levelRequired": 24,
+      "experience": 16,
+      "members": true,
+      "itemId": 9442,
+      "ingredients": [
+        {
+          "name": "Oak logs",
+          "itemId": 1521,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9442
+    },
+    {
+      "name": "Willow stock",
+      "category": "Crossbow",
+      "levelRequired": 39,
+      "experience": 22,
+      "members": true,
+      "itemId": 9444,
+      "ingredients": [
+        {
+          "name": "Willow logs",
+          "itemId": 1519,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9444
+    },
+    {
+      "name": "Teak stock",
+      "category": "Crossbow",
+      "levelRequired": 46,
+      "experience": 27,
+      "members": true,
+      "itemId": 9446,
+      "ingredients": [
+        {
+          "name": "Teak logs",
+          "itemId": 6333,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9446
+    },
+    {
+      "name": "Maple stock",
+      "category": "Crossbow",
+      "levelRequired": 54,
+      "experience": 32,
+      "members": true,
+      "itemId": 9448,
+      "ingredients": [
+        {
+          "name": "Maple logs",
+          "itemId": 1517,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9448
+    },
+    {
+      "name": "Mahogany stock",
+      "category": "Crossbow",
+      "levelRequired": 61,
+      "experience": 41,
+      "members": true,
+      "itemId": 9450,
+      "ingredients": [
+        {
+          "name": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9450
+    },
+    {
+      "name": "Yew stock",
+      "category": "Crossbow",
+      "levelRequired": 69,
+      "experience": 50,
+      "members": true,
+      "itemId": 9452,
+      "ingredients": [
+        {
+          "name": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9452
+    },
+    {
+      "name": "Magic stock",
+      "category": "Crossbow",
+      "levelRequired": 78,
+      "experience": 70,
+      "members": true,
+      "itemId": 21952,
+      "ingredients": [
+        {
+          "name": "Magic logs",
+          "itemId": 1513,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 21952
+    },
+    {
+      "name": "Bronze crossbow (u)",
+      "category": "Crossbow",
+      "levelRequired": 9,
+      "experience": 12,
+      "members": false,
+      "itemId": 9454,
+      "ingredients": [
+        {
+          "name": "Wooden stock",
+          "itemId": 9440,
+          "quantity": 1
+        },
+        {
+          "name": "Bronze limbs",
+          "itemId": 9420,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9454
+    },
+    {
+      "name": "Blurite crossbow (u)",
+      "category": "Crossbow",
+      "levelRequired": 24,
+      "experience": 32,
+      "members": true,
+      "itemId": 9456,
+      "ingredients": [
+        {
+          "name": "Oak stock",
+          "itemId": 9442,
+          "quantity": 1
+        },
+        {
+          "name": "Blurite limbs",
+          "itemId": 9422,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9456
+    },
+    {
+      "name": "Iron crossbow (u)",
+      "category": "Crossbow",
+      "levelRequired": 39,
+      "experience": 44,
+      "members": true,
+      "itemId": 9457,
+      "ingredients": [
+        {
+          "name": "Willow stock",
+          "itemId": 9444,
+          "quantity": 1
+        },
+        {
+          "name": "Iron limbs",
+          "itemId": 9423,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9457
+    },
+    {
+      "name": "Steel crossbow (u)",
+      "category": "Crossbow",
+      "levelRequired": 46,
+      "experience": 54,
+      "members": true,
+      "itemId": 9459,
+      "ingredients": [
+        {
+          "name": "Teak stock",
+          "itemId": 9446,
+          "quantity": 1
+        },
+        {
+          "name": "Steel limbs",
+          "itemId": 9425,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9459
+    },
+    {
+      "name": "Mithril crossbow (u)",
+      "category": "Crossbow",
+      "levelRequired": 54,
+      "experience": 64,
+      "members": true,
+      "itemId": 9461,
+      "ingredients": [
+        {
+          "name": "Maple stock",
+          "itemId": 9448,
+          "quantity": 1
+        },
+        {
+          "name": "Mithril limbs",
+          "itemId": 9427,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9461
+    },
+    {
+      "name": "Adamant crossbow (u)",
+      "category": "Crossbow",
+      "levelRequired": 61,
+      "experience": 82,
+      "members": true,
+      "itemId": 9463,
+      "ingredients": [
+        {
+          "name": "Mahogany stock",
+          "itemId": 9450,
+          "quantity": 1
+        },
+        {
+          "name": "Adamantite limbs",
+          "itemId": 9429,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9463
+    },
+    {
+      "name": "Runite crossbow (u)",
+      "category": "Crossbow",
+      "levelRequired": 69,
+      "experience": 100,
+      "members": true,
+      "itemId": 9465,
+      "ingredients": [
+        {
+          "name": "Yew stock",
+          "itemId": 9452,
+          "quantity": 1
+        },
+        {
+          "name": "Runite limbs",
+          "itemId": 9431,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9465
+    },
+    {
+      "name": "Dragon crossbow (u)",
+      "category": "Crossbow",
+      "levelRequired": 78,
+      "experience": 135,
+      "members": true,
+      "itemId": 21918,
+      "ingredients": [
+        {
+          "name": "Magic stock",
+          "itemId": 21952,
+          "quantity": 1
+        },
+        {
+          "name": "Dragon limbs",
+          "itemId": 21922,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 21918
+    },
+    {
+      "name": "Bronze crossbow",
+      "category": "Crossbow",
+      "levelRequired": 9,
+      "experience": 6,
+      "members": false,
+      "itemId": 9174,
+      "ingredients": [
+        {
+          "name": "Bronze crossbow (u)",
+          "itemId": 9454,
+          "quantity": 1
+        },
+        {
+          "name": "Crossbow string",
+          "itemId": 9438,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9174
+    },
+    {
+      "name": "Blurite crossbow",
+      "category": "Crossbow",
+      "levelRequired": 24,
+      "experience": 16,
+      "members": true,
+      "itemId": 9176,
+      "ingredients": [
+        {
+          "name": "Blurite crossbow (u)",
+          "itemId": 9456,
+          "quantity": 1
+        },
+        {
+          "name": "Crossbow string",
+          "itemId": 9438,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9176
+    },
+    {
+      "name": "Iron crossbow",
+      "category": "Crossbow",
+      "levelRequired": 39,
+      "experience": 22,
+      "members": true,
+      "itemId": 9177,
+      "ingredients": [
+        {
+          "name": "Iron crossbow (u)",
+          "itemId": 9457,
+          "quantity": 1
+        },
+        {
+          "name": "Crossbow string",
+          "itemId": 9438,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9177
+    },
+    {
+      "name": "Steel crossbow",
+      "category": "Crossbow",
+      "levelRequired": 46,
+      "experience": 27,
+      "members": true,
+      "itemId": 9179,
+      "ingredients": [
+        {
+          "name": "Steel crossbow (u)",
+          "itemId": 9459,
+          "quantity": 1
+        },
+        {
+          "name": "Crossbow string",
+          "itemId": 9438,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9179
+    },
+    {
+      "name": "Mithril crossbow",
+      "category": "Crossbow",
+      "levelRequired": 54,
+      "experience": 32,
+      "members": true,
+      "itemId": 9181,
+      "ingredients": [
+        {
+          "name": "Mithril crossbow (u)",
+          "itemId": 9461,
+          "quantity": 1
+        },
+        {
+          "name": "Crossbow string",
+          "itemId": 9438,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9181
+    },
+    {
+      "name": "Adamant crossbow",
+      "category": "Crossbow",
+      "levelRequired": 61,
+      "experience": 41,
+      "members": true,
+      "itemId": 9183,
+      "ingredients": [
+        {
+          "name": "Adamant crossbow (u)",
+          "itemId": 9463,
+          "quantity": 1
+        },
+        {
+          "name": "Crossbow string",
+          "itemId": 9438,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9183
+    },
+    {
+      "name": "Rune crossbow",
+      "category": "Crossbow",
+      "levelRequired": 69,
+      "experience": 50,
+      "members": true,
+      "itemId": 9185,
+      "ingredients": [
+        {
+          "name": "Runite crossbow (u)",
+          "itemId": 9465,
+          "quantity": 1
+        },
+        {
+          "name": "Crossbow string",
+          "itemId": 9438,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9185
+    },
+    {
+      "name": "Dragon crossbow",
+      "category": "Crossbow",
+      "levelRequired": 78,
+      "experience": 70,
+      "members": true,
+      "itemId": 21902,
+      "ingredients": [
+        {
+          "name": "Dragon crossbow (u)",
+          "itemId": 21918,
+          "quantity": 1
+        },
+        {
+          "name": "Crossbow string",
+          "itemId": 9438,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 21902
+    },
+    {
+      "name": "Bronze bolts (×10)",
+      "category": "Bolt",
+      "levelRequired": 9,
+      "experience": 5,
+      "members": false,
+      "itemId": 877,
+      "ingredients": [
+        {
+          "name": "Bronze bolts (unf)",
+          "itemId": 9375,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 877
+    },
+    {
+      "name": "Blurite bolts (×10)",
+      "category": "Bolt",
+      "levelRequired": 24,
+      "experience": 10,
+      "members": true,
+      "itemId": 9139,
+      "ingredients": [
+        {
+          "name": "Blurite bolts (unf)",
+          "itemId": 9376,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9139
+    },
+    {
+      "name": "Iron bolts (×10)",
+      "category": "Bolt",
+      "levelRequired": 39,
+      "experience": 15,
+      "members": false,
+      "itemId": 9140,
+      "ingredients": [
+        {
+          "name": "Iron bolts (unf)",
+          "itemId": 9377,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9140
+    },
+    {
+      "name": "Silver bolts (×10)",
+      "category": "Bolt",
+      "levelRequired": 43,
+      "experience": 25,
+      "members": true,
+      "itemId": 9145,
+      "ingredients": [
+        {
+          "name": "Silver bolts (unf)",
+          "itemId": 9382,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9145
+    },
+    {
+      "name": "Steel bolts (×10)",
+      "category": "Bolt",
+      "levelRequired": 46,
+      "experience": 35,
+      "members": false,
+      "itemId": 9141,
+      "ingredients": [
+        {
+          "name": "Steel bolts (unf)",
+          "itemId": 9378,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9141
+    },
+    {
+      "name": "Mithril bolts (×10)",
+      "category": "Bolt",
+      "levelRequired": 54,
+      "experience": 50,
+      "members": false,
+      "itemId": 9142,
+      "ingredients": [
+        {
+          "name": "Mithril bolts (unf)",
+          "itemId": 9379,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9142
+    },
+    {
+      "name": "Broad bolts (×10)",
+      "category": "Bolt",
+      "levelRequired": 55,
+      "experience": 30,
+      "members": true,
+      "notes": "Requires broader fletching unlock",
+      "itemId": 11875,
+      "ingredients": [
+        {
+          "name": "Unfinished broad bolts",
+          "itemId": 11876,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 11875
+    },
+    {
+      "name": "Adamant bolts (×10)",
+      "category": "Bolt",
+      "levelRequired": 61,
+      "experience": 70,
+      "members": false,
+      "itemId": 9143,
+      "ingredients": [
+        {
+          "name": "Adamant bolts (unf)",
+          "itemId": 9380,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9143
+    },
+    {
+      "name": "Rune bolts (×10)",
+      "category": "Bolt",
+      "levelRequired": 69,
+      "experience": 100,
+      "members": false,
+      "itemId": 9144,
+      "ingredients": [
+        {
+          "name": "Runite bolts (unf)",
+          "itemId": 9381,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9144
+    },
+    {
+      "name": "Dragon bolts (×10)",
+      "category": "Bolt",
+      "levelRequired": 84,
+      "experience": 120,
+      "members": true,
+      "itemId": 21905,
+      "ingredients": [
+        {
+          "name": "Dragon bolts (unf)",
+          "itemId": 21930,
+          "quantity": 1
+        },
+        {
+          "name": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 21905
+    },
+    {
+      "name": "Oak shield",
+      "category": "Shield",
+      "levelRequired": 27,
+      "experience": 50,
+      "members": true,
+      "itemId": 22251,
+      "ingredients": [
+        {
+          "name": "Oak logs",
+          "itemId": 1521,
+          "quantity": 2
+        }
+      ],
+      "outputItemId": 22251
+    },
+    {
+      "name": "Willow shield",
+      "category": "Shield",
+      "levelRequired": 42,
+      "experience": 83,
+      "members": true,
+      "itemId": 22254,
+      "ingredients": [
+        {
+          "name": "Willow logs",
+          "itemId": 1519,
+          "quantity": 2
+        }
+      ],
+      "outputItemId": 22254
+    },
+    {
+      "name": "Maple shield",
+      "category": "Shield",
+      "levelRequired": 57,
+      "experience": 116.5,
+      "members": true,
+      "itemId": 22257,
+      "ingredients": [
+        {
+          "name": "Maple logs",
+          "itemId": 1517,
+          "quantity": 2
+        }
+      ],
+      "outputItemId": 22257
+    },
+    {
+      "name": "Yew shield",
+      "category": "Shield",
+      "levelRequired": 72,
+      "experience": 150,
+      "members": true,
+      "itemId": 22260,
+      "ingredients": [
+        {
+          "name": "Yew logs",
+          "itemId": 1515,
+          "quantity": 2
+        }
+      ],
+      "outputItemId": 22260
+    },
+    {
+      "name": "Magic shield",
+      "category": "Shield",
+      "levelRequired": 87,
+      "experience": 183,
+      "members": true,
+      "itemId": 22263,
+      "ingredients": [
+        {
+          "name": "Magic logs",
+          "itemId": 1513,
+          "quantity": 2
+        }
+      ],
+      "outputItemId": 22263
+    },
+    {
+      "name": "Redwood shield",
+      "category": "Shield",
+      "levelRequired": 92,
+      "experience": 216,
+      "members": true,
+      "itemId": 22266,
+      "ingredients": [
+        {
+          "name": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 2
+        }
+      ],
+      "outputItemId": 22266
+    },
+    {
+      "name": "Incomplete light ballista",
+      "category": "Ballista",
+      "levelRequired": 47,
+      "experience": 15,
+      "members": true,
+      "itemId": 19586,
+      "questRequirement": "Monkey Madness I",
+      "ingredients": [
+        {
+          "name": "Light frame",
+          "itemId": 19572,
+          "quantity": 1
+        },
+        {
+          "name": "Ballista limbs",
+          "itemId": 19592,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19586
+    },
+    {
+      "name": "Unstrung light ballista",
+      "category": "Ballista",
+      "levelRequired": 47,
+      "experience": 15,
+      "members": true,
+      "itemId": 19589,
+      "questRequirement": "Monkey Madness I",
+      "ingredients": [
+        {
+          "name": "Incomplete light ballista",
+          "itemId": 19586,
+          "quantity": 1
+        },
+        {
+          "name": "Ballista spring",
+          "itemId": 19601,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19589
+    },
+    {
+      "name": "Light ballista",
+      "category": "Ballista",
+      "levelRequired": 47,
+      "experience": 300,
+      "members": true,
+      "itemId": 19478,
+      "questRequirement": "Monkey Madness I",
+      "ingredients": [
+        {
+          "name": "Unstrung light ballista",
+          "itemId": 19589,
+          "quantity": 1
+        },
+        {
+          "name": "Monkey tail",
+          "itemId": 19610,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19478
+    },
+    {
+      "name": "Incomplete heavy ballista",
+      "category": "Ballista",
+      "levelRequired": 72,
+      "experience": 30,
+      "members": true,
+      "itemId": 19592,
+      "questRequirement": "Monkey Madness II",
+      "ingredients": [
+        {
+          "name": "Heavy frame",
+          "itemId": 19571,
+          "quantity": 1
+        },
+        {
+          "name": "Ballista limbs",
+          "itemId": 19598,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19592
+    },
+    {
+      "name": "Unstrung heavy ballista",
+      "category": "Ballista",
+      "levelRequired": 72,
+      "experience": 30,
+      "members": true,
+      "itemId": 19595,
+      "questRequirement": "Monkey Madness II",
+      "ingredients": [
+        {
+          "name": "Incomplete heavy ballista",
+          "itemId": 19592,
+          "quantity": 1
+        },
+        {
+          "name": "Ballista spring",
+          "itemId": 19601,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19595
+    },
+    {
+      "name": "Heavy ballista",
+      "category": "Ballista",
+      "levelRequired": 72,
+      "experience": 600,
+      "members": true,
+      "itemId": 19481,
+      "questRequirement": "Monkey Madness II",
+      "ingredients": [
+        {
+          "name": "Unstrung heavy ballista",
+          "itemId": 19595,
+          "quantity": 1
+        },
+        {
+          "name": "Monkey tail",
+          "itemId": 19610,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19481
+    },
+    {
+      "name": "Toxic blowpipe",
+      "category": "Blowpipe",
+      "levelRequired": 78,
+      "experience": 120,
+      "members": true,
+      "notes": "Chisel + Tanzanite fang",
+      "itemId": 12924,
+      "ingredients": [
+        {
+          "name": "Tanzanite fang",
+          "itemId": 12922,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 12924
+    },
+    {
+      "name": "Battlestaff",
+      "category": "Battlestaff",
+      "levelRequired": 40,
+      "experience": 80,
+      "members": true,
+      "itemId": 1391,
+      "ingredients": [
+        {
+          "name": "Celastrus bark",
+          "itemId": 22783,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1391
+    },
+    {
+      "name": "Javelin shaft (×15)",
+      "category": "Javelin",
+      "levelRequired": 3,
+      "experience": 15,
+      "members": true,
+      "itemId": 19584,
+      "ingredients": [
+        {
+          "name": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19584
+    },
+    {
+      "name": "Bronze javelin (×15)",
+      "category": "Javelin",
+      "levelRequired": 3,
+      "experience": 15,
+      "members": true,
+      "itemId": 825,
+      "ingredients": [
+        {
+          "name": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 1
+        },
+        {
+          "name": "Bronze javelin tips",
+          "itemId": 19570,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 825
+    },
+    {
+      "name": "Iron javelin (×15)",
+      "category": "Javelin",
+      "levelRequired": 17,
+      "experience": 30,
+      "members": true,
+      "itemId": 826,
+      "ingredients": [
+        {
+          "name": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 1
+        },
+        {
+          "name": "Iron javelin tips",
+          "itemId": 19572,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 826
+    },
+    {
+      "name": "Steel javelin (×15)",
+      "category": "Javelin",
+      "levelRequired": 32,
+      "experience": 75,
+      "members": true,
+      "itemId": 827,
+      "ingredients": [
+        {
+          "name": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 1
+        },
+        {
+          "name": "Steel javelin tips",
+          "itemId": 19574,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 827
+    },
+    {
+      "name": "Mithril javelin (×15)",
+      "category": "Javelin",
+      "levelRequired": 47,
+      "experience": 112.5,
+      "members": true,
+      "itemId": 828,
+      "ingredients": [
+        {
+          "name": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 1
+        },
+        {
+          "name": "Mithril javelin tips",
+          "itemId": 19576,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 828
+    },
+    {
+      "name": "Adamant javelin (×15)",
+      "category": "Javelin",
+      "levelRequired": 62,
+      "experience": 150,
+      "members": true,
+      "itemId": 829,
+      "ingredients": [
+        {
+          "name": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 1
+        },
+        {
+          "name": "Adamant javelin tips",
+          "itemId": 19578,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 829
+    },
+    {
+      "name": "Rune javelin (×15)",
+      "category": "Javelin",
+      "levelRequired": 77,
+      "experience": 186,
+      "members": true,
+      "itemId": 830,
+      "ingredients": [
+        {
+          "name": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 1
+        },
+        {
+          "name": "Rune javelin tips",
+          "itemId": 19580,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 830
+    },
+    {
+      "name": "Amethyst javelin (×15)",
+      "category": "Javelin",
+      "levelRequired": 84,
+      "experience": 202.5,
+      "members": true,
+      "itemId": 21318,
+      "ingredients": [
+        {
+          "name": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 1
+        },
+        {
+          "name": "Amethyst javelin tips",
+          "itemId": 21352,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 21318
+    },
+    {
+      "name": "Dragon javelin (×15)",
+      "category": "Javelin",
+      "levelRequired": 92,
+      "experience": 225,
+      "members": true,
+      "itemId": 19484,
+      "ingredients": [
+        {
+          "name": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 1
+        },
+        {
+          "name": "Dragon javelin tips",
+          "itemId": 19582,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19484
+    }
+  ],
+  "quests": [
+    "The Tourist Trap",
+    "Big Chompy Bird Hunting",
+    "Zogre Flesh Eaters",
+    "Monkey Madness I",
+    "Monkey Madness II"
+  ],
+  "outfit": null
+}

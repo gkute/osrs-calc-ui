@@ -70,3 +70,12 @@ export interface PrayerBonus {
   multiplier: number;
   description: string;
 }
+
+export interface SkillSnapshot {
+  skill: string;
+  actions: SkillAction[];
+  quests: string[];
+  outfit: OutfitDefinition | null;
+  farmingPatches?: FarmingPatches;
+  prayerBonuses?: PrayerBonus[];
+}

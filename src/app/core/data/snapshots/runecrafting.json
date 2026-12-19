@@ -1,0 +1,332 @@
+{
+  "skill": "runecrafting",
+  "actions": [
+    {
+      "name": "Air rune",
+      "category": "Rune",
+      "levelRequired": 1,
+      "experience": 5,
+      "members": false,
+      "itemId": 556,
+      "multipleRuneLevel": 11
+    },
+    {
+      "name": "Mind rune",
+      "category": "Rune",
+      "levelRequired": 2,
+      "experience": 5.5,
+      "members": false,
+      "itemId": 558,
+      "multipleRuneLevel": 14
+    },
+    {
+      "name": "Water rune",
+      "category": "Rune",
+      "levelRequired": 5,
+      "experience": 6,
+      "members": false,
+      "itemId": 555,
+      "multipleRuneLevel": 19
+    },
+    {
+      "name": "Earth rune",
+      "category": "Rune",
+      "levelRequired": 9,
+      "experience": 6.5,
+      "members": false,
+      "itemId": 557,
+      "multipleRuneLevel": 26
+    },
+    {
+      "name": "Fire rune",
+      "category": "Rune",
+      "levelRequired": 14,
+      "experience": 7,
+      "members": false,
+      "itemId": 554,
+      "multipleRuneLevel": 35
+    },
+    {
+      "name": "Body rune",
+      "category": "Rune",
+      "levelRequired": 20,
+      "experience": 7.5,
+      "members": false,
+      "itemId": 559,
+      "multipleRuneLevel": 46
+    },
+    {
+      "name": "Cosmic rune",
+      "category": "Rune",
+      "levelRequired": 27,
+      "experience": 8,
+      "members": true,
+      "itemId": 564,
+      "multipleRuneLevel": 59
+    },
+    {
+      "name": "Chaos rune",
+      "category": "Rune",
+      "levelRequired": 35,
+      "experience": 8.5,
+      "members": false,
+      "itemId": 562,
+      "multipleRuneLevel": 74
+    },
+    {
+      "name": "Astral rune",
+      "category": "Rune",
+      "levelRequired": 40,
+      "experience": 8.7,
+      "members": true,
+      "notes": "Lunar Isle; Lunar Diplomacy",
+      "itemId": 9075,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Nature rune",
+      "category": "Rune",
+      "levelRequired": 44,
+      "experience": 9,
+      "members": true,
+      "itemId": 561,
+      "multipleRuneLevel": 91
+    },
+    {
+      "name": "Law rune",
+      "category": "Rune",
+      "levelRequired": 54,
+      "experience": 9.5,
+      "members": true,
+      "itemId": 563,
+      "multipleRuneLevel": 95
+    },
+    {
+      "name": "Death rune",
+      "category": "Rune",
+      "levelRequired": 65,
+      "experience": 10,
+      "members": true,
+      "itemId": 560,
+      "multipleRuneLevel": 99
+    },
+    {
+      "name": "Wrath rune",
+      "category": "Rune",
+      "levelRequired": 95,
+      "experience": 8,
+      "members": true,
+      "itemId": 21880,
+      "questRequirement": "Dragon Slayer II",
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Blood rune",
+      "category": "Rune",
+      "levelRequired": 77,
+      "experience": 23.8,
+      "members": true,
+      "notes": "True Blood Altar or Arceuus method",
+      "itemId": 565,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Soul rune",
+      "category": "Rune",
+      "levelRequired": 90,
+      "experience": 29.7,
+      "members": true,
+      "notes": "True Soul Altar",
+      "itemId": 566,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Sunfire rune",
+      "category": "Rune",
+      "levelRequired": 33,
+      "experience": 7,
+      "members": true,
+      "notes": "Sunfire altar in the Fortis Colosseum",
+      "itemId": 29314,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Mist rune",
+      "category": "Combo Rune",
+      "levelRequired": 6,
+      "experience": 8,
+      "members": true,
+      "itemId": 4695,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Dust rune",
+      "category": "Combo Rune",
+      "levelRequired": 10,
+      "experience": 8.3,
+      "members": true,
+      "itemId": 4696,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Mud rune",
+      "category": "Combo Rune",
+      "levelRequired": 13,
+      "experience": 9.3,
+      "members": true,
+      "itemId": 4698,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Smoke rune",
+      "category": "Combo Rune",
+      "levelRequired": 15,
+      "experience": 8.5,
+      "members": true,
+      "itemId": 4697,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Steam rune",
+      "category": "Combo Rune",
+      "levelRequired": 19,
+      "experience": 9.3,
+      "members": true,
+      "itemId": 4694,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Lava rune",
+      "category": "Combo Rune",
+      "levelRequired": 23,
+      "experience": 10,
+      "members": true,
+      "notes": "Popular training method",
+      "itemId": 4699,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Air tiara",
+      "category": "Tiara",
+      "levelRequired": 1,
+      "experience": 25,
+      "members": false,
+      "itemId": 5527,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Mind tiara",
+      "category": "Tiara",
+      "levelRequired": 2,
+      "experience": 27.5,
+      "members": false,
+      "itemId": 5529,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Water tiara",
+      "category": "Tiara",
+      "levelRequired": 5,
+      "experience": 30,
+      "members": false,
+      "itemId": 5531,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Earth tiara",
+      "category": "Tiara",
+      "levelRequired": 9,
+      "experience": 32.5,
+      "members": false,
+      "itemId": 5535,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Fire tiara",
+      "category": "Tiara",
+      "levelRequired": 14,
+      "experience": 35,
+      "members": false,
+      "itemId": 5537,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Body tiara",
+      "category": "Tiara",
+      "levelRequired": 20,
+      "experience": 37.5,
+      "members": false,
+      "itemId": 5533,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Cosmic tiara",
+      "category": "Tiara",
+      "levelRequired": 27,
+      "experience": 40,
+      "members": true,
+      "itemId": 5539,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Chaos tiara",
+      "category": "Tiara",
+      "levelRequired": 35,
+      "experience": 42.5,
+      "members": false,
+      "itemId": 5543,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Nature tiara",
+      "category": "Tiara",
+      "levelRequired": 44,
+      "experience": 45,
+      "members": true,
+      "itemId": 5541,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Law tiara",
+      "category": "Tiara",
+      "levelRequired": 54,
+      "experience": 47.5,
+      "members": true,
+      "itemId": 5545,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Death tiara",
+      "category": "Tiara",
+      "levelRequired": 65,
+      "experience": 50,
+      "members": true,
+      "itemId": 5547,
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Guardians of the Rift (avg)",
+      "category": "Minigame",
+      "levelRequired": 27,
+      "experience": 7600,
+      "members": true,
+      "notes": "Avg XP per game; scales with level",
+      "multipleRuneLevel": 0
+    },
+    {
+      "name": "Daeyalt essence bonus",
+      "category": "Special",
+      "levelRequired": 1,
+      "experience": 0,
+      "members": true,
+      "notes": "50% more RC XP per essence; mined in Darkmeyer",
+      "questRequirement": "Sins of the Father",
+      "multipleRuneLevel": 0
+    }
+  ],
+  "quests": [
+    "Dragon Slayer II",
+    "Sins of the Father"
+  ],
+  "outfit": null
+}

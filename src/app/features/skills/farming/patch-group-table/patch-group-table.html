@@ -1,1 +1,44 @@
-<p>patch-group-table works!</p>
+<h3 class="patch-group__title">
+  {{ title() }}
+  <span class="muted-text">{{ accessible() }} of {{ total() }} patches accessible</span>
+</h3>
+<div appScrollHint>
+  <div class="table-scroll" role="region" [attr.aria-label]="title()" tabindex="0">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Location</th>
+          @if (showType()) {
+            <th scope="col">Type</th>
+          }
+          <th scope="col" class="num">Lvl req</th>
+          <th scope="col">Quest required</th>
+          <th scope="col">Other requirement</th>
+          <th scope="col">Access</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (patch of patches(); track patch.location + '|' + patch.patchType) {
+          <tr [class.row-locked]="!canUse(patch)">
+            <th scope="row">{{ patch.location }}</th>
+            @if (showType()) {
+              <td>{{ patch.patchType }}</td>
+            }
+            <td class="num">{{ patch.farmingLevelRequired }}</td>
+            <td>{{ patch.questRequired ?? '—' }}</td>
+            <td>
+              {{ patch.otherSkillName ? patch.otherSkillLevel + ' ' + patch.otherSkillName : '—' }}
+            </td>
+            <td>
+              @if (canUse(patch)) {
+                <span class="access access--yes"><app-icon name="check" /> Yes</span>
+              } @else {
+                <span class="access"><app-icon name="lock" /> No</span>
+              }
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>

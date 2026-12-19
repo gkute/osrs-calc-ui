@@ -1,0 +1,22 @@
+@if (quests().length > 0) {
+  <details class="panel" [open]="startOpen()">
+    <summary>
+      <app-icon class="panel__chevron" name="chevron-right" />
+      <span>Completed Quests</span>
+      <span class="panel__meta">{{ completedCount() }}/{{ quests().length }} completed</span>
+    </summary>
+    <div class="panel__body">
+      <p class="muted-text">{{ hint() }}</p>
+      <ul class="quest-list">
+        @for (quest of quests(); track quest) {
+          <li>
+            <label class="check-option">
+              <input type="checkbox" [checked]="isComplete(quest)" (change)="toggle(quest)" />
+              {{ quest }}
+            </label>
+          </li>
+        }
+      </ul>
+    </div>
+  </details>
+}

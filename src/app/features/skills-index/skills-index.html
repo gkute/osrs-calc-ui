@@ -1,0 +1,38 @@
+<app-breadcrumbs [items]="crumbs" />
+
+<h1>OSRS skill calculators</h1>
+<p class="lead">
+  {{ calculatorCount }} Old School RuneScape skills have a calculator here. Each one lists the
+  training methods in our data with their level requirement and XP, and works out how many actions
+  you need to reach a level or XP goal.
+</p>
+
+<ul class="card-grid">
+  @for (calculator of calculators; track calculator.slug) {
+    <li>
+      <a class="link-card" [routerLink]="['/skills', calculator.slug]">
+        <span class="link-card__title">{{ calculator.name }} calculator</span>
+        <span class="link-card__text">{{ calculator.methods }}</span>
+        <span class="link-card__text">{{ calculator.categories }}</span>
+      </a>
+    </li>
+  }
+</ul>
+
+<h2>Skills without a method list</h2>
+<div class="prose">
+  <p>
+    Our data has no training-method list for {{ othersText }}. You can still work out the XP between
+    two levels for any of them with the <a routerLink="/xp-calculator">general XP calculator</a>,
+    and the <a routerLink="/xp-table">XP table</a> lists the XP for every level.
+  </p>
+</div>
+<ul class="card-grid">
+  @for (skill of others; track skill.slug) {
+    <li>
+      <a class="link-card" routerLink="/xp-calculator" [queryParams]="{ skill: skill.slug }">
+        <span class="link-card__title">{{ skill.name }} XP calculator</span>
+      </a>
+    </li>
+  }
+</ul>

@@ -1,0 +1,53 @@
+// Emitted globally (ViewEncapsulation.None) because Google's script writes inside the <ins>.
+// Each breakpoint sets the unit size and the wrapper's min-height from the same numbers.
+.ad-slot {
+  display: block;
+  max-width: 100%;
+  margin: 32px auto;
+  overflow: hidden;
+  text-align: center;
+}
+
+.ad-slot__label {
+  display: block;
+  margin: 0 0 4px;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.ad-slot__box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100px;
+}
+
+.ad-slot__unit {
+  display: inline-block;
+  width: 320px;
+  height: 100px;
+}
+
+@media (min-width: 500px) {
+  .ad-slot__box {
+    min-height: 60px;
+  }
+
+  .ad-slot__unit {
+    width: 468px;
+    height: 60px;
+  }
+}
+
+@media (min-width: 800px) {
+  .ad-slot__box {
+    min-height: 90px;
+  }
+
+  .ad-slot__unit {
+    width: 728px;
+    height: 90px;
+  }
+}

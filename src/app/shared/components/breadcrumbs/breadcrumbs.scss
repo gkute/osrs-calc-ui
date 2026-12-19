@@ -1,0 +1,41 @@
+:host {
+  display: block;
+}
+
+.breadcrumbs {
+  font-size: 0.875rem;
+  margin: var(--space-4) 0 0;
+}
+
+.breadcrumbs__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.breadcrumbs__item {
+  margin: 0;
+  color: var(--color-text-muted);
+
+  & + &::before {
+    content: '/';
+    margin: 0 var(--space-2);
+    color: var(--color-text-muted);
+  }
+
+  a {
+    padding: var(--space-1) 0;
+  }
+}
+
+// Touch screens: a 44px tall target for each link.
+@media (pointer: coarse) {
+  .breadcrumbs__item a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}

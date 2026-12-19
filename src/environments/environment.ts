@@ -2,8 +2,10 @@ export const environment = {
   apiBaseUrl: '/api',
   version: '1.0.0',
   ads: {
-    // Replace these with real AdSense slot IDs once your account is approved
-    headerSlotId: 'XXXXXXXXXX',
-    footerSlotId: 'XXXXXXXXXX',
+    // AdSense slot IDs, one per placement. Anything that is not all digits (such as the placeholder
+    // below) renders no ad and reserves no space. Paste the numeric IDs here once the account is approved.
+    skillSlotId: 'XXXXXXXXXX',
+    homeSlotId: 'XXXXXXXXXX',
+    guideSlotId: 'XXXXXXXXXX',
   },
 };

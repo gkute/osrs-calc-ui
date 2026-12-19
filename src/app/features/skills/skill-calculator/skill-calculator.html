@@ -1,77 +1,297 @@
-<h1>
-  @if (skillIconUri()) {
-    <img [src]="skillIconUri()" class="skill-header-icon" [alt]="skill()" />
-  }
-  {{ skill() | titlecase }} Calculator
-</h1>
-
-<button class="back-btn back-btn-top" (click)="goBack()">← Back to Hiscores</button>
-
-<div class="calc-summary">
-  <div class="stat-row">
-    <label>
-      Starting Level:
-      <input type="number" min="1" [max]="maxLevel" class="inline-input"
-             [value]="currentLevel()" (change)="onCurrentLevelChange($event)" />
-      @if (isVirtualLevel(currentLevel())) {
-        <span class="virtual-badge" title="Virtual level (above 99)">✦</span>
+<div class="calc-layout">
+  <nav class="calc-rail" aria-label="All calculators">
+    <p class="calc-rail__title">Calculators</p>
+    <ul>
+      @for (link of railLinks; track link.path) {
+        <li>
+          <a
+            [routerLink]="link.path"
+            [attr.aria-current]="link.path === '/skills/' + skill() ? 'page' : null"
+            [class.is-current]="link.path === '/skills/' + skill()"
+            >{{ link.label }}</a
+          >
+        </li>
       }
-    </label>
-    <label>
-      Starting XP:
-      <input type="number" min="0" [max]="maxXp" class="inline-input xp-input"
-             [value]="currentXp()" (change)="onCurrentXpChange($event)" />
-    </label>
-    <span>Rank: <strong>{{ currentRank() > 0 ? (currentRank() | number) : 'Unranked' }}</strong></span>
-  </div>
+    </ul>
+  </nav>
 
-  <div class="target-row">
-    <label for="targetLevel">Target Level:</label>
-    <input id="targetLevel" type="number" min="1" [max]="maxLevel" class="inline-input"
-           [value]="targetLevel()" (change)="onTargetLevelChange($event)" />
-    @if (isVirtualLevel(targetLevel())) {
-      <span class="virtual-badge" title="Virtual level (above 99)">✦</span>
-    }
-    <label for="targetXp">Target XP:</label>
-    <input id="targetXp" type="number" min="0" class="inline-input xp-input"
-           [value]="targetXp()" (change)="onTargetXpChange($event)" />
-  </div>
+  <div class="calc-main">
+    <app-breadcrumbs [items]="crumbs()" />
 
-  @if (targetLevel() > currentLevel() && targetLevel() <= maxLevel) {
-    <div class="xp-summary">
-      <p>XP needed: <strong>{{ xpNeeded() | number }}</strong></p>
-      <div class="progress-track">
-        <div class="progress-fill" [style.width]="progressPercent() + '%'"></div>
+    <div class="calc-title">
+      @if (!skillIconFailed()) {
+        <span class="skill-badge" [class.skill-badge--pending]="!skillIconUri()" aria-hidden="true">
+          @if (skillIconUri()) {
+            <img [src]="skillIconUri()" class="skill-badge__icon" alt="" width="32" height="32" />
+          }
+        </span>
+      }
+      <div>
+        <h1>OSRS {{ skill() | titlecase }} Calculator</h1>
+        @if (methodsText()) {
+          <p class="calc-title__meta">{{ methodsText() }}</p>
+        }
       </div>
-      <p class="muted-text">{{ progressPercent().toFixed(1) }}% to {{ isVirtualLevel(targetLevel()) ? 'virtual level' : 'level' }} {{ targetLevel() }}</p>
     </div>
-  } @else if (currentXp() >= maxXp) {
-    <p><em>Maximum XP reached — 200,000,000!</em></p>
-  } @else if (currentLevel() >= 99) {
-    <p class="muted-text">Level 99 reached! Set a target virtual level (100–127) or XP goal above.</p>
-  }
+
+    <section class="goal-card" aria-labelledby="goal-heading">
+      <h2 id="goal-heading" class="visually-hidden">Your goal</h2>
+      <div class="goal-card__inputs">
+        <div class="field">
+          <label for="current-level">
+            Current level
+            @if (isVirtualLevel(currentLevel())) {
+              <span class="virtual-badge" title="Virtual level (above 99)"
+                ><app-icon name="sparkle"
+              /></span>
+            }
+          </label>
+          <input
+            id="current-level"
+            type="number"
+            inputmode="numeric"
+            min="1"
+            [max]="maxLevel"
+            [value]="currentLevel()"
+            (change)="onCurrentLevelChange($event)"
+          />
+        </div>
+        <div class="field">
+          <label for="current-xp">Current XP</label>
+          <input
+            id="current-xp"
+            type="number"
+            inputmode="numeric"
+            min="0"
+            [max]="maxXp"
+            [value]="currentXp()"
+            (change)="onCurrentXpChange($event)"
+          />
+        </div>
+        <div class="field">
+          <label for="targetLevel">
+            Target level
+            @if (isVirtualLevel(targetLevel())) {
+              <span class="virtual-badge" title="Virtual level (above 99)"
+                ><app-icon name="sparkle"
+              /></span>
+            }
+          </label>
+          <input
+            id="targetLevel"
+            type="number"
+            inputmode="numeric"
+            min="1"
+            [max]="maxLevel"
+            [value]="targetLevel()"
+            (change)="onTargetLevelChange($event)"
+          />
+        </div>
+        <div class="field">
+          <label for="targetXp">Target XP</label>
+          <input
+            id="targetXp"
+            type="number"
+            inputmode="numeric"
+            min="0"
+            [max]="maxXp"
+            [value]="targetXp()"
+            (change)="onTargetXpChange($event)"
+          />
+        </div>
+      </div>
+
+      <div class="goal-card__result">
+        @if (targetXp() > currentXp()) {
+          <p class="goal-card__label" aria-hidden="true">XP needed</p>
+          <p class="goal-card__figure" role="status">
+            <span class="visually-hidden">XP needed: </span>{{ xpNeeded() | number }}
+          </p>
+          <div
+            class="progress"
+            role="progressbar"
+            [attr.aria-label]="'Progress to ' + (targetXp() | number) + ' XP'"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            [attr.aria-valuenow]="progressPercent().toFixed(1)"
+          >
+            <div class="progress__fill" [style.width.%]="progressPercent()"></div>
+          </div>
+          <p class="goal-card__sub">
+            {{ progressPercent().toFixed(1) }}% of the way to {{ targetXp() | number }} XP
+            @if (currentRank() > 0) {
+              <span class="goal-card__rank">Rank {{ currentRank() | number }}</span>
+            }
+          </p>
+        } @else if (currentXp() >= maxXp) {
+          <p class="goal-card__label">Maximum XP reached</p>
+          <p class="goal-card__figure goal-card__figure--small">200,000,000</p>
+        } @else if (currentLevel() >= 99) {
+          <p class="goal-card__label">Level 99 reached</p>
+          <p class="goal-card__sub">
+            Set a target virtual level (100–127) or an XP goal to see what is left.
+          </p>
+        } @else {
+          <p class="goal-card__label">XP needed</p>
+          <p class="goal-card__sub">Set a target XP above your current XP.</p>
+        }
+      </div>
+    </section>
+
+    @switch (skill()) {
+      @case ('agility') {
+        <app-agility
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('construction') {
+        <app-construction
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('cooking') {
+        <app-cooking
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('crafting') {
+        <app-crafting
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('farming') {
+        <app-farming
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('firemaking') {
+        <app-firemaking
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('fishing') {
+        <app-fishing
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('fletching') {
+        <app-fletching
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('herblore') {
+        <app-herblore
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('hunter') {
+        <app-hunter
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('magic') {
+        <app-magic
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('mining') {
+        <app-mining
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('prayer') {
+        <app-prayer
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('runecrafting') {
+        <app-runecrafting
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('sailing') {
+        <app-sailing
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('smithing') {
+        <app-smithing
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('thieving') {
+        <app-thieving
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @case ('woodcutting') {
+        <app-woodcutting
+          [currentLevel]="currentLevel()"
+          [currentXp]="currentXp()"
+          [targetLevel]="targetLevel()"
+          [targetXp]="targetXp()"
+        />
+      }
+      @default {
+        <p class="muted-text">
+          Calculator data for {{ skill() | titlecase }} is not yet available.
+        </p>
+      }
+    }
+
+    <app-ad-slot [slot]="adSlotId" />
+
+    <app-skill-overview [slug]="skill()" />
+  </div>
 </div>
-
-@switch (skill()) {
-  @case ('agility') { <app-agility [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('construction') { <app-construction [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('cooking') { <app-cooking [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('crafting') { <app-crafting [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('farming') { <app-farming [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('firemaking') { <app-firemaking [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('fishing') { <app-fishing [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('fletching') { <app-fletching [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('herblore') { <app-herblore [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('hunter') { <app-hunter [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('magic') { <app-magic [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('mining') { <app-mining [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('prayer') { <app-prayer [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('runecrafting') { <app-runecrafting [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('sailing') { <app-sailing [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('smithing') { <app-smithing [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('thieving') { <app-thieving [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @case ('woodcutting') { <app-woodcutting [currentLevel]="currentLevel()" [currentXp]="currentXp()" [targetLevel]="targetLevel()" [targetXp]="targetXp()" /> }
-  @default { <p class="muted-text">Calculator data for {{ skill() | titlecase }} is not yet available.</p> }
-}
-
-<button class="back-btn" (click)="goBack()">← Back to Hiscores</button>

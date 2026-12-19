@@ -1,31 +1,35 @@
 @if (prayerBonuses().length > 0) {
-  <div class="collapsible-panel">
-    <div class="panel-toggle-header" (click)="showBonuses = !showBonuses">
-      <span class="chevron" [class.open]="showBonuses">›</span>
-      XP Bonus — Altar / Location
-    </div>
-    @if (showBonuses) {
-      <div class="panel-body">
+  <div class="panel-row">
+    <details class="panel" open>
+      <summary>
+        <app-icon class="panel__chevron" name="chevron-right" />
+        <span>XP Bonus: Altar / Location</span>
+      </summary>
+      <div class="panel__body">
         <p class="muted-text">Applies to Bones and Ashes. Ensouled Heads are unaffected.</p>
-        <div class="bonus-options">
-          @for (bonus of prayerBonuses(); track bonus.name) {
-            <label class="bonus-option">
-              <input
-                type="radio"
-                name="prayerBonus"
-                [value]="bonus.multiplier"
-                [checked]="selectedBonusMultiplier() === bonus.multiplier"
-                (change)="selectedBonusMultiplier.set(bonus.multiplier)"
-              />
-              <span class="bonus-name">{{ bonus.name }}</span>
-              <span class="bonus-desc muted-text">{{ bonus.description }}</span>
-            </label>
-          }
-        </div>
+        <fieldset class="bonus-fieldset">
+          <legend class="visually-hidden">Altar or location</legend>
+          <div class="bonus-options">
+            @for (bonus of prayerBonuses(); track bonus.name) {
+              <label class="check-option bonus-option">
+                <input
+                  type="radio"
+                  name="prayerBonus"
+                  [value]="bonus.multiplier"
+                  [checked]="selectedBonus() === bonus"
+                  (change)="selectBonus(bonus)"
+                />
+                <span class="bonus-name">{{ bonus.name }}</span>
+                <span class="bonus-desc muted-text">{{ bonus.description }}</span>
+              </label>
+            }
+          </div>
+        </fieldset>
       </div>
-    }
+    </details>
   </div>
 }
+
 <app-skill-actions-table
   skillName="Prayer"
   [currentLevel]="currentLevel"

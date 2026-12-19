@@ -1,0 +1,3202 @@
+{
+  "skill": "smithing",
+  "actions": [
+    {
+      "name": "Bronze bar",
+      "category": "Smelting",
+      "levelRequired": 1,
+      "experience": 6.2,
+      "members": false,
+      "notes": "50% chance with no ring of forging",
+      "itemId": 2349,
+      "outputItemId": 2349,
+      "ingredients": [
+        {
+          "name": "Tin ore",
+          "itemId": 438,
+          "quantity": 1
+        },
+        {
+          "name": "Copper ore",
+          "itemId": 436,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron bar",
+      "category": "Smelting",
+      "levelRequired": 15,
+      "experience": 12.5,
+      "members": false,
+      "notes": "50% success without ring of forging",
+      "itemId": 2351,
+      "outputItemId": 2351,
+      "ingredients": [
+        {
+          "name": "Iron ore",
+          "itemId": 440,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Silver bar",
+      "category": "Smelting",
+      "levelRequired": 20,
+      "experience": 13.7,
+      "members": false,
+      "itemId": 2355,
+      "outputItemId": 2355,
+      "ingredients": [
+        {
+          "name": "Silver ore",
+          "itemId": 442,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel bar",
+      "category": "Smelting",
+      "levelRequired": 30,
+      "experience": 17.5,
+      "members": false,
+      "itemId": 2353,
+      "outputItemId": 2353,
+      "ingredients": [
+        {
+          "name": "Iron ore",
+          "itemId": 440,
+          "quantity": 1
+        },
+        {
+          "name": "Coal",
+          "itemId": 453,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Gold bar",
+      "category": "Smelting",
+      "levelRequired": 40,
+      "experience": 22.5,
+      "members": false,
+      "notes": "56.2 XP with goldsmith gauntlets",
+      "itemId": 2357,
+      "outputItemId": 2357,
+      "ingredients": [
+        {
+          "name": "Gold ore",
+          "itemId": 444,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril bar",
+      "category": "Smelting",
+      "levelRequired": 50,
+      "experience": 30,
+      "members": false,
+      "itemId": 2359,
+      "outputItemId": 2359,
+      "ingredients": [
+        {
+          "name": "Mithril ore",
+          "itemId": 447,
+          "quantity": 1
+        },
+        {
+          "name": "Coal",
+          "itemId": 453,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "name": "Adamantite bar",
+      "category": "Smelting",
+      "levelRequired": 70,
+      "experience": 37.5,
+      "members": false,
+      "itemId": 2361,
+      "outputItemId": 2361,
+      "ingredients": [
+        {
+          "name": "Adamantite ore",
+          "itemId": 449,
+          "quantity": 1
+        },
+        {
+          "name": "Coal",
+          "itemId": 453,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "name": "Runite bar",
+      "category": "Smelting",
+      "levelRequired": 85,
+      "experience": 50,
+      "members": false,
+      "itemId": 2363,
+      "outputItemId": 2363,
+      "ingredients": [
+        {
+          "name": "Runite ore",
+          "itemId": 451,
+          "quantity": 1
+        },
+        {
+          "name": "Coal",
+          "itemId": 453,
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "name": "Bronze dagger",
+      "category": "Bronze",
+      "levelRequired": 1,
+      "experience": 12.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1205,
+      "outputItemId": 1205,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze axe",
+      "category": "Bronze",
+      "levelRequired": 1,
+      "experience": 12.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1351,
+      "outputItemId": 1351,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze mace",
+      "category": "Bronze",
+      "levelRequired": 2,
+      "experience": 12.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1422,
+      "outputItemId": 1422,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze med helm",
+      "category": "Bronze",
+      "levelRequired": 3,
+      "experience": 12.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1139,
+      "outputItemId": 1139,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze bolts (unf) ×10",
+      "category": "Bronze",
+      "levelRequired": 3,
+      "experience": 12.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9375,
+      "outputItemId": 9375,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze sword",
+      "category": "Bronze",
+      "levelRequired": 4,
+      "experience": 12.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1277,
+      "outputItemId": 1277,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze dart tip ×10",
+      "category": "Bronze",
+      "levelRequired": 4,
+      "experience": 12.5,
+      "members": true,
+      "notes": "1 bar; requires The Tourist Trap",
+      "itemId": 819,
+      "outputItemId": 819,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze wire",
+      "category": "Bronze",
+      "levelRequired": 4,
+      "experience": 12.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 1641,
+      "outputItemId": 1641,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze nails ×15",
+      "category": "Bronze",
+      "levelRequired": 4,
+      "experience": 12.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 4819,
+      "outputItemId": 4819,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze scimitar",
+      "category": "Bronze",
+      "levelRequired": 5,
+      "experience": 25,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1321,
+      "outputItemId": 1321,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Bronze spear",
+      "category": "Bronze",
+      "levelRequired": 5,
+      "experience": 25,
+      "members": true,
+      "notes": "1 bar + 1 log; requires Barbarian Training",
+      "itemId": 1237,
+      "outputItemId": 1237,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        },
+        {
+          "name": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze hasta",
+      "category": "Bronze",
+      "levelRequired": 5,
+      "experience": 25,
+      "members": true,
+      "notes": "1 bar + 1 log; requires Barbarian Training",
+      "itemId": 11367,
+      "outputItemId": 11367,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        },
+        {
+          "name": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze arrowtips ×15",
+      "category": "Bronze",
+      "levelRequired": 5,
+      "experience": 12.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 39,
+      "outputItemId": 39,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze cannonball ×4",
+      "category": "Bronze",
+      "levelRequired": 5,
+      "experience": 9,
+      "members": true,
+      "notes": "1 bar; requires ammo mould",
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze limbs",
+      "category": "Bronze",
+      "levelRequired": 6,
+      "experience": 12.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9420,
+      "outputItemId": 9420,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze longsword",
+      "category": "Bronze",
+      "levelRequired": 6,
+      "experience": 25,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1291,
+      "outputItemId": 1291,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Bronze javelin tips ×5",
+      "category": "Bronze",
+      "levelRequired": 6,
+      "experience": 12.5,
+      "members": true,
+      "notes": "1 bar",
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze full helm",
+      "category": "Bronze",
+      "levelRequired": 7,
+      "experience": 25,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1155,
+      "outputItemId": 1155,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Bronze knife ×5",
+      "category": "Bronze",
+      "levelRequired": 7,
+      "experience": 12.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 864,
+      "outputItemId": 864,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bronze sq shield",
+      "category": "Bronze",
+      "levelRequired": 8,
+      "experience": 25,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1173,
+      "outputItemId": 1173,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Bronze warhammer",
+      "category": "Bronze",
+      "levelRequired": 9,
+      "experience": 37.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1337,
+      "outputItemId": 1337,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Bronze battleaxe",
+      "category": "Bronze",
+      "levelRequired": 10,
+      "experience": 37.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1375,
+      "outputItemId": 1375,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Bronze chainbody",
+      "category": "Bronze",
+      "levelRequired": 11,
+      "experience": 37.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1103,
+      "outputItemId": 1103,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Bronze kiteshield",
+      "category": "Bronze",
+      "levelRequired": 12,
+      "experience": 37.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1189,
+      "outputItemId": 1189,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Bronze claws",
+      "category": "Bronze",
+      "levelRequired": 13,
+      "experience": 25,
+      "members": true,
+      "notes": "2 bars; requires Death Plateau",
+      "itemId": 3095,
+      "outputItemId": 3095,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Bronze 2h sword",
+      "category": "Bronze",
+      "levelRequired": 14,
+      "experience": 37.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1307,
+      "outputItemId": 1307,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Bronze platelegs",
+      "category": "Bronze",
+      "levelRequired": 16,
+      "experience": 37.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1075,
+      "outputItemId": 1075,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Bronze plateskirt",
+      "category": "Bronze",
+      "levelRequired": 16,
+      "experience": 37.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1087,
+      "outputItemId": 1087,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Bronze platebody",
+      "category": "Bronze",
+      "levelRequired": 18,
+      "experience": 62.5,
+      "members": false,
+      "notes": "5 bars",
+      "itemId": 1117,
+      "outputItemId": 1117,
+      "ingredients": [
+        {
+          "name": "Bronze bar",
+          "itemId": 2349,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "name": "Iron dagger",
+      "category": "Iron",
+      "levelRequired": 15,
+      "experience": 25,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1203,
+      "outputItemId": 1203,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron axe",
+      "category": "Iron",
+      "levelRequired": 16,
+      "experience": 25,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1349,
+      "outputItemId": 1349,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron mace",
+      "category": "Iron",
+      "levelRequired": 17,
+      "experience": 25,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1420,
+      "outputItemId": 1420,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron spit",
+      "category": "Iron",
+      "levelRequired": 17,
+      "experience": 25,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 7225,
+      "outputItemId": 7225,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron med helm",
+      "category": "Iron",
+      "levelRequired": 18,
+      "experience": 25,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1137,
+      "outputItemId": 1137,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron bolts (unf) ×10",
+      "category": "Iron",
+      "levelRequired": 18,
+      "experience": 25,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9377,
+      "outputItemId": 9377,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron sword",
+      "category": "Iron",
+      "levelRequired": 19,
+      "experience": 25,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1279,
+      "outputItemId": 1279,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron dart tip ×10",
+      "category": "Iron",
+      "levelRequired": 19,
+      "experience": 25,
+      "members": true,
+      "notes": "1 bar; requires The Tourist Trap",
+      "itemId": 820,
+      "outputItemId": 820,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron nails ×15",
+      "category": "Iron",
+      "levelRequired": 19,
+      "experience": 25,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 4820,
+      "outputItemId": 4820,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron scimitar",
+      "category": "Iron",
+      "levelRequired": 20,
+      "experience": 50,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1323,
+      "outputItemId": 1323,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Iron spear",
+      "category": "Iron",
+      "levelRequired": 20,
+      "experience": 50,
+      "members": true,
+      "notes": "1 bar + 1 oak log; requires Barbarian Training",
+      "itemId": 1239,
+      "outputItemId": 1239,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        },
+        {
+          "name": "Oak logs",
+          "itemId": 1521,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron hasta",
+      "category": "Iron",
+      "levelRequired": 20,
+      "experience": 50,
+      "members": true,
+      "notes": "1 bar + 1 oak log; requires Barbarian Training",
+      "itemId": 11369,
+      "outputItemId": 11369,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        },
+        {
+          "name": "Oak logs",
+          "itemId": 1521,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron arrowtips ×15",
+      "category": "Iron",
+      "levelRequired": 20,
+      "experience": 25,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 40,
+      "outputItemId": 40,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron cannonball ×4",
+      "category": "Iron",
+      "levelRequired": 20,
+      "experience": 17,
+      "members": true,
+      "notes": "1 bar; requires Dwarf Cannon",
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron longsword",
+      "category": "Iron",
+      "levelRequired": 21,
+      "experience": 50,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1293,
+      "outputItemId": 1293,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Iron javelin tips ×5",
+      "category": "Iron",
+      "levelRequired": 21,
+      "experience": 25,
+      "members": true,
+      "notes": "1 bar",
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron full helm",
+      "category": "Iron",
+      "levelRequired": 22,
+      "experience": 50,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1153,
+      "outputItemId": 1153,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Iron knife ×5",
+      "category": "Iron",
+      "levelRequired": 22,
+      "experience": 25,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 863,
+      "outputItemId": 863,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron sq shield",
+      "category": "Iron",
+      "levelRequired": 23,
+      "experience": 50,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1175,
+      "outputItemId": 1175,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Iron limbs",
+      "category": "Iron",
+      "levelRequired": 23,
+      "experience": 25,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9423,
+      "outputItemId": 9423,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron warhammer",
+      "category": "Iron",
+      "levelRequired": 24,
+      "experience": 75,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1335,
+      "outputItemId": 1335,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Iron battleaxe",
+      "category": "Iron",
+      "levelRequired": 25,
+      "experience": 75,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1363,
+      "outputItemId": 1363,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Iron chainbody",
+      "category": "Iron",
+      "levelRequired": 26,
+      "experience": 75,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1101,
+      "outputItemId": 1101,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Oil lantern frame",
+      "category": "Iron",
+      "levelRequired": 26,
+      "experience": 25,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 4540,
+      "outputItemId": 4540,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Iron kiteshield",
+      "category": "Iron",
+      "levelRequired": 27,
+      "experience": 75,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1191,
+      "outputItemId": 1191,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Iron claws",
+      "category": "Iron",
+      "levelRequired": 28,
+      "experience": 50,
+      "members": true,
+      "notes": "2 bars; requires Death Plateau",
+      "itemId": 3096,
+      "outputItemId": 3096,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Iron 2h sword",
+      "category": "Iron",
+      "levelRequired": 29,
+      "experience": 75,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1309,
+      "outputItemId": 1309,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Iron platelegs",
+      "category": "Iron",
+      "levelRequired": 31,
+      "experience": 75,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1067,
+      "outputItemId": 1067,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Iron plateskirt",
+      "category": "Iron",
+      "levelRequired": 31,
+      "experience": 75,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1081,
+      "outputItemId": 1081,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Iron platebody",
+      "category": "Iron",
+      "levelRequired": 33,
+      "experience": 125,
+      "members": false,
+      "notes": "5 bars",
+      "itemId": 1115,
+      "outputItemId": 1115,
+      "ingredients": [
+        {
+          "name": "Iron bar",
+          "itemId": 2351,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "name": "Steel dagger",
+      "category": "Steel",
+      "levelRequired": 30,
+      "experience": 37.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1207,
+      "outputItemId": 1207,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel axe",
+      "category": "Steel",
+      "levelRequired": 31,
+      "experience": 37.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1353,
+      "outputItemId": 1353,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel mace",
+      "category": "Steel",
+      "levelRequired": 32,
+      "experience": 37.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1424,
+      "outputItemId": 1424,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel med helm",
+      "category": "Steel",
+      "levelRequired": 33,
+      "experience": 37.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1141,
+      "outputItemId": 1141,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel bolts (unf) ×10",
+      "category": "Steel",
+      "levelRequired": 33,
+      "experience": 37.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9378,
+      "outputItemId": 9378,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel sword",
+      "category": "Steel",
+      "levelRequired": 34,
+      "experience": 37.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1281,
+      "outputItemId": 1281,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel nails ×15",
+      "category": "Steel",
+      "levelRequired": 34,
+      "experience": 37.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1539,
+      "outputItemId": 1539,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel dart tip ×10",
+      "category": "Steel",
+      "levelRequired": 34,
+      "experience": 37.5,
+      "members": true,
+      "notes": "1 bar; requires The Tourist Trap",
+      "itemId": 821,
+      "outputItemId": 821,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel scimitar",
+      "category": "Steel",
+      "levelRequired": 35,
+      "experience": 75,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1325,
+      "outputItemId": 1325,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Steel spear",
+      "category": "Steel",
+      "levelRequired": 35,
+      "experience": 75,
+      "members": true,
+      "notes": "1 bar + 1 willow log; requires Barbarian Training",
+      "itemId": 1241,
+      "outputItemId": 1241,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        },
+        {
+          "name": "Willow logs",
+          "itemId": 1519,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel hasta",
+      "category": "Steel",
+      "levelRequired": 35,
+      "experience": 75,
+      "members": true,
+      "notes": "1 bar + 1 willow log; requires Barbarian Training",
+      "itemId": 11371,
+      "outputItemId": 11371,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        },
+        {
+          "name": "Willow logs",
+          "itemId": 1519,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel arrowtips ×15",
+      "category": "Steel",
+      "levelRequired": 35,
+      "experience": 37.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 41,
+      "outputItemId": 41,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel cannonball ×4",
+      "category": "Steel",
+      "levelRequired": 35,
+      "experience": 25.6,
+      "members": true,
+      "notes": "1 bar; requires Dwarf Cannon",
+      "itemId": 2,
+      "outputItemId": 2,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel limbs",
+      "category": "Steel",
+      "levelRequired": 36,
+      "experience": 37.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9425,
+      "outputItemId": 9425,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel longsword",
+      "category": "Steel",
+      "levelRequired": 36,
+      "experience": 75,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1295,
+      "outputItemId": 1295,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Steel javelin tips ×5",
+      "category": "Steel",
+      "levelRequired": 36,
+      "experience": 37.5,
+      "members": true,
+      "notes": "1 bar",
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel studs",
+      "category": "Steel",
+      "levelRequired": 36,
+      "experience": 37.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 2370,
+      "outputItemId": 2370,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel full helm",
+      "category": "Steel",
+      "levelRequired": 37,
+      "experience": 75,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1157,
+      "outputItemId": 1157,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Steel knife ×5",
+      "category": "Steel",
+      "levelRequired": 37,
+      "experience": 37.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 865,
+      "outputItemId": 865,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steel sq shield",
+      "category": "Steel",
+      "levelRequired": 38,
+      "experience": 75,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1177,
+      "outputItemId": 1177,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Steel warhammer",
+      "category": "Steel",
+      "levelRequired": 39,
+      "experience": 112.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1339,
+      "outputItemId": 1339,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Steel battleaxe",
+      "category": "Steel",
+      "levelRequired": 40,
+      "experience": 112.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1365,
+      "outputItemId": 1365,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Steel chainbody",
+      "category": "Steel",
+      "levelRequired": 41,
+      "experience": 112.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1105,
+      "outputItemId": 1105,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Steel kiteshield",
+      "category": "Steel",
+      "levelRequired": 42,
+      "experience": 112.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1193,
+      "outputItemId": 1193,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Steel claws",
+      "category": "Steel",
+      "levelRequired": 43,
+      "experience": 75,
+      "members": true,
+      "notes": "2 bars; requires Death Plateau",
+      "itemId": 3097,
+      "outputItemId": 3097,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Steel 2h sword",
+      "category": "Steel",
+      "levelRequired": 44,
+      "experience": 112.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1311,
+      "outputItemId": 1311,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Steel platelegs",
+      "category": "Steel",
+      "levelRequired": 46,
+      "experience": 112.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1069,
+      "outputItemId": 1069,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Steel plateskirt",
+      "category": "Steel",
+      "levelRequired": 46,
+      "experience": 112.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1083,
+      "outputItemId": 1083,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Steel platebody",
+      "category": "Steel",
+      "levelRequired": 48,
+      "experience": 187.5,
+      "members": false,
+      "notes": "5 bars",
+      "itemId": 1119,
+      "outputItemId": 1119,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "name": "Bullseye lantern (unf)",
+      "category": "Steel",
+      "levelRequired": 49,
+      "experience": 37.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 4544,
+      "outputItemId": 4544,
+      "ingredients": [
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Gold helmet",
+      "category": "Gold",
+      "levelRequired": 50,
+      "experience": 30,
+      "members": true,
+      "notes": "3 bars; requires Between a Rock...",
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Gold bowl",
+      "category": "Gold",
+      "levelRequired": 50,
+      "experience": 30,
+      "members": true,
+      "notes": "2 bars; requires Legends' Quest",
+      "questRequirement": "Legends' Quest",
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Mithril dagger",
+      "category": "Mithril",
+      "levelRequired": 50,
+      "experience": 50,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1209,
+      "outputItemId": 1209,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril axe",
+      "category": "Mithril",
+      "levelRequired": 51,
+      "experience": 50,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1355,
+      "outputItemId": 1355,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril mace",
+      "category": "Mithril",
+      "levelRequired": 52,
+      "experience": 50,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1428,
+      "outputItemId": 1428,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril med helm",
+      "category": "Mithril",
+      "levelRequired": 53,
+      "experience": 50,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1143,
+      "outputItemId": 1143,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril bolts (unf) ×10",
+      "category": "Mithril",
+      "levelRequired": 53,
+      "experience": 50,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9379,
+      "outputItemId": 9379,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril sword",
+      "category": "Mithril",
+      "levelRequired": 54,
+      "experience": 50,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1285,
+      "outputItemId": 1285,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril nails ×15",
+      "category": "Mithril",
+      "levelRequired": 54,
+      "experience": 50,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 4822,
+      "outputItemId": 4822,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril dart tip ×10",
+      "category": "Mithril",
+      "levelRequired": 54,
+      "experience": 50,
+      "members": true,
+      "notes": "1 bar; requires The Tourist Trap",
+      "itemId": 822,
+      "outputItemId": 822,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril cannonball ×4",
+      "category": "Mithril",
+      "levelRequired": 55,
+      "experience": 34,
+      "members": true,
+      "notes": "1 bar; requires Dwarf Cannon",
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril scimitar",
+      "category": "Mithril",
+      "levelRequired": 55,
+      "experience": 100,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1329,
+      "outputItemId": 1329,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Mithril spear",
+      "category": "Mithril",
+      "levelRequired": 55,
+      "experience": 100,
+      "members": true,
+      "notes": "1 bar + 1 maple log; requires Barbarian Training",
+      "itemId": 1243,
+      "outputItemId": 1243,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        },
+        {
+          "name": "Maple logs",
+          "itemId": 1517,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril hasta",
+      "category": "Mithril",
+      "levelRequired": 55,
+      "experience": 100,
+      "members": true,
+      "notes": "1 bar + 1 maple log; requires Barbarian Training",
+      "itemId": 11373,
+      "outputItemId": 11373,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        },
+        {
+          "name": "Maple logs",
+          "itemId": 1517,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril arrowtips ×15",
+      "category": "Mithril",
+      "levelRequired": 55,
+      "experience": 50,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 42,
+      "outputItemId": 42,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril limbs",
+      "category": "Mithril",
+      "levelRequired": 56,
+      "experience": 50,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9427,
+      "outputItemId": 9427,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril longsword",
+      "category": "Mithril",
+      "levelRequired": 56,
+      "experience": 100,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1299,
+      "outputItemId": 1299,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Mithril javelin tips ×5",
+      "category": "Mithril",
+      "levelRequired": 56,
+      "experience": 50,
+      "members": true,
+      "notes": "1 bar",
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril full helm",
+      "category": "Mithril",
+      "levelRequired": 57,
+      "experience": 100,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1159,
+      "outputItemId": 1159,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Mithril knife ×5",
+      "category": "Mithril",
+      "levelRequired": 57,
+      "experience": 50,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 866,
+      "outputItemId": 866,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril sq shield",
+      "category": "Mithril",
+      "levelRequired": 58,
+      "experience": 100,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1181,
+      "outputItemId": 1181,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Mithril warhammer",
+      "category": "Mithril",
+      "levelRequired": 59,
+      "experience": 150,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1343,
+      "outputItemId": 1343,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Mith grapple tip",
+      "category": "Mithril",
+      "levelRequired": 59,
+      "experience": 50,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9416,
+      "outputItemId": 9416,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mithril battleaxe",
+      "category": "Mithril",
+      "levelRequired": 60,
+      "experience": 150,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1369,
+      "outputItemId": 1369,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Mithril chainbody",
+      "category": "Mithril",
+      "levelRequired": 61,
+      "experience": 150,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1109,
+      "outputItemId": 1109,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Mithril kiteshield",
+      "category": "Mithril",
+      "levelRequired": 62,
+      "experience": 150,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1197,
+      "outputItemId": 1197,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Mithril claws",
+      "category": "Mithril",
+      "levelRequired": 63,
+      "experience": 100,
+      "members": true,
+      "notes": "2 bars; requires Death Plateau",
+      "itemId": 3099,
+      "outputItemId": 3099,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Mithril 2h sword",
+      "category": "Mithril",
+      "levelRequired": 64,
+      "experience": 150,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1315,
+      "outputItemId": 1315,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Mithril platelegs",
+      "category": "Mithril",
+      "levelRequired": 66,
+      "experience": 150,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1071,
+      "outputItemId": 1071,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Mithril plateskirt",
+      "category": "Mithril",
+      "levelRequired": 66,
+      "experience": 150,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1085,
+      "outputItemId": 1085,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Mithril platebody",
+      "category": "Mithril",
+      "levelRequired": 68,
+      "experience": 250,
+      "members": false,
+      "notes": "5 bars",
+      "itemId": 1121,
+      "outputItemId": 1121,
+      "ingredients": [
+        {
+          "name": "Mithril bar",
+          "itemId": 2359,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "name": "Adamant dagger",
+      "category": "Adamant",
+      "levelRequired": 70,
+      "experience": 62.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1211,
+      "outputItemId": 1211,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant axe",
+      "category": "Adamant",
+      "levelRequired": 71,
+      "experience": 62.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1357,
+      "outputItemId": 1357,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant mace",
+      "category": "Adamant",
+      "levelRequired": 72,
+      "experience": 62.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1430,
+      "outputItemId": 1430,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant med helm",
+      "category": "Adamant",
+      "levelRequired": 73,
+      "experience": 62.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1145,
+      "outputItemId": 1145,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant bolts (unf) ×10",
+      "category": "Adamant",
+      "levelRequired": 73,
+      "experience": 62.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9380,
+      "outputItemId": 9380,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant sword",
+      "category": "Adamant",
+      "levelRequired": 74,
+      "experience": 62.5,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1287,
+      "outputItemId": 1287,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamantite nails ×15",
+      "category": "Adamant",
+      "levelRequired": 74,
+      "experience": 62.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 4823,
+      "outputItemId": 4823,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant dart tip ×10",
+      "category": "Adamant",
+      "levelRequired": 74,
+      "experience": 62.5,
+      "members": true,
+      "notes": "1 bar; requires The Tourist Trap",
+      "itemId": 823,
+      "outputItemId": 823,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant scimitar",
+      "category": "Adamant",
+      "levelRequired": 75,
+      "experience": 125,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1331,
+      "outputItemId": 1331,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Adamant spear",
+      "category": "Adamant",
+      "levelRequired": 75,
+      "experience": 125,
+      "members": true,
+      "notes": "1 bar + 1 yew log; requires Barbarian Training",
+      "itemId": 1245,
+      "outputItemId": 1245,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        },
+        {
+          "name": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant hasta",
+      "category": "Adamant",
+      "levelRequired": 75,
+      "experience": 125,
+      "members": true,
+      "notes": "1 bar + 1 yew log; requires Barbarian Training",
+      "itemId": 11375,
+      "outputItemId": 11375,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        },
+        {
+          "name": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant arrowtips ×15",
+      "category": "Adamant",
+      "levelRequired": 75,
+      "experience": 62.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 43,
+      "outputItemId": 43,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant cannonball ×4",
+      "category": "Adamant",
+      "levelRequired": 75,
+      "experience": 42.5,
+      "members": true,
+      "notes": "1 bar; requires Dwarf Cannon",
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamantite limbs",
+      "category": "Adamant",
+      "levelRequired": 76,
+      "experience": 62.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9429,
+      "outputItemId": 9429,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant longsword",
+      "category": "Adamant",
+      "levelRequired": 76,
+      "experience": 125,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1301,
+      "outputItemId": 1301,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Adamant javelin tips ×5",
+      "category": "Adamant",
+      "levelRequired": 76,
+      "experience": 62.5,
+      "members": true,
+      "notes": "1 bar",
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant full helm",
+      "category": "Adamant",
+      "levelRequired": 77,
+      "experience": 125,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1161,
+      "outputItemId": 1161,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Adamant knife ×5",
+      "category": "Adamant",
+      "levelRequired": 77,
+      "experience": 62.5,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 867,
+      "outputItemId": 867,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Adamant sq shield",
+      "category": "Adamant",
+      "levelRequired": 78,
+      "experience": 125,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1183,
+      "outputItemId": 1183,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Adamant warhammer",
+      "category": "Adamant",
+      "levelRequired": 79,
+      "experience": 187.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1345,
+      "outputItemId": 1345,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Adamant battleaxe",
+      "category": "Adamant",
+      "levelRequired": 80,
+      "experience": 187.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1371,
+      "outputItemId": 1371,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Adamant chainbody",
+      "category": "Adamant",
+      "levelRequired": 81,
+      "experience": 187.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1111,
+      "outputItemId": 1111,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Adamant kiteshield",
+      "category": "Adamant",
+      "levelRequired": 82,
+      "experience": 187.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1199,
+      "outputItemId": 1199,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Adamant claws",
+      "category": "Adamant",
+      "levelRequired": 83,
+      "experience": 125,
+      "members": true,
+      "notes": "2 bars; requires Death Plateau",
+      "itemId": 3100,
+      "outputItemId": 3100,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Adamant 2h sword",
+      "category": "Adamant",
+      "levelRequired": 84,
+      "experience": 187.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1317,
+      "outputItemId": 1317,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Adamant platelegs",
+      "category": "Adamant",
+      "levelRequired": 86,
+      "experience": 187.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1073,
+      "outputItemId": 1073,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Adamant plateskirt",
+      "category": "Adamant",
+      "levelRequired": 86,
+      "experience": 187.5,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1091,
+      "outputItemId": 1091,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Adamant platebody",
+      "category": "Adamant",
+      "levelRequired": 88,
+      "experience": 312.5,
+      "members": false,
+      "notes": "5 bars",
+      "itemId": 1123,
+      "outputItemId": 1123,
+      "ingredients": [
+        {
+          "name": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "name": "Rune dagger",
+      "category": "Rune",
+      "levelRequired": 85,
+      "experience": 75,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1213,
+      "outputItemId": 1213,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune axe",
+      "category": "Rune",
+      "levelRequired": 86,
+      "experience": 75,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1359,
+      "outputItemId": 1359,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune mace",
+      "category": "Rune",
+      "levelRequired": 87,
+      "experience": 75,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1432,
+      "outputItemId": 1432,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune med helm",
+      "category": "Rune",
+      "levelRequired": 88,
+      "experience": 75,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1147,
+      "outputItemId": 1147,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Runite bolts (unf) ×10",
+      "category": "Rune",
+      "levelRequired": 88,
+      "experience": 75,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9381,
+      "outputItemId": 9381,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune sword",
+      "category": "Rune",
+      "levelRequired": 89,
+      "experience": 75,
+      "members": false,
+      "notes": "1 bar",
+      "itemId": 1289,
+      "outputItemId": 1289,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune nails ×15",
+      "category": "Rune",
+      "levelRequired": 89,
+      "experience": 75,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 4824,
+      "outputItemId": 4824,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune dart tip ×10",
+      "category": "Rune",
+      "levelRequired": 89,
+      "experience": 75,
+      "members": true,
+      "notes": "1 bar; requires The Tourist Trap",
+      "itemId": 824,
+      "outputItemId": 824,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune scimitar",
+      "category": "Rune",
+      "levelRequired": 90,
+      "experience": 150,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1333,
+      "outputItemId": 1333,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Rune spear",
+      "category": "Rune",
+      "levelRequired": 90,
+      "experience": 150,
+      "members": true,
+      "notes": "1 bar + 1 magic log; requires Barbarian Training",
+      "itemId": 1247,
+      "outputItemId": 1247,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        },
+        {
+          "name": "Magic logs",
+          "itemId": 1513,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune hasta",
+      "category": "Rune",
+      "levelRequired": 90,
+      "experience": 150,
+      "members": true,
+      "notes": "1 bar + 1 magic log; requires Barbarian Training",
+      "itemId": 11377,
+      "outputItemId": 11377,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        },
+        {
+          "name": "Magic logs",
+          "itemId": 1513,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune arrowtips ×15",
+      "category": "Rune",
+      "levelRequired": 90,
+      "experience": 75,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 44,
+      "outputItemId": 44,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune cannonball ×4",
+      "category": "Rune",
+      "levelRequired": 90,
+      "experience": 50.5,
+      "members": true,
+      "notes": "1 bar",
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Runite limbs",
+      "category": "Rune",
+      "levelRequired": 91,
+      "experience": 75,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 9431,
+      "outputItemId": 9431,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune longsword",
+      "category": "Rune",
+      "levelRequired": 91,
+      "experience": 150,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1303,
+      "outputItemId": 1303,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Rune javelin tips ×5",
+      "category": "Rune",
+      "levelRequired": 91,
+      "experience": 75,
+      "members": true,
+      "notes": "1 bar",
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune full helm",
+      "category": "Rune",
+      "levelRequired": 92,
+      "experience": 150,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1163,
+      "outputItemId": 1163,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Rune knife ×5",
+      "category": "Rune",
+      "levelRequired": 92,
+      "experience": 75,
+      "members": true,
+      "notes": "1 bar",
+      "itemId": 868,
+      "outputItemId": 868,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Rune sq shield",
+      "category": "Rune",
+      "levelRequired": 93,
+      "experience": 150,
+      "members": false,
+      "notes": "2 bars",
+      "itemId": 1185,
+      "outputItemId": 1185,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Rune warhammer",
+      "category": "Rune",
+      "levelRequired": 94,
+      "experience": 225,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1347,
+      "outputItemId": 1347,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Rune battleaxe",
+      "category": "Rune",
+      "levelRequired": 95,
+      "experience": 225,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1373,
+      "outputItemId": 1373,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Rune chainbody",
+      "category": "Rune",
+      "levelRequired": 96,
+      "experience": 225,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1113,
+      "outputItemId": 1113,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Rune kiteshield",
+      "category": "Rune",
+      "levelRequired": 97,
+      "experience": 225,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1201,
+      "outputItemId": 1201,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Rune claws",
+      "category": "Rune",
+      "levelRequired": 98,
+      "experience": 150,
+      "members": true,
+      "notes": "2 bars; requires Death Plateau",
+      "itemId": 3101,
+      "outputItemId": 3101,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Rune 2h sword",
+      "category": "Rune",
+      "levelRequired": 99,
+      "experience": 225,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1319,
+      "outputItemId": 1319,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Rune platelegs",
+      "category": "Rune",
+      "levelRequired": 99,
+      "experience": 225,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1079,
+      "outputItemId": 1079,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Rune plateskirt",
+      "category": "Rune",
+      "levelRequired": 99,
+      "experience": 225,
+      "members": false,
+      "notes": "3 bars",
+      "itemId": 1093,
+      "outputItemId": 1093,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Rune platebody",
+      "category": "Rune",
+      "levelRequired": 99,
+      "experience": 375,
+      "members": false,
+      "notes": "5 bars",
+      "itemId": 1127,
+      "outputItemId": 1127,
+      "ingredients": [
+        {
+          "name": "Runite bar",
+          "itemId": 2363,
+          "quantity": 5
+        }
+      ]
+    }
+  ],
+  "quests": [
+    "Legends' Quest"
+  ],
+  "outfit": {
+    "outfitName": "Goldsmith Gauntlets",
+    "pieces": [
+      {
+        "name": "Goldsmith gauntlets",
+        "bonusPercent": 0
+      }
+    ],
+    "fullSetBonusPercent": 0,
+    "notes": "Gold bars: 22.5 → 56.2 XP"
+  }
+}

@@ -1,0 +1,56 @@
+<app-breadcrumbs [items]="crumbs" />
+
+<h1>About {{ siteName }}</h1>
+<div class="prose">
+  <p class="lead">
+    {{ siteName }} is a free set of skill calculators for Old School RuneScape players. It answers
+    one question: how much XP, and how many actions, stand between you and a level goal.
+  </p>
+
+  <h2>What the site does</h2>
+  <p>
+    Look up a player on the <a routerLink="/">home page</a> to load their levels, XP and ranks, or
+    simply enter your own numbers. Each of the {{ calculatorCount }}
+    <a routerLink="/skills">skill calculators</a>
+    then lists the training methods in its data, with the level each needs, the XP it gives, and how
+    many actions it takes to cover the gap to your goal. Where the data names the materials and the
+    item a method produces, the table also shows Grand Exchange costs and profit.
+  </p>
+  <p>
+    The <a routerLink="/xp-calculator">XP calculator</a> covers every skill, including the combat
+    skills and Slayer, and the <a routerLink="/xp-table">XP table</a> lists the XP for each level.
+    The <a routerLink="/guides">guides</a> are reference tables drawn from the same data.
+  </p>
+
+  <h2>What it does not do</h2>
+  <p>
+    The site shows what is in its data and does the arithmetic. It does not rank training methods,
+    recommend one over another, or describe how to perform them. There are no accounts, and you
+    don't need to enter anything to browse. Page text about each skill is generated from the data
+    tables, so it describes what those tables contain and nothing more.
+  </p>
+
+  <h2>Where the data comes from</h2>
+  <ul>
+    <li>Levels, XP and ranks come from the official Old School RuneScape hiscores.</li>
+    <li>Grand Exchange prices come from the OSRS Wiki real-time prices API.</li>
+    <li>Skill icons come from the OSRS Wiki, and item icons from the official item database.</li>
+    <li>
+      Training methods, XP values, quest requirements, outfits and farming patches are tables kept
+      with the site's API and bundled into the site. They were last refreshed on {{ dataUpdated }}.
+    </li>
+  </ul>
+  <p>The <a routerLink="/faq">FAQ</a> explains how each figure is calculated.</p>
+
+  <h2>Who runs it</h2>
+  <p>
+    {{ siteName }} is run by the operator of osrscalctool.com. To report a mistake or ask a
+    question, see the <a routerLink="/contact">contact page</a>.
+  </p>
+
+  <h2>Not affiliated with Jagex</h2>
+  <p>
+    Old School RuneScape is a trademark of Jagex Ltd. This is a fan-made tool, not affiliated with
+    or endorsed by Jagex.
+  </p>
+</div>

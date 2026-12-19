@@ -1,0 +1,12 @@
+@if (isValid()) {
+  <div class="ad-slot">
+    <span class="ad-slot__label">Advertisement</span>
+    <div class="ad-slot__box">
+      <ins
+        class="adsbygoogle ad-slot__unit"
+        [attr.data-ad-client]="publisherId"
+        [attr.data-ad-slot]="slot()"
+      ></ins>
+    </div>
+  </div>
+}

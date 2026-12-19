@@ -1,26 +1,36 @@
 @if (outfit(); as def) {
-  <div class="outfit-panel">
-    <h4>{{ def.outfitName }} Bonus</h4>
-    @if (def.notes) {
-      <p class="outfit-notes">{{ def.notes }}</p>
-    }
-    <div class="outfit-pieces">
-      @for (piece of def.pieces; track piece.name; let i = $index) {
-        <label class="outfit-piece">
-          <input
-            type="checkbox"
-            [checked]="pieceChecked()[i]"
-            (change)="onPieceChange(i, $any($event.target).checked)"
-          />
-          {{ piece.name }}
-          @if (piece.bonusPercent > 0) {
-            <span class="bonus-pct">(+{{ piece.bonusPercent }}%)</span>
-          }
-        </label>
+  <details class="panel" open>
+    <summary>
+      <app-icon class="panel__chevron" name="chevron-right" />
+      <span>{{ def.outfitName }} bonus</span>
+      @if (totalBonus > 0) {
+        <span class="panel__meta panel__meta--good">+{{ totalBonus.toFixed(1) }}% XP</span>
+      }
+    </summary>
+    <div class="panel__body">
+      @if (def.notes) {
+        <p class="muted-text">{{ def.notes }}</p>
+      }
+      <ul class="option-list">
+        @for (piece of def.pieces; track piece.name; let i = $index) {
+          <li>
+            <label class="check-option">
+              <input
+                type="checkbox"
+                [checked]="pieceChecked()[i]"
+                (change)="onPieceChange(i, $any($event.target).checked)"
+              />
+              {{ piece.name }}
+              @if (piece.bonusPercent > 0) {
+                <span class="bonus-pct">+{{ piece.bonusPercent }}%</span>
+              }
+            </label>
+          </li>
+        }
+      </ul>
+      @if (def.fullSetBonusPercent > 0) {
+        <p class="muted-text">Wearing every piece adds a further {{ def.fullSetBonusPercent }}%.</p>
       }
     </div>
-    @if (totalBonus > 0) {
-      <p class="total-bonus">Total bonus: +{{ totalBonus.toFixed(1) }}%</p>
-    }
-  </div>
+  </details>
 }

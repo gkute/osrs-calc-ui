@@ -1,4 +1,5 @@
-import { Injectable, signal, computed, effect } from '@angular/core';
+import { Injectable, signal, computed, effect, inject, PLATFORM_ID } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
 import { HiscoreEntry } from '../models/osrs.models';
 
 const LS_KEY = 'osrs-player-state';
@@ -12,13 +13,15 @@ interface PersistedState {
 
 @Injectable({ providedIn: 'root' })
 export class PlayerStateService {
+  private readonly isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
+
   readonly playerName = signal<string>('');
   readonly skills = signal<HiscoreEntry[]>([]);
   readonly lastUpdated = signal<Date | null>(null);
   readonly completedQuests = signal<Set<string>>(new Set());
 
   readonly skillLevels = computed<Record<string, number>>(() =>
-    Object.fromEntries(this.skills().map(s => [s.skillName, s.level]))
+    Object.fromEntries(this.skills().map((s) => [s.skillName, s.level])),
   );
 
   constructor() {
@@ -31,11 +34,12 @@ export class PlayerStateService {
         lastUpdated: this.lastUpdated()?.toISOString() ?? null,
         completedQuests: Array.from(this.completedQuests()),
       };
-      localStorage.setItem(LS_KEY, JSON.stringify(state));
+      if (this.isBrowser) this.save(state);
     });
   }
 
   private loadFromStorage(): void {
+    if (!this.isBrowser) return;
     try {
       const raw = localStorage.getItem(LS_KEY);
       if (!raw) return;
@@ -45,7 +49,7 @@ export class PlayerStateService {
       if (state.lastUpdated) this.lastUpdated.set(new Date(state.lastUpdated));
       if (state.completedQuests?.length) this.completedQuests.set(new Set(state.completedQuests));
     } catch {
-      // ignore corrupt storage
+      // ignore corrupt or unavailable storage
     }
   }
 
@@ -74,6 +78,21 @@ export class PlayerStateService {
     this.skills.set([]);
     this.lastUpdated.set(null);
     this.completedQuests.set(new Set());
-    localStorage.removeItem(LS_KEY);
+    if (this.isBrowser) {
+      try {
+        localStorage.removeItem(LS_KEY);
+      } catch {
+        // storage unavailable: nothing was saved
+      }
+    }
+  }
+
+  /** Storage can throw (blocked cookies, full quota); the state then lives for this visit only. */
+  private save(state: PersistedState): void {
+    try {
+      localStorage.setItem(LS_KEY, JSON.stringify(state));
+    } catch {
+      // storage unavailable
+    }
   }
 }

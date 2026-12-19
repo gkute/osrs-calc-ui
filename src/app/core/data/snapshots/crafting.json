@@ -1,0 +1,1835 @@
+{
+  "skill": "crafting",
+  "actions": [
+    {
+      "name": "Leather gloves",
+      "category": "Leather",
+      "levelRequired": 1,
+      "experience": 13.8,
+      "members": false,
+      "itemId": 1059,
+      "ingredients": [
+        {
+          "name": "Leather",
+          "itemId": 1741,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1059
+    },
+    {
+      "name": "Leather boots",
+      "category": "Leather",
+      "levelRequired": 7,
+      "experience": 16.3,
+      "members": false,
+      "itemId": 1061,
+      "ingredients": [
+        {
+          "name": "Leather",
+          "itemId": 1741,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1061
+    },
+    {
+      "name": "Leather cowl",
+      "category": "Leather",
+      "levelRequired": 9,
+      "experience": 18.5,
+      "members": false,
+      "itemId": 1167,
+      "ingredients": [
+        {
+          "name": "Leather",
+          "itemId": 1741,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1167
+    },
+    {
+      "name": "Leather vambraces",
+      "category": "Leather",
+      "levelRequired": 11,
+      "experience": 22,
+      "members": false,
+      "itemId": 1063,
+      "ingredients": [
+        {
+          "name": "Leather",
+          "itemId": 1741,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1063
+    },
+    {
+      "name": "Leather body",
+      "category": "Leather",
+      "levelRequired": 14,
+      "experience": 25,
+      "members": false,
+      "itemId": 1129,
+      "ingredients": [
+        {
+          "name": "Leather",
+          "itemId": 1741,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1129
+    },
+    {
+      "name": "Leather chaps",
+      "category": "Leather",
+      "levelRequired": 18,
+      "experience": 27,
+      "members": false,
+      "itemId": 1095,
+      "ingredients": [
+        {
+          "name": "Leather",
+          "itemId": 1741,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1095
+    },
+    {
+      "name": "Coif",
+      "category": "Leather",
+      "levelRequired": 38,
+      "experience": 37,
+      "members": false,
+      "itemId": 1169,
+      "ingredients": [
+        {
+          "name": "Leather",
+          "itemId": 1741,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1169
+    },
+    {
+      "name": "Hardleather body",
+      "category": "Leather",
+      "levelRequired": 28,
+      "experience": 35,
+      "members": false,
+      "itemId": 1131,
+      "ingredients": [
+        {
+          "name": "Hard leather",
+          "itemId": 1743,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1131
+    },
+    {
+      "name": "Studded body",
+      "category": "Leather",
+      "levelRequired": 41,
+      "experience": 40,
+      "members": false,
+      "notes": "Leather body + Steel studs",
+      "itemId": 1133,
+      "ingredients": [
+        {
+          "name": "Leather body",
+          "itemId": 1129,
+          "quantity": 1
+        },
+        {
+          "name": "Steel studs",
+          "itemId": 3012,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1133
+    },
+    {
+      "name": "Studded chaps",
+      "category": "Leather",
+      "levelRequired": 44,
+      "experience": 42,
+      "members": false,
+      "notes": "Leather chaps + Steel studs",
+      "itemId": 1097,
+      "ingredients": [
+        {
+          "name": "Leather chaps",
+          "itemId": 1095,
+          "quantity": 1
+        },
+        {
+          "name": "Steel studs",
+          "itemId": 3012,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1097
+    },
+    {
+      "name": "Green d'hide vambraces",
+      "category": "Dragonhide",
+      "levelRequired": 57,
+      "experience": 62,
+      "members": true,
+      "itemId": 1065,
+      "ingredients": [
+        {
+          "name": "Green dragon leather",
+          "itemId": 1749,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1065
+    },
+    {
+      "name": "Green d'hide chaps",
+      "category": "Dragonhide",
+      "levelRequired": 60,
+      "experience": 124,
+      "members": true,
+      "itemId": 1099,
+      "ingredients": [
+        {
+          "name": "Green dragon leather",
+          "itemId": 1749,
+          "quantity": 2
+        }
+      ],
+      "outputItemId": 1099
+    },
+    {
+      "name": "Green d'hide body",
+      "category": "Dragonhide",
+      "levelRequired": 63,
+      "experience": 186,
+      "members": true,
+      "itemId": 1135,
+      "ingredients": [
+        {
+          "name": "Green dragon leather",
+          "itemId": 1749,
+          "quantity": 3
+        }
+      ],
+      "outputItemId": 1135
+    },
+    {
+      "name": "Green d'hide shield",
+      "category": "Dragonhide",
+      "levelRequired": 64,
+      "experience": 124,
+      "members": true,
+      "itemId": 22272,
+      "ingredients": [
+        {
+          "name": "Green dragon leather",
+          "itemId": 1749,
+          "quantity": 2
+        },
+        {
+          "name": "Maple shield",
+          "itemId": 22257,
+          "quantity": 1
+        },
+        {
+          "name": "Steel nails",
+          "itemId": 1539,
+          "quantity": 15
+        }
+      ],
+      "outputItemId": 22272
+    },
+    {
+      "name": "Blue d'hide vambraces",
+      "category": "Dragonhide",
+      "levelRequired": 66,
+      "experience": 70,
+      "members": true,
+      "itemId": 2487,
+      "ingredients": [
+        {
+          "name": "Blue dragon leather",
+          "itemId": 2505,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2487
+    },
+    {
+      "name": "Blue d'hide chaps",
+      "category": "Dragonhide",
+      "levelRequired": 68,
+      "experience": 140,
+      "members": true,
+      "itemId": 2493,
+      "ingredients": [
+        {
+          "name": "Blue dragon leather",
+          "itemId": 2505,
+          "quantity": 2
+        }
+      ],
+      "outputItemId": 2493
+    },
+    {
+      "name": "Blue d'hide body",
+      "category": "Dragonhide",
+      "levelRequired": 71,
+      "experience": 210,
+      "members": true,
+      "itemId": 2499,
+      "ingredients": [
+        {
+          "name": "Blue dragon leather",
+          "itemId": 2505,
+          "quantity": 3
+        }
+      ],
+      "outputItemId": 2499
+    },
+    {
+      "name": "Blue d'hide shield",
+      "category": "Dragonhide",
+      "levelRequired": 72,
+      "experience": 140,
+      "members": true,
+      "itemId": 22275,
+      "ingredients": [
+        {
+          "name": "Blue dragon leather",
+          "itemId": 2505,
+          "quantity": 2
+        },
+        {
+          "name": "Yew shield",
+          "itemId": 22260,
+          "quantity": 1
+        },
+        {
+          "name": "Mithril nails",
+          "itemId": 4822,
+          "quantity": 15
+        }
+      ],
+      "outputItemId": 22275
+    },
+    {
+      "name": "Red d'hide vambraces",
+      "category": "Dragonhide",
+      "levelRequired": 73,
+      "experience": 78,
+      "members": true,
+      "itemId": 2489,
+      "ingredients": [
+        {
+          "name": "Red dragon leather",
+          "itemId": 2507,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2489
+    },
+    {
+      "name": "Red d'hide chaps",
+      "category": "Dragonhide",
+      "levelRequired": 75,
+      "experience": 156,
+      "members": true,
+      "itemId": 2495,
+      "ingredients": [
+        {
+          "name": "Red dragon leather",
+          "itemId": 2507,
+          "quantity": 2
+        }
+      ],
+      "outputItemId": 2495
+    },
+    {
+      "name": "Red d'hide body",
+      "category": "Dragonhide",
+      "levelRequired": 77,
+      "experience": 234,
+      "members": true,
+      "itemId": 2501,
+      "ingredients": [
+        {
+          "name": "Red dragon leather",
+          "itemId": 2507,
+          "quantity": 3
+        }
+      ],
+      "outputItemId": 2501
+    },
+    {
+      "name": "Red d'hide shield",
+      "category": "Dragonhide",
+      "levelRequired": 78,
+      "experience": 156,
+      "members": true,
+      "itemId": 22278,
+      "ingredients": [
+        {
+          "name": "Red dragon leather",
+          "itemId": 2507,
+          "quantity": 2
+        },
+        {
+          "name": "Magic shield",
+          "itemId": 22263,
+          "quantity": 1
+        },
+        {
+          "name": "Adamantite nails",
+          "itemId": 4823,
+          "quantity": 15
+        }
+      ],
+      "outputItemId": 22278
+    },
+    {
+      "name": "Black d'hide vambraces",
+      "category": "Dragonhide",
+      "levelRequired": 79,
+      "experience": 86,
+      "members": true,
+      "itemId": 2491,
+      "ingredients": [
+        {
+          "name": "Black dragon leather",
+          "itemId": 2509,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2491
+    },
+    {
+      "name": "Black d'hide chaps",
+      "category": "Dragonhide",
+      "levelRequired": 82,
+      "experience": 172,
+      "members": true,
+      "itemId": 2497,
+      "ingredients": [
+        {
+          "name": "Black dragon leather",
+          "itemId": 2509,
+          "quantity": 2
+        }
+      ],
+      "outputItemId": 2497
+    },
+    {
+      "name": "Black d'hide body",
+      "category": "Dragonhide",
+      "levelRequired": 84,
+      "experience": 258,
+      "members": true,
+      "itemId": 2503,
+      "ingredients": [
+        {
+          "name": "Black dragon leather",
+          "itemId": 2509,
+          "quantity": 3
+        }
+      ],
+      "outputItemId": 2503
+    },
+    {
+      "name": "Black d'hide shield",
+      "category": "Dragonhide",
+      "levelRequired": 85,
+      "experience": 172,
+      "members": true,
+      "itemId": 22281,
+      "ingredients": [
+        {
+          "name": "Black dragon leather",
+          "itemId": 2509,
+          "quantity": 2
+        },
+        {
+          "name": "Redwood shield",
+          "itemId": 22266,
+          "quantity": 1
+        },
+        {
+          "name": "Rune nails",
+          "itemId": 4824,
+          "quantity": 15
+        }
+      ],
+      "outputItemId": 22281
+    },
+    {
+      "name": "Opal",
+      "category": "Gem",
+      "levelRequired": 1,
+      "experience": 15,
+      "members": false,
+      "itemId": 1609,
+      "ingredients": [
+        {
+          "name": "Uncut opal",
+          "itemId": 1625,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1609
+    },
+    {
+      "name": "Jade",
+      "category": "Gem",
+      "levelRequired": 13,
+      "experience": 20,
+      "members": false,
+      "itemId": 1611,
+      "ingredients": [
+        {
+          "name": "Uncut jade",
+          "itemId": 1627,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1611
+    },
+    {
+      "name": "Red topaz",
+      "category": "Gem",
+      "levelRequired": 16,
+      "experience": 25,
+      "members": false,
+      "itemId": 1613,
+      "ingredients": [
+        {
+          "name": "Uncut red topaz",
+          "itemId": 1629,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1613
+    },
+    {
+      "name": "Sapphire",
+      "category": "Gem",
+      "levelRequired": 20,
+      "experience": 50,
+      "members": false,
+      "itemId": 1607,
+      "ingredients": [
+        {
+          "name": "Uncut sapphire",
+          "itemId": 1623,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1607
+    },
+    {
+      "name": "Emerald",
+      "category": "Gem",
+      "levelRequired": 27,
+      "experience": 67.5,
+      "members": false,
+      "itemId": 1605,
+      "ingredients": [
+        {
+          "name": "Uncut emerald",
+          "itemId": 1621,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1605
+    },
+    {
+      "name": "Ruby",
+      "category": "Gem",
+      "levelRequired": 34,
+      "experience": 85,
+      "members": false,
+      "itemId": 1603,
+      "ingredients": [
+        {
+          "name": "Uncut ruby",
+          "itemId": 1619,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1603
+    },
+    {
+      "name": "Diamond",
+      "category": "Gem",
+      "levelRequired": 43,
+      "experience": 107.5,
+      "members": false,
+      "itemId": 1601,
+      "ingredients": [
+        {
+          "name": "Uncut diamond",
+          "itemId": 1617,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1601
+    },
+    {
+      "name": "Dragonstone",
+      "category": "Gem",
+      "levelRequired": 55,
+      "experience": 137.5,
+      "members": true,
+      "itemId": 1615,
+      "ingredients": [
+        {
+          "name": "Uncut dragonstone",
+          "itemId": 1631,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1615
+    },
+    {
+      "name": "Onyx",
+      "category": "Gem",
+      "levelRequired": 67,
+      "experience": 167.5,
+      "members": true,
+      "itemId": 6573,
+      "ingredients": [
+        {
+          "name": "Uncut onyx",
+          "itemId": 6571,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 6573
+    },
+    {
+      "name": "Zenyte",
+      "category": "Gem",
+      "levelRequired": 89,
+      "experience": 200,
+      "members": true,
+      "itemId": 19493,
+      "ingredients": [
+        {
+          "name": "Uncut zenyte",
+          "itemId": 19491,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19493
+    },
+    {
+      "name": "Unstrung symbol",
+      "category": "Silver Jewellery",
+      "levelRequired": 16,
+      "experience": 50,
+      "members": false,
+      "itemId": 1714,
+      "ingredients": [
+        {
+          "name": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1714
+    },
+    {
+      "name": "Silver sickle",
+      "category": "Silver Jewellery",
+      "levelRequired": 18,
+      "experience": 50,
+      "members": true,
+      "itemId": 2961,
+      "ingredients": [
+        {
+          "name": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2961
+    },
+    {
+      "name": "Tiara",
+      "category": "Silver Jewellery",
+      "levelRequired": 23,
+      "experience": 52.5,
+      "members": false,
+      "itemId": 5525,
+      "ingredients": [
+        {
+          "name": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 5525
+    },
+    {
+      "name": "Silver bolts (unf) (×10)",
+      "category": "Silver Jewellery",
+      "levelRequired": 21,
+      "experience": 50,
+      "members": true,
+      "itemId": 9382,
+      "ingredients": [
+        {
+          "name": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9382
+    },
+    {
+      "name": "Gold ring",
+      "category": "Gold Jewellery",
+      "levelRequired": 5,
+      "experience": 15,
+      "members": false,
+      "itemId": 1635,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1635
+    },
+    {
+      "name": "Gold necklace",
+      "category": "Gold Jewellery",
+      "levelRequired": 6,
+      "experience": 20,
+      "members": false,
+      "itemId": 1654,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1654
+    },
+    {
+      "name": "Gold bracelet",
+      "category": "Gold Jewellery",
+      "levelRequired": 7,
+      "experience": 25,
+      "members": false,
+      "itemId": 11069,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 11069
+    },
+    {
+      "name": "Gold amulet (u)",
+      "category": "Gold Jewellery",
+      "levelRequired": 8,
+      "experience": 30,
+      "members": false,
+      "itemId": 1673,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1673
+    },
+    {
+      "name": "Sapphire ring",
+      "category": "Gold Jewellery",
+      "levelRequired": 20,
+      "experience": 40,
+      "members": false,
+      "itemId": 1637,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Sapphire",
+          "itemId": 1607,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1637
+    },
+    {
+      "name": "Sapphire necklace",
+      "category": "Gold Jewellery",
+      "levelRequired": 22,
+      "experience": 55,
+      "members": false,
+      "itemId": 1656,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Sapphire",
+          "itemId": 1607,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1656
+    },
+    {
+      "name": "Sapphire bracelet",
+      "category": "Gold Jewellery",
+      "levelRequired": 23,
+      "experience": 60,
+      "members": false,
+      "itemId": 11072,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Sapphire",
+          "itemId": 1607,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 11072
+    },
+    {
+      "name": "Sapphire amulet (u)",
+      "category": "Gold Jewellery",
+      "levelRequired": 24,
+      "experience": 65,
+      "members": false,
+      "itemId": 1675,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Sapphire",
+          "itemId": 1607,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1675
+    },
+    {
+      "name": "Emerald ring",
+      "category": "Gold Jewellery",
+      "levelRequired": 27,
+      "experience": 55,
+      "members": false,
+      "itemId": 1639,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Emerald",
+          "itemId": 1605,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1639
+    },
+    {
+      "name": "Emerald necklace",
+      "category": "Gold Jewellery",
+      "levelRequired": 29,
+      "experience": 60,
+      "members": false,
+      "itemId": 1658,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Emerald",
+          "itemId": 1605,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1658
+    },
+    {
+      "name": "Emerald bracelet",
+      "category": "Gold Jewellery",
+      "levelRequired": 30,
+      "experience": 65,
+      "members": false,
+      "itemId": 11076,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Emerald",
+          "itemId": 1605,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 11076
+    },
+    {
+      "name": "Emerald amulet (u)",
+      "category": "Gold Jewellery",
+      "levelRequired": 31,
+      "experience": 70,
+      "members": false,
+      "itemId": 1677,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Emerald",
+          "itemId": 1605,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1677
+    },
+    {
+      "name": "Ruby ring",
+      "category": "Gold Jewellery",
+      "levelRequired": 34,
+      "experience": 70,
+      "members": false,
+      "itemId": 1641,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Ruby",
+          "itemId": 1603,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1641
+    },
+    {
+      "name": "Ruby necklace",
+      "category": "Gold Jewellery",
+      "levelRequired": 40,
+      "experience": 75,
+      "members": false,
+      "itemId": 1660,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Ruby",
+          "itemId": 1603,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1660
+    },
+    {
+      "name": "Ruby bracelet",
+      "category": "Gold Jewellery",
+      "levelRequired": 42,
+      "experience": 80,
+      "members": false,
+      "itemId": 11085,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Ruby",
+          "itemId": 1603,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 11085
+    },
+    {
+      "name": "Ruby amulet (u)",
+      "category": "Gold Jewellery",
+      "levelRequired": 50,
+      "experience": 85,
+      "members": false,
+      "itemId": 1679,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Ruby",
+          "itemId": 1603,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1679
+    },
+    {
+      "name": "Diamond ring",
+      "category": "Gold Jewellery",
+      "levelRequired": 43,
+      "experience": 85,
+      "members": false,
+      "itemId": 1643,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Diamond",
+          "itemId": 1601,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1643
+    },
+    {
+      "name": "Diamond necklace",
+      "category": "Gold Jewellery",
+      "levelRequired": 56,
+      "experience": 90,
+      "members": false,
+      "itemId": 1662,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Diamond",
+          "itemId": 1601,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1662
+    },
+    {
+      "name": "Diamond bracelet",
+      "category": "Gold Jewellery",
+      "levelRequired": 58,
+      "experience": 95,
+      "members": false,
+      "itemId": 11092,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Diamond",
+          "itemId": 1601,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 11092
+    },
+    {
+      "name": "Diamond amulet (u)",
+      "category": "Gold Jewellery",
+      "levelRequired": 70,
+      "experience": 100,
+      "members": false,
+      "itemId": 1681,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Diamond",
+          "itemId": 1601,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1681
+    },
+    {
+      "name": "Dragonstone ring",
+      "category": "Gold Jewellery",
+      "levelRequired": 55,
+      "experience": 100,
+      "members": true,
+      "itemId": 1645,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Dragonstone",
+          "itemId": 1615,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1645
+    },
+    {
+      "name": "Dragon necklace",
+      "category": "Gold Jewellery",
+      "levelRequired": 72,
+      "experience": 105,
+      "members": true,
+      "itemId": 1664,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Dragonstone",
+          "itemId": 1615,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1664
+    },
+    {
+      "name": "Dragonstone bracelet",
+      "category": "Gold Jewellery",
+      "levelRequired": 74,
+      "experience": 110,
+      "members": true,
+      "itemId": 11115,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Dragonstone",
+          "itemId": 1615,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 11115
+    },
+    {
+      "name": "Dragonstone amulet (u)",
+      "category": "Gold Jewellery",
+      "levelRequired": 80,
+      "experience": 150,
+      "members": true,
+      "itemId": 1683,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Dragonstone",
+          "itemId": 1615,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1683
+    },
+    {
+      "name": "Onyx ring",
+      "category": "Gold Jewellery",
+      "levelRequired": 67,
+      "experience": 115,
+      "members": true,
+      "itemId": 6575,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Onyx",
+          "itemId": 6573,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 6575
+    },
+    {
+      "name": "Onyx necklace",
+      "category": "Gold Jewellery",
+      "levelRequired": 82,
+      "experience": 120,
+      "members": true,
+      "itemId": 6577,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Onyx",
+          "itemId": 6573,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 6577
+    },
+    {
+      "name": "Onyx bracelet",
+      "category": "Gold Jewellery",
+      "levelRequired": 84,
+      "experience": 125,
+      "members": true,
+      "itemId": 11130,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Onyx",
+          "itemId": 6573,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 11130
+    },
+    {
+      "name": "Onyx amulet (u)",
+      "category": "Gold Jewellery",
+      "levelRequired": 90,
+      "experience": 165,
+      "members": true,
+      "itemId": 6579,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Onyx",
+          "itemId": 6573,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 6579
+    },
+    {
+      "name": "Zenyte ring",
+      "category": "Gold Jewellery",
+      "levelRequired": 89,
+      "experience": 150,
+      "members": true,
+      "itemId": 19538,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Zenyte",
+          "itemId": 19493,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19538
+    },
+    {
+      "name": "Zenyte necklace",
+      "category": "Gold Jewellery",
+      "levelRequired": 92,
+      "experience": 165,
+      "members": true,
+      "itemId": 19535,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Zenyte",
+          "itemId": 19493,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19535
+    },
+    {
+      "name": "Zenyte bracelet",
+      "category": "Gold Jewellery",
+      "levelRequired": 95,
+      "experience": 180,
+      "members": true,
+      "itemId": 19532,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Zenyte",
+          "itemId": 19493,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19532
+    },
+    {
+      "name": "Zenyte amulet (u)",
+      "category": "Gold Jewellery",
+      "levelRequired": 98,
+      "experience": 200,
+      "members": true,
+      "itemId": 19501,
+      "ingredients": [
+        {
+          "name": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "name": "Zenyte",
+          "itemId": 19493,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19501
+    },
+    {
+      "name": "Beer glass",
+      "category": "Glass",
+      "levelRequired": 1,
+      "experience": 17.5,
+      "members": false,
+      "itemId": 1919,
+      "ingredients": [
+        {
+          "name": "Molten glass",
+          "itemId": 1775,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1919
+    },
+    {
+      "name": "Candle lantern",
+      "category": "Glass",
+      "levelRequired": 4,
+      "experience": 19,
+      "members": true,
+      "itemId": 4527,
+      "ingredients": [
+        {
+          "name": "Molten glass",
+          "itemId": 1775,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4527
+    },
+    {
+      "name": "Oil lamp",
+      "category": "Glass",
+      "levelRequired": 12,
+      "experience": 25,
+      "members": true,
+      "itemId": 4525,
+      "ingredients": [
+        {
+          "name": "Molten glass",
+          "itemId": 1775,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4525
+    },
+    {
+      "name": "Vial",
+      "category": "Glass",
+      "levelRequired": 33,
+      "experience": 35,
+      "members": false,
+      "itemId": 229,
+      "ingredients": [
+        {
+          "name": "Molten glass",
+          "itemId": 1775,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 229
+    },
+    {
+      "name": "Fishbowl",
+      "category": "Glass",
+      "levelRequired": 42,
+      "experience": 42.5,
+      "members": true,
+      "itemId": 6667,
+      "ingredients": [
+        {
+          "name": "Molten glass",
+          "itemId": 1775,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 6667
+    },
+    {
+      "name": "Unpowered staff orb",
+      "category": "Glass",
+      "levelRequired": 46,
+      "experience": 52.5,
+      "members": true,
+      "itemId": 567,
+      "ingredients": [
+        {
+          "name": "Molten glass",
+          "itemId": 1775,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 567
+    },
+    {
+      "name": "Lantern lens",
+      "category": "Glass",
+      "levelRequired": 49,
+      "experience": 55,
+      "members": true,
+      "itemId": 4542,
+      "ingredients": [
+        {
+          "name": "Molten glass",
+          "itemId": 1775,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4542
+    },
+    {
+      "name": "Dorgeshuun light orb",
+      "category": "Glass",
+      "levelRequired": 87,
+      "experience": 70,
+      "members": true,
+      "itemId": 10973,
+      "ingredients": [
+        {
+          "name": "Molten glass",
+          "itemId": 1775,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 10973
+    },
+    {
+      "name": "Pot (unfired)",
+      "category": "Pottery",
+      "levelRequired": 1,
+      "experience": 6.3,
+      "members": false,
+      "notes": "Soft clay → unfired pot",
+      "itemId": 1787,
+      "ingredients": [
+        {
+          "name": "Soft clay",
+          "itemId": 1761,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1787
+    },
+    {
+      "name": "Pot (fired)",
+      "category": "Pottery",
+      "levelRequired": 1,
+      "experience": 6.3,
+      "members": false,
+      "notes": "Unfired pot → pot",
+      "itemId": 1931,
+      "ingredients": [
+        {
+          "name": "Unfired pot",
+          "itemId": 1787,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1931
+    },
+    {
+      "name": "Pie dish (unfired)",
+      "category": "Pottery",
+      "levelRequired": 7,
+      "experience": 15,
+      "members": false,
+      "notes": "Soft clay → unfired pie dish",
+      "itemId": 1789,
+      "ingredients": [
+        {
+          "name": "Soft clay",
+          "itemId": 1761,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1789
+    },
+    {
+      "name": "Pie dish (fired)",
+      "category": "Pottery",
+      "levelRequired": 7,
+      "experience": 10,
+      "members": false,
+      "notes": "Unfired pie dish → pie dish",
+      "itemId": 2313,
+      "ingredients": [
+        {
+          "name": "Unfired pie dish",
+          "itemId": 1789,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2313
+    },
+    {
+      "name": "Bowl (unfired)",
+      "category": "Pottery",
+      "levelRequired": 8,
+      "experience": 18,
+      "members": false,
+      "notes": "Soft clay → unfired bowl",
+      "itemId": 1791,
+      "ingredients": [
+        {
+          "name": "Soft clay",
+          "itemId": 1761,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1791
+    },
+    {
+      "name": "Bowl (fired)",
+      "category": "Pottery",
+      "levelRequired": 8,
+      "experience": 15,
+      "members": false,
+      "notes": "Unfired bowl → bowl",
+      "itemId": 1923,
+      "ingredients": [
+        {
+          "name": "Unfired bowl",
+          "itemId": 1791,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1923
+    },
+    {
+      "name": "Water battlestaff",
+      "category": "Battlestaff",
+      "levelRequired": 54,
+      "experience": 100,
+      "members": true,
+      "itemId": 1395,
+      "ingredients": [
+        {
+          "name": "Battlestaff",
+          "itemId": 1391,
+          "quantity": 1
+        },
+        {
+          "name": "Water orb",
+          "itemId": 571,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1395
+    },
+    {
+      "name": "Earth battlestaff",
+      "category": "Battlestaff",
+      "levelRequired": 58,
+      "experience": 112.5,
+      "members": true,
+      "itemId": 1399,
+      "ingredients": [
+        {
+          "name": "Battlestaff",
+          "itemId": 1391,
+          "quantity": 1
+        },
+        {
+          "name": "Earth orb",
+          "itemId": 575,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1399
+    },
+    {
+      "name": "Fire battlestaff",
+      "category": "Battlestaff",
+      "levelRequired": 62,
+      "experience": 125,
+      "members": true,
+      "itemId": 1393,
+      "ingredients": [
+        {
+          "name": "Battlestaff",
+          "itemId": 1391,
+          "quantity": 1
+        },
+        {
+          "name": "Fire orb",
+          "itemId": 569,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1393
+    },
+    {
+      "name": "Air battlestaff",
+      "category": "Battlestaff",
+      "levelRequired": 66,
+      "experience": 137.5,
+      "members": true,
+      "itemId": 1397,
+      "ingredients": [
+        {
+          "name": "Battlestaff",
+          "itemId": 1391,
+          "quantity": 1
+        },
+        {
+          "name": "Air orb",
+          "itemId": 573,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1397
+    },
+    {
+      "name": "Ball of wool",
+      "category": "Spinning",
+      "levelRequired": 1,
+      "experience": 2.5,
+      "members": false,
+      "itemId": 1759,
+      "ingredients": [
+        {
+          "name": "Wool",
+          "itemId": 1737,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1759
+    },
+    {
+      "name": "Bow string",
+      "category": "Spinning",
+      "levelRequired": 10,
+      "experience": 15,
+      "members": true,
+      "itemId": 1777,
+      "ingredients": [
+        {
+          "name": "Flax",
+          "itemId": 1779,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1777
+    },
+    {
+      "name": "Crossbow string",
+      "category": "Spinning",
+      "levelRequired": 10,
+      "experience": 15,
+      "members": true,
+      "itemId": 9438,
+      "ingredients": [
+        {
+          "name": "Sinew",
+          "itemId": 9436,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9438
+    },
+    {
+      "name": "Magic string",
+      "category": "Spinning",
+      "levelRequired": 19,
+      "experience": 30,
+      "members": true,
+      "itemId": 6038,
+      "ingredients": [
+        {
+          "name": "Magic roots",
+          "itemId": 6032,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 6038
+    },
+    {
+      "name": "Snakeskin boots",
+      "category": "Snakeskin",
+      "levelRequired": 45,
+      "experience": 30,
+      "members": true,
+      "itemId": 6328,
+      "ingredients": [
+        {
+          "name": "Snakeskin",
+          "itemId": 6287,
+          "quantity": 6
+        }
+      ],
+      "outputItemId": 6328
+    },
+    {
+      "name": "Snakeskin vambraces",
+      "category": "Snakeskin",
+      "levelRequired": 47,
+      "experience": 35,
+      "members": true,
+      "itemId": 6330,
+      "ingredients": [
+        {
+          "name": "Snakeskin",
+          "itemId": 6287,
+          "quantity": 8
+        }
+      ],
+      "outputItemId": 6330
+    },
+    {
+      "name": "Snakeskin bandana",
+      "category": "Snakeskin",
+      "levelRequired": 48,
+      "experience": 45,
+      "members": true,
+      "itemId": 6326,
+      "ingredients": [
+        {
+          "name": "Snakeskin",
+          "itemId": 6287,
+          "quantity": 5
+        }
+      ],
+      "outputItemId": 6326
+    },
+    {
+      "name": "Snakeskin chaps",
+      "category": "Snakeskin",
+      "levelRequired": 51,
+      "experience": 50,
+      "members": true,
+      "itemId": 6324,
+      "ingredients": [
+        {
+          "name": "Snakeskin",
+          "itemId": 6287,
+          "quantity": 12
+        }
+      ],
+      "outputItemId": 6324
+    },
+    {
+      "name": "Snakeskin body",
+      "category": "Snakeskin",
+      "levelRequired": 53,
+      "experience": 55,
+      "members": true,
+      "itemId": 6322,
+      "ingredients": [
+        {
+          "name": "Snakeskin",
+          "itemId": 6287,
+          "quantity": 15
+        }
+      ],
+      "outputItemId": 6322
+    },
+    {
+      "name": "Snakeskin shield",
+      "category": "Snakeskin",
+      "levelRequired": 56,
+      "experience": 100,
+      "members": true,
+      "itemId": 22284,
+      "ingredients": [
+        {
+          "name": "Snakeskin",
+          "itemId": 6287,
+          "quantity": 2
+        },
+        {
+          "name": "Willow shield",
+          "itemId": 22254,
+          "quantity": 1
+        },
+        {
+          "name": "Iron nails",
+          "itemId": 4820,
+          "quantity": 15
+        }
+      ],
+      "outputItemId": 22284
+    }
+  ],
+  "quests": [],
+  "outfit": null
+}

@@ -1,0 +1,109 @@
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" routerLink="/" aria-label="OSRS Calc Tool, home">
+      <span class="brand__mark" aria-hidden="true">OC</span>
+      <span class="brand__name">OSRS Calc Tool</span>
+    </a>
+
+    <nav
+      id="site-nav"
+      class="nav"
+      [class.nav--open]="drawerOpen()"
+      aria-label="Main"
+      (click)="onNavClick($event)"
+    >
+      <ul class="nav__list">
+        <li #menuItem class="nav__item">
+          <button
+            #menuButton
+            type="button"
+            class="nav__link nav__button"
+            aria-controls="calculator-menu"
+            [attr.aria-expanded]="menuOpen()"
+            (click)="toggleMenu()"
+          >
+            Calculators
+            <app-icon
+              class="nav__chevron"
+              [class.nav__chevron--open]="menuOpen()"
+              name="chevron-down"
+            />
+          </button>
+          <div id="calculator-menu" class="menu" [hidden]="!menuOpen()">
+            <div class="menu__inner">
+              <ul class="menu__grid">
+                @for (calculator of calculators; track calculator.path) {
+                  <li>
+                    <a
+                      class="menu__link"
+                      [routerLink]="calculator.path"
+                      routerLinkActive="is-active"
+                      ariaCurrentWhenActive="page"
+                      >{{ calculator.label }}</a
+                    >
+                  </li>
+                }
+              </ul>
+              <a class="menu__all" routerLink="/skills">See all calculators</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item">
+          <a
+            class="nav__link"
+            routerLink="/xp-table"
+            routerLinkActive="is-active"
+            ariaCurrentWhenActive="page"
+            >XP Table</a
+          >
+        </li>
+        <li class="nav__item">
+          <a
+            class="nav__link"
+            routerLink="/guides"
+            routerLinkActive="is-active"
+            ariaCurrentWhenActive="page"
+            >Guides</a
+          >
+        </li>
+        <li class="nav__item">
+          <a
+            class="nav__link"
+            routerLink="/about"
+            routerLinkActive="is-active"
+            ariaCurrentWhenActive="page"
+            >About</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <div class="theme-control" role="group" aria-label="Colour theme">
+        @for (option of themeOptions; track option.value) {
+          <button
+            type="button"
+            class="theme-control__button"
+            [attr.aria-pressed]="themeService.theme() === option.value"
+            [attr.aria-label]="option.label"
+            [attr.title]="option.label"
+            (click)="setTheme(option.value)"
+          >
+            <app-icon [name]="option.icon" />
+          </button>
+        }
+      </div>
+      <button
+        #drawerButton
+        type="button"
+        class="hamburger"
+        aria-controls="site-nav"
+        aria-label="Menu"
+        [attr.aria-expanded]="drawerOpen()"
+        (click)="toggleDrawer()"
+      >
+        <app-icon [name]="drawerOpen() ? 'close' : 'menu'" />
+      </button>
+    </div>
+  </div>
+</header>

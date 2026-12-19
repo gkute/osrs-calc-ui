@@ -1,0 +1,103 @@
+<app-breadcrumbs [items]="crumbs" />
+
+<h1>Skilling outfits and XP bonuses</h1>
+
+@if (entries().length > 0) {
+  <div class="prose">
+    <p class="lead">
+      The XP-bonus outfits and equipment in our data: which pieces count, what each adds and what
+      the full set adds on top.
+    </p>
+    <p>
+      {{ summary() }} In each calculator you tick the pieces you own. Each ticked piece adds its
+      percentage to the XP bonus the table applies, and ticking every piece of an outfit also adds
+      the set bonus.
+    </p>
+  </div>
+
+  <h2>Outfits at a glance</h2>
+  <div class="data-table-wrap">
+    <table>
+      <caption class="visually-hidden">
+        Skilling outfits with their set bonus and maximum total
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Skill</th>
+          <th scope="col">Outfit</th>
+          <th scope="col" class="num">Pieces</th>
+          <th scope="col" class="num">Set bonus</th>
+          <th scope="col" class="num">Total with every piece</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (entry of outfits(); track entry.slug) {
+          <tr>
+            <th scope="row">
+              <a [routerLink]="['/skills', entry.slug]">{{ entry.skill }}</a>
+            </th>
+            <td>{{ entry.outfit.outfitName }}</td>
+            <td class="num">{{ entry.outfit.pieces.length }}</td>
+            <td class="num">{{ formatNumber(entry.outfit.fullSetBonusPercent) }}%</td>
+            <td class="num">{{ formatNumber(entry.total) }}%</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <app-ad-slot [slot]="adSlotId" />
+
+  @for (entry of outfits(); track entry.slug) {
+    <h2 [id]="entry.slug">{{ entry.outfit.outfitName }} outfit ({{ entry.skill }})</h2>
+    <div class="data-table-wrap">
+      <table>
+        <caption class="visually-hidden">
+          {{
+            entry.outfit.outfitName
+          }}
+          pieces and their XP bonus
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Piece</th>
+            <th scope="col" class="num">XP bonus</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (piece of entry.outfit.pieces; track piece.name) {
+            <tr>
+              <th scope="row">{{ piece.name }}</th>
+              <td class="num">{{ formatNumber(piece.bonusPercent) }}%</td>
+            </tr>
+          }
+          <tr>
+            <th scope="row">Full set bonus</th>
+            <td class="num">{{ formatNumber(entry.outfit.fullSetBonusPercent) }}%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="prose">
+      @if (entry.outfit.notes) {
+        Note in the data: {{ entry.outfit.notes }}.
+      }
+      Try it in the <a [routerLink]="['/skills', entry.slug]">{{ entry.skill }} calculator</a>.
+    </p>
+  }
+
+  @for (entry of gauntlets(); track entry.slug) {
+    <h2 [id]="entry.slug + '-gauntlets'">{{ entry.outfit.outfitName }} ({{ entry.skill }})</h2>
+    <div class="prose">
+      <p>
+        The {{ entry.skill }} data has one equipment option instead of an outfit:
+        {{ entry.outfit.pieces[0].name.toLowerCase() }}. It carries no percentage bonus. The note in
+        the data reads “{{ entry.outfit.notes }}”, and the {{ entry.skill }} calculator applies it
+        to the Gold bar method only. Try it in the
+        <a [routerLink]="['/skills', entry.slug]">{{ entry.skill }} calculator</a>.
+      </p>
+    </div>
+  }
+} @else {
+  <p class="notice">The outfit data could not be loaded. Reload the page to try again.</p>
+}

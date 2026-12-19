@@ -1,0 +1,2146 @@
+{
+  "skill": "herblore",
+  "actions": [
+    {
+      "name": "Clean guam leaf",
+      "category": "Clean Herb",
+      "levelRequired": 3,
+      "experience": 2.5,
+      "ingredients": [
+        {
+          "name": "Grimy guam leaf",
+          "itemId": 199,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 249,
+      "materialsDisplay": "Grimy guam leaf"
+    },
+    {
+      "name": "Clean marrentill",
+      "category": "Clean Herb",
+      "levelRequired": 5,
+      "experience": 3.8,
+      "ingredients": [
+        {
+          "name": "Grimy marrentill",
+          "itemId": 201,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 251,
+      "materialsDisplay": "Grimy marrentill"
+    },
+    {
+      "name": "Clean tarromin",
+      "category": "Clean Herb",
+      "levelRequired": 11,
+      "experience": 5,
+      "ingredients": [
+        {
+          "name": "Grimy tarromin",
+          "itemId": 203,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 253,
+      "materialsDisplay": "Grimy tarromin"
+    },
+    {
+      "name": "Clean harralander",
+      "category": "Clean Herb",
+      "levelRequired": 20,
+      "experience": 6.3,
+      "ingredients": [
+        {
+          "name": "Grimy harralander",
+          "itemId": 205,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 255,
+      "materialsDisplay": "Grimy harralander"
+    },
+    {
+      "name": "Clean ranarr weed",
+      "category": "Clean Herb",
+      "levelRequired": 25,
+      "experience": 7.5,
+      "ingredients": [
+        {
+          "name": "Grimy ranarr weed",
+          "itemId": 207,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 257,
+      "materialsDisplay": "Grimy ranarr weed"
+    },
+    {
+      "name": "Clean toadflax",
+      "category": "Clean Herb",
+      "levelRequired": 30,
+      "experience": 8,
+      "ingredients": [
+        {
+          "name": "Grimy toadflax",
+          "itemId": 3049,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2998,
+      "materialsDisplay": "Grimy toadflax"
+    },
+    {
+      "name": "Clean irit leaf",
+      "category": "Clean Herb",
+      "levelRequired": 40,
+      "experience": 8.8,
+      "ingredients": [
+        {
+          "name": "Grimy irit leaf",
+          "itemId": 209,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 259,
+      "materialsDisplay": "Grimy irit leaf"
+    },
+    {
+      "name": "Clean avantoe",
+      "category": "Clean Herb",
+      "levelRequired": 48,
+      "experience": 10,
+      "ingredients": [
+        {
+          "name": "Grimy avantoe",
+          "itemId": 211,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 261,
+      "materialsDisplay": "Grimy avantoe"
+    },
+    {
+      "name": "Clean kwuarm",
+      "category": "Clean Herb",
+      "levelRequired": 54,
+      "experience": 11.3,
+      "ingredients": [
+        {
+          "name": "Grimy kwuarm",
+          "itemId": 213,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 263,
+      "materialsDisplay": "Grimy kwuarm"
+    },
+    {
+      "name": "Clean huasca",
+      "category": "Clean Herb",
+      "levelRequired": 58,
+      "experience": 11.8,
+      "ingredients": [
+        {
+          "name": "Grimy huasca",
+          "itemId": 30094,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 30097,
+      "materialsDisplay": "Grimy huasca"
+    },
+    {
+      "name": "Clean snapdragon",
+      "category": "Clean Herb",
+      "levelRequired": 59,
+      "experience": 11.8,
+      "ingredients": [
+        {
+          "name": "Grimy snapdragon",
+          "itemId": 3051,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 3000,
+      "materialsDisplay": "Grimy snapdragon"
+    },
+    {
+      "name": "Clean cadantine",
+      "category": "Clean Herb",
+      "levelRequired": 65,
+      "experience": 12.5,
+      "ingredients": [
+        {
+          "name": "Grimy cadantine",
+          "itemId": 215,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 265,
+      "materialsDisplay": "Grimy cadantine"
+    },
+    {
+      "name": "Clean lantadyme",
+      "category": "Clean Herb",
+      "levelRequired": 67,
+      "experience": 13.1,
+      "ingredients": [
+        {
+          "name": "Grimy lantadyme",
+          "itemId": 2485,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2481,
+      "materialsDisplay": "Grimy lantadyme"
+    },
+    {
+      "name": "Clean dwarf weed",
+      "category": "Clean Herb",
+      "levelRequired": 70,
+      "experience": 13.8,
+      "ingredients": [
+        {
+          "name": "Grimy dwarf weed",
+          "itemId": 217,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 267,
+      "materialsDisplay": "Grimy dwarf weed"
+    },
+    {
+      "name": "Clean torstol",
+      "category": "Clean Herb",
+      "levelRequired": 75,
+      "experience": 15,
+      "ingredients": [
+        {
+          "name": "Grimy torstol",
+          "itemId": 219,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 269,
+      "materialsDisplay": "Grimy torstol"
+    },
+    {
+      "name": "Guam potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 3,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Guam leaf",
+          "itemId": 249,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 91,
+      "materialsDisplay": "Guam leaf + Vial of water"
+    },
+    {
+      "name": "Marrentill potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 5,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Marrentill",
+          "itemId": 251,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 93,
+      "materialsDisplay": "Marrentill + Vial of water"
+    },
+    {
+      "name": "Tarromin potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 12,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Tarromin",
+          "itemId": 253,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 95,
+      "materialsDisplay": "Tarromin + Vial of water"
+    },
+    {
+      "name": "Harralander potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 22,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Harralander",
+          "itemId": 255,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 97,
+      "materialsDisplay": "Harralander + Vial of water"
+    },
+    {
+      "name": "Ranarr potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 30,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Ranarr weed",
+          "itemId": 257,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 99,
+      "materialsDisplay": "Ranarr weed + Vial of water"
+    },
+    {
+      "name": "Toadflax potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 34,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Toadflax",
+          "itemId": 2998,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 3002,
+      "materialsDisplay": "Toadflax + Vial of water"
+    },
+    {
+      "name": "Irit potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 45,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Irit leaf",
+          "itemId": 259,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 101,
+      "materialsDisplay": "Irit leaf + Vial of water"
+    },
+    {
+      "name": "Avantoe potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 50,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Avantoe",
+          "itemId": 261,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 103,
+      "materialsDisplay": "Avantoe + Vial of water"
+    },
+    {
+      "name": "Kwuarm potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 55,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Kwuarm",
+          "itemId": 263,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 105,
+      "materialsDisplay": "Kwuarm + Vial of water"
+    },
+    {
+      "name": "Huasca potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 58,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Huasca",
+          "itemId": 30097,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 30100,
+      "materialsDisplay": "Huasca + Vial of water"
+    },
+    {
+      "name": "Snapdragon potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 63,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Snapdragon",
+          "itemId": 3000,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 3004,
+      "materialsDisplay": "Snapdragon + Vial of water"
+    },
+    {
+      "name": "Cadantine potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 66,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Cadantine",
+          "itemId": 265,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 107,
+      "materialsDisplay": "Cadantine + Vial of water"
+    },
+    {
+      "name": "Cadantine blood potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 80,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Cadantine",
+          "itemId": 265,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of blood",
+          "itemId": 22446,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 22443,
+      "materialsDisplay": "Cadantine + Vial of blood"
+    },
+    {
+      "name": "Lantadyme potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 69,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Lantadyme",
+          "itemId": 2481,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2483,
+      "materialsDisplay": "Lantadyme + Vial of water"
+    },
+    {
+      "name": "Dwarf weed potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 72,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Dwarf weed",
+          "itemId": 267,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 109,
+      "materialsDisplay": "Dwarf weed + Vial of water"
+    },
+    {
+      "name": "Torstol potion (unf)",
+      "category": "Unfinished Potion",
+      "levelRequired": 78,
+      "experience": 0,
+      "ingredients": [
+        {
+          "name": "Torstol",
+          "itemId": 269,
+          "quantity": 1
+        },
+        {
+          "name": "Vial of water",
+          "itemId": 227,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 111,
+      "materialsDisplay": "Torstol + Vial of water"
+    },
+    {
+      "name": "Attack potion",
+      "category": "Potion",
+      "levelRequired": 3,
+      "experience": 25,
+      "ingredients": [
+        {
+          "name": "Guam leaf",
+          "itemId": 249,
+          "quantity": 1
+        },
+        {
+          "name": "Eye of newt",
+          "itemId": 221,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Guam potion (unf)",
+        "itemId": 91,
+        "quantity": 1
+      },
+      "outputItemId": 121,
+      "materialsDisplay": "Guam leaf + Eye of newt"
+    },
+    {
+      "name": "Antipoison",
+      "category": "Potion",
+      "levelRequired": 5,
+      "experience": 37.5,
+      "ingredients": [
+        {
+          "name": "Marrentill",
+          "itemId": 251,
+          "quantity": 1
+        },
+        {
+          "name": "Unicorn horn dust",
+          "itemId": 235,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Marrentill potion (unf)",
+        "itemId": 93,
+        "quantity": 1
+      },
+      "outputItemId": 175,
+      "materialsDisplay": "Marrentill + Unicorn horn dust"
+    },
+    {
+      "name": "Relicym's balm",
+      "category": "Potion",
+      "levelRequired": 8,
+      "experience": 40,
+      "ingredients": [
+        {
+          "name": "Rogue's purse",
+          "quantity": 1
+        },
+        {
+          "name": "Snake weed",
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4844,
+      "materialsDisplay": "Rogue's purse + Snake weed"
+    },
+    {
+      "name": "Strength potion",
+      "category": "Potion",
+      "levelRequired": 12,
+      "experience": 50,
+      "ingredients": [
+        {
+          "name": "Tarromin",
+          "itemId": 253,
+          "quantity": 1
+        },
+        {
+          "name": "Limpwurt root",
+          "itemId": 225,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Tarromin potion (unf)",
+        "itemId": 95,
+        "quantity": 1
+      },
+      "outputItemId": 115,
+      "materialsDisplay": "Tarromin + Limpwurt root"
+    },
+    {
+      "name": "Serum 207",
+      "category": "Potion",
+      "levelRequired": 15,
+      "experience": 50,
+      "ingredients": [
+        {
+          "name": "Tarromin",
+          "itemId": 253,
+          "quantity": 1
+        },
+        {
+          "name": "Ashes",
+          "itemId": 592,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Tarromin potion (unf)",
+        "itemId": 95,
+        "quantity": 1
+      },
+      "outputItemId": 3410,
+      "materialsDisplay": "Tarromin + Ashes"
+    },
+    {
+      "name": "Guthix rest tea",
+      "category": "Potion",
+      "levelRequired": 18,
+      "experience": 59,
+      "ingredients": [
+        {
+          "name": "Harralander",
+          "itemId": 255,
+          "quantity": 1
+        },
+        {
+          "name": "Guam leaf",
+          "itemId": 249,
+          "quantity": 2
+        },
+        {
+          "name": "Marrentill",
+          "itemId": 251,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 4419,
+      "materialsDisplay": "Harralander + Guam leaf x2 + Marrentill"
+    },
+    {
+      "name": "Compost potion",
+      "category": "Potion",
+      "levelRequired": 22,
+      "experience": 60,
+      "ingredients": [
+        {
+          "name": "Harralander",
+          "itemId": 255,
+          "quantity": 1
+        },
+        {
+          "name": "Volcanic ash",
+          "itemId": 21622,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Harralander potion (unf)",
+        "itemId": 97,
+        "quantity": 1
+      },
+      "outputItemId": 6472,
+      "materialsDisplay": "Harralander + Volcanic ash"
+    },
+    {
+      "name": "Restore potion",
+      "category": "Potion",
+      "levelRequired": 22,
+      "experience": 62.5,
+      "ingredients": [
+        {
+          "name": "Harralander",
+          "itemId": 255,
+          "quantity": 1
+        },
+        {
+          "name": "Red spiders' eggs",
+          "itemId": 223,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Harralander potion (unf)",
+        "itemId": 97,
+        "quantity": 1
+      },
+      "outputItemId": 127,
+      "materialsDisplay": "Harralander + Red spiders' eggs"
+    },
+    {
+      "name": "Guthix balance",
+      "category": "Potion",
+      "levelRequired": 22,
+      "experience": 50,
+      "ingredients": [
+        {
+          "name": "Restore potion(3)",
+          "itemId": 127,
+          "quantity": 1
+        },
+        {
+          "name": "Garlic",
+          "itemId": 1550,
+          "quantity": 1
+        },
+        {
+          "name": "Silver dust",
+          "itemId": 7650,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 7662,
+      "materialsDisplay": "Restore potion(3) + Garlic + Silver dust"
+    },
+    {
+      "name": "Blamish oil",
+      "category": "Potion",
+      "levelRequired": 25,
+      "experience": 80,
+      "ingredients": [
+        {
+          "name": "Harralander",
+          "itemId": 255,
+          "quantity": 1
+        },
+        {
+          "name": "Blamish snail slime",
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Harralander potion (unf)",
+        "itemId": 97,
+        "quantity": 1
+      },
+      "materialsDisplay": "Harralander + Blamish snail slime"
+    },
+    {
+      "name": "Energy potion",
+      "category": "Potion",
+      "levelRequired": 26,
+      "experience": 67.5,
+      "ingredients": [
+        {
+          "name": "Harralander",
+          "itemId": 255,
+          "quantity": 1
+        },
+        {
+          "name": "Chocolate dust",
+          "itemId": 1975,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Harralander potion (unf)",
+        "itemId": 97,
+        "quantity": 1
+      },
+      "outputItemId": 3010,
+      "materialsDisplay": "Harralander + Chocolate dust"
+    },
+    {
+      "name": "Defence potion",
+      "category": "Potion",
+      "levelRequired": 30,
+      "experience": 75,
+      "ingredients": [
+        {
+          "name": "Ranarr weed",
+          "itemId": 257,
+          "quantity": 1
+        },
+        {
+          "name": "White berries",
+          "itemId": 239,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Ranarr potion (unf)",
+        "itemId": 99,
+        "quantity": 1
+      },
+      "outputItemId": 133,
+      "materialsDisplay": "Ranarr weed + White berries"
+    },
+    {
+      "name": "Agility potion",
+      "category": "Potion",
+      "levelRequired": 34,
+      "experience": 80,
+      "ingredients": [
+        {
+          "name": "Toadflax",
+          "itemId": 2998,
+          "quantity": 1
+        },
+        {
+          "name": "Toad's legs",
+          "itemId": 2152,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Toadflax potion (unf)",
+        "itemId": 3002,
+        "quantity": 1
+      },
+      "outputItemId": 3034,
+      "materialsDisplay": "Toadflax + Toad's legs"
+    },
+    {
+      "name": "Combat potion",
+      "category": "Potion",
+      "levelRequired": 36,
+      "experience": 84,
+      "ingredients": [
+        {
+          "name": "Harralander",
+          "itemId": 255,
+          "quantity": 1
+        },
+        {
+          "name": "Goat horn dust",
+          "itemId": 9736,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Harralander potion (unf)",
+        "itemId": 97,
+        "quantity": 1
+      },
+      "outputItemId": 9741,
+      "materialsDisplay": "Harralander + Goat horn dust"
+    },
+    {
+      "name": "Prayer potion",
+      "category": "Potion",
+      "levelRequired": 38,
+      "experience": 87.5,
+      "ingredients": [
+        {
+          "name": "Ranarr weed",
+          "itemId": 257,
+          "quantity": 1
+        },
+        {
+          "name": "Snape grass",
+          "itemId": 231,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Ranarr potion (unf)",
+        "itemId": 99,
+        "quantity": 1
+      },
+      "outputItemId": 139,
+      "materialsDisplay": "Ranarr weed + Snape grass"
+    },
+    {
+      "name": "Super attack",
+      "category": "Potion",
+      "levelRequired": 45,
+      "experience": 100,
+      "ingredients": [
+        {
+          "name": "Irit leaf",
+          "itemId": 259,
+          "quantity": 1
+        },
+        {
+          "name": "Eye of newt",
+          "itemId": 221,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Irit potion (unf)",
+        "itemId": 101,
+        "quantity": 1
+      },
+      "outputItemId": 145,
+      "materialsDisplay": "Irit leaf + Eye of newt"
+    },
+    {
+      "name": "Superantipoison",
+      "category": "Potion",
+      "levelRequired": 48,
+      "experience": 106.3,
+      "ingredients": [
+        {
+          "name": "Irit leaf",
+          "itemId": 259,
+          "quantity": 1
+        },
+        {
+          "name": "Unicorn horn dust",
+          "itemId": 235,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Irit potion (unf)",
+        "itemId": 101,
+        "quantity": 1
+      },
+      "outputItemId": 181,
+      "materialsDisplay": "Irit leaf + Unicorn horn dust"
+    },
+    {
+      "name": "Fishing potion",
+      "category": "Potion",
+      "levelRequired": 50,
+      "experience": 112.5,
+      "ingredients": [
+        {
+          "name": "Avantoe",
+          "itemId": 261,
+          "quantity": 1
+        },
+        {
+          "name": "Snape grass",
+          "itemId": 231,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Avantoe potion (unf)",
+        "itemId": 103,
+        "quantity": 1
+      },
+      "outputItemId": 151,
+      "materialsDisplay": "Avantoe + Snape grass"
+    },
+    {
+      "name": "Super energy",
+      "category": "Potion",
+      "levelRequired": 52,
+      "experience": 117.5,
+      "ingredients": [
+        {
+          "name": "Avantoe",
+          "itemId": 261,
+          "quantity": 1
+        },
+        {
+          "name": "Mort myre fungus",
+          "itemId": 2970,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Avantoe potion (unf)",
+        "itemId": 103,
+        "quantity": 1
+      },
+      "outputItemId": 3018,
+      "materialsDisplay": "Avantoe + Mort myre fungus"
+    },
+    {
+      "name": "Hunter potion",
+      "category": "Potion",
+      "levelRequired": 53,
+      "experience": 120,
+      "ingredients": [
+        {
+          "name": "Avantoe",
+          "itemId": 261,
+          "quantity": 1
+        },
+        {
+          "name": "Kebbit teeth dust",
+          "itemId": 10111,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Avantoe potion (unf)",
+        "itemId": 103,
+        "quantity": 1
+      },
+      "outputItemId": 10000,
+      "materialsDisplay": "Avantoe + Kebbit teeth dust"
+    },
+    {
+      "name": "Goading potion",
+      "category": "Potion",
+      "levelRequired": 54,
+      "experience": 132,
+      "ingredients": [
+        {
+          "name": "Harralander",
+          "itemId": 255,
+          "quantity": 1
+        },
+        {
+          "name": "Aldarium",
+          "itemId": 29993,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Harralander potion (unf)",
+        "itemId": 97,
+        "quantity": 1
+      },
+      "outputItemId": 30140,
+      "materialsDisplay": "Harralander + Aldarium"
+    },
+    {
+      "name": "Super strength",
+      "category": "Potion",
+      "levelRequired": 55,
+      "experience": 125,
+      "ingredients": [
+        {
+          "name": "Kwuarm",
+          "itemId": 263,
+          "quantity": 1
+        },
+        {
+          "name": "Limpwurt root",
+          "itemId": 225,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Kwuarm potion (unf)",
+        "itemId": 105,
+        "quantity": 1
+      },
+      "outputItemId": 157,
+      "materialsDisplay": "Kwuarm + Limpwurt root"
+    },
+    {
+      "name": "Haemostatic poultice",
+      "category": "Potion",
+      "levelRequired": 56,
+      "experience": 27,
+      "ingredients": [
+        {
+          "name": "Elkhorn coral",
+          "itemId": 31481,
+          "quantity": 1
+        },
+        {
+          "name": "Squid paste",
+          "itemId": 31569,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 31587,
+      "materialsDisplay": "Elkhorn coral + Squid paste"
+    },
+    {
+      "name": "Haemostatic dressing",
+      "category": "Potion",
+      "levelRequired": 56,
+      "experience": 100,
+      "ingredients": [
+        {
+          "name": "Haemostatic poultice",
+          "itemId": 31587,
+          "quantity": 1
+        },
+        {
+          "name": "Cotton yarn",
+          "itemId": 31469,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 31593,
+      "materialsDisplay": "Haemostatic poultice + Cotton yarn"
+    },
+    {
+      "name": "Prayer regeneration potion",
+      "category": "Potion",
+      "levelRequired": 58,
+      "experience": 132,
+      "ingredients": [
+        {
+          "name": "Huasca",
+          "itemId": 30097,
+          "quantity": 1
+        },
+        {
+          "name": "Aldarium",
+          "itemId": 29993,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Huasca potion (unf)",
+        "itemId": 30100,
+        "quantity": 1
+      },
+      "outputItemId": 30128,
+      "materialsDisplay": "Huasca + Aldarium"
+    },
+    {
+      "name": "Weapon poison",
+      "category": "Potion",
+      "levelRequired": 60,
+      "experience": 137.5,
+      "ingredients": [
+        {
+          "name": "Kwuarm",
+          "itemId": 263,
+          "quantity": 1
+        },
+        {
+          "name": "Dragon scale dust",
+          "itemId": 241,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Kwuarm potion (unf)",
+        "itemId": 105,
+        "quantity": 1
+      },
+      "outputItemId": 187,
+      "materialsDisplay": "Kwuarm + Dragon scale dust"
+    },
+    {
+      "name": "Super fishing potion",
+      "category": "Potion",
+      "levelRequired": 62,
+      "experience": 140.5,
+      "ingredients": [
+        {
+          "name": "Pillar coral",
+          "itemId": 31484,
+          "quantity": 1
+        },
+        {
+          "name": "Haddock eye",
+          "itemId": 32357,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 31605,
+      "materialsDisplay": "Pillar coral + Haddock eye"
+    },
+    {
+      "name": "Super restore",
+      "category": "Potion",
+      "levelRequired": 63,
+      "experience": 142.5,
+      "ingredients": [
+        {
+          "name": "Snapdragon",
+          "itemId": 3000,
+          "quantity": 1
+        },
+        {
+          "name": "Red spiders' eggs",
+          "itemId": 223,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Snapdragon potion (unf)",
+        "itemId": 3004,
+        "quantity": 1
+      },
+      "outputItemId": 3026,
+      "materialsDisplay": "Snapdragon + Red spiders' eggs"
+    },
+    {
+      "name": "Sanfew serum",
+      "category": "Potion",
+      "levelRequired": 65,
+      "experience": 160,
+      "ingredients": [
+        {
+          "name": "Super restore(4)",
+          "itemId": 3024,
+          "quantity": 1
+        },
+        {
+          "name": "Unicorn horn dust",
+          "itemId": 235,
+          "quantity": 1
+        },
+        {
+          "name": "Snake weed",
+          "quantity": 1
+        },
+        {
+          "name": "Nail beast nails",
+          "itemId": 10937,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 10925,
+      "materialsDisplay": "Super restore(4) + Unicorn horn dust + Snake weed + Nail beast nails"
+    },
+    {
+      "name": "Super defence",
+      "category": "Potion",
+      "levelRequired": 66,
+      "experience": 150,
+      "ingredients": [
+        {
+          "name": "Cadantine",
+          "itemId": 265,
+          "quantity": 1
+        },
+        {
+          "name": "White berries",
+          "itemId": 239,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Cadantine potion (unf)",
+        "itemId": 107,
+        "quantity": 1
+      },
+      "outputItemId": 163,
+      "materialsDisplay": "Cadantine + White berries"
+    },
+    {
+      "name": "Extreme energy potion",
+      "category": "Potion",
+      "levelRequired": 66,
+      "experience": 84,
+      "ingredients": [
+        {
+          "name": "Super energy(4)",
+          "itemId": 3016,
+          "quantity": 1
+        },
+        {
+          "name": "Yellow fin",
+          "itemId": 32360,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 31614,
+      "materialsDisplay": "Super energy(4) + Yellow fin"
+    },
+    {
+      "name": "Super hunter potion",
+      "category": "Potion",
+      "levelRequired": 67,
+      "experience": 154,
+      "ingredients": [
+        {
+          "name": "Pillar coral",
+          "itemId": 31484,
+          "quantity": 1
+        },
+        {
+          "name": "Crab paste",
+          "itemId": 31708,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 31629,
+      "materialsDisplay": "Pillar coral + Crab paste"
+    },
+    {
+      "name": "Antidote+",
+      "category": "Potion",
+      "levelRequired": 68,
+      "experience": 155,
+      "ingredients": [
+        {
+          "name": "Toadflax",
+          "itemId": 2998,
+          "quantity": 1
+        },
+        {
+          "name": "Yew roots",
+          "itemId": 6049,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Toadflax potion (unf)",
+        "itemId": 3002,
+        "quantity": 1
+      },
+      "outputItemId": 5945,
+      "materialsDisplay": "Toadflax + Yew roots"
+    },
+    {
+      "name": "Antifire potion",
+      "category": "Potion",
+      "levelRequired": 69,
+      "experience": 157.5,
+      "ingredients": [
+        {
+          "name": "Lantadyme",
+          "itemId": 2481,
+          "quantity": 1
+        },
+        {
+          "name": "Dragon scale dust",
+          "itemId": 241,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Lantadyme potion (unf)",
+        "itemId": 2483,
+        "quantity": 1
+      },
+      "outputItemId": 2454,
+      "materialsDisplay": "Lantadyme + Dragon scale dust"
+    },
+    {
+      "name": "Divine super attack potion",
+      "category": "Potion",
+      "levelRequired": 70,
+      "experience": 2,
+      "ingredients": [
+        {
+          "name": "Super attack(4)",
+          "itemId": 2436,
+          "quantity": 1
+        },
+        {
+          "name": "Crystal dust",
+          "itemId": 23964,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 23685,
+      "materialsDisplay": "Super attack(4) + Crystal dust"
+    },
+    {
+      "name": "Divine super defence potion",
+      "category": "Potion",
+      "levelRequired": 70,
+      "experience": 2,
+      "ingredients": [
+        {
+          "name": "Super defence(4)",
+          "itemId": 2442,
+          "quantity": 1
+        },
+        {
+          "name": "Crystal dust",
+          "itemId": 23964,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 23691,
+      "materialsDisplay": "Super defence(4) + Crystal dust"
+    },
+    {
+      "name": "Divine super strength potion",
+      "category": "Potion",
+      "levelRequired": 70,
+      "experience": 2,
+      "ingredients": [
+        {
+          "name": "Super strength(4)",
+          "itemId": 2440,
+          "quantity": 1
+        },
+        {
+          "name": "Crystal dust",
+          "itemId": 23964,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 23697,
+      "materialsDisplay": "Super strength(4) + Crystal dust"
+    },
+    {
+      "name": "Ranging potion",
+      "category": "Potion",
+      "levelRequired": 72,
+      "experience": 162.5,
+      "ingredients": [
+        {
+          "name": "Dwarf weed",
+          "itemId": 267,
+          "quantity": 1
+        },
+        {
+          "name": "Wine of zamorak",
+          "itemId": 245,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Dwarf weed potion (unf)",
+        "itemId": 109,
+        "quantity": 1
+      },
+      "outputItemId": 169,
+      "materialsDisplay": "Dwarf weed + Wine of zamorak"
+    },
+    {
+      "name": "Weapon poison+",
+      "category": "Potion",
+      "levelRequired": 73,
+      "experience": 190,
+      "ingredients": [
+        {
+          "name": "Cactus spine",
+          "itemId": 6016,
+          "quantity": 1
+        },
+        {
+          "name": "Red spiders' eggs",
+          "itemId": 223,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 5937,
+      "materialsDisplay": "Cactus spine + Red spiders' eggs"
+    },
+    {
+      "name": "Divine ranging potion",
+      "category": "Potion",
+      "levelRequired": 74,
+      "experience": 2,
+      "ingredients": [
+        {
+          "name": "Ranging potion(4)",
+          "itemId": 2444,
+          "quantity": 1
+        },
+        {
+          "name": "Crystal dust",
+          "itemId": 23964,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 23733,
+      "materialsDisplay": "Ranging potion(4) + Crystal dust"
+    },
+    {
+      "name": "Magic potion",
+      "category": "Potion",
+      "levelRequired": 76,
+      "experience": 172.5,
+      "ingredients": [
+        {
+          "name": "Lantadyme",
+          "itemId": 2481,
+          "quantity": 1
+        },
+        {
+          "name": "Potato cactus",
+          "itemId": 3138,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Lantadyme potion (unf)",
+        "itemId": 2483,
+        "quantity": 1
+      },
+      "outputItemId": 3042,
+      "materialsDisplay": "Lantadyme + Potato cactus"
+    },
+    {
+      "name": "Stamina potion",
+      "category": "Potion",
+      "levelRequired": 77,
+      "experience": 102,
+      "ingredients": [
+        {
+          "name": "Super energy(4)",
+          "itemId": 3016,
+          "quantity": 1
+        },
+        {
+          "name": "Amylase crystal",
+          "itemId": 12640,
+          "quantity": 4
+        }
+      ],
+      "outputItemId": 12625,
+      "materialsDisplay": "Super energy(4) + Amylase crystal x4"
+    },
+    {
+      "name": "Zamorak brew",
+      "category": "Potion",
+      "levelRequired": 78,
+      "experience": 175,
+      "ingredients": [
+        {
+          "name": "Torstol",
+          "itemId": 269,
+          "quantity": 1
+        },
+        {
+          "name": "Jangerberries",
+          "itemId": 247,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Torstol potion (unf)",
+        "itemId": 111,
+        "quantity": 1
+      },
+      "outputItemId": 189,
+      "materialsDisplay": "Torstol + Jangerberries"
+    },
+    {
+      "name": "Divine magic potion",
+      "category": "Potion",
+      "levelRequired": 78,
+      "experience": 2,
+      "ingredients": [
+        {
+          "name": "Magic potion(4)",
+          "itemId": 3040,
+          "quantity": 1
+        },
+        {
+          "name": "Crystal dust",
+          "itemId": 23964,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 23745,
+      "materialsDisplay": "Magic potion(4) + Crystal dust"
+    },
+    {
+      "name": "Antidote++",
+      "category": "Potion",
+      "levelRequired": 79,
+      "experience": 177.5,
+      "ingredients": [
+        {
+          "name": "Irit leaf",
+          "itemId": 259,
+          "quantity": 1
+        },
+        {
+          "name": "Magic roots",
+          "itemId": 6051,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Irit potion (unf)",
+        "itemId": 101,
+        "quantity": 1
+      },
+      "outputItemId": 5954,
+      "materialsDisplay": "Irit leaf + Magic roots"
+    },
+    {
+      "name": "Bastion potion",
+      "category": "Potion",
+      "levelRequired": 80,
+      "experience": 155,
+      "ingredients": [
+        {
+          "name": "Cadantine",
+          "itemId": 265,
+          "quantity": 1
+        },
+        {
+          "name": "Wine of zamorak",
+          "itemId": 245,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Cadantine blood potion (unf)",
+        "itemId": 22443,
+        "quantity": 1
+      },
+      "outputItemId": 22461,
+      "materialsDisplay": "Cadantine + Wine of zamorak"
+    },
+    {
+      "name": "Battlemage potion",
+      "category": "Potion",
+      "levelRequired": 80,
+      "experience": 155,
+      "ingredients": [
+        {
+          "name": "Cadantine",
+          "itemId": 265,
+          "quantity": 1
+        },
+        {
+          "name": "Potato cactus",
+          "itemId": 3138,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Cadantine blood potion (unf)",
+        "itemId": 22443,
+        "quantity": 1
+      },
+      "outputItemId": 22449,
+      "materialsDisplay": "Cadantine + Potato cactus"
+    },
+    {
+      "name": "Saradomin brew",
+      "category": "Potion",
+      "levelRequired": 81,
+      "experience": 180,
+      "ingredients": [
+        {
+          "name": "Toadflax",
+          "itemId": 2998,
+          "quantity": 1
+        },
+        {
+          "name": "Crushed nest",
+          "itemId": 6693,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Toadflax potion (unf)",
+        "itemId": 3002,
+        "quantity": 1
+      },
+      "outputItemId": 6687,
+      "materialsDisplay": "Toadflax + Crushed nest"
+    },
+    {
+      "name": "Surge potion",
+      "category": "Potion",
+      "levelRequired": 81,
+      "experience": 185,
+      "ingredients": [
+        {
+          "name": "Torstol",
+          "itemId": 269,
+          "quantity": 1
+        },
+        {
+          "name": "Demonic tallow",
+          "itemId": 30800,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Torstol potion (unf)",
+        "itemId": 111,
+        "quantity": 1
+      },
+      "materialsDisplay": "Torstol + Demonic tallow"
+    },
+    {
+      "name": "Weapon poison++",
+      "category": "Potion",
+      "levelRequired": 82,
+      "experience": 190,
+      "ingredients": [
+        {
+          "name": "Cave nightshade",
+          "itemId": 2398,
+          "quantity": 1
+        },
+        {
+          "name": "Poison ivy berries",
+          "itemId": 6018,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 5940,
+      "materialsDisplay": "Cave nightshade + Poison ivy berries"
+    },
+    {
+      "name": "Extended antifire",
+      "category": "Potion",
+      "levelRequired": 84,
+      "experience": 110,
+      "ingredients": [
+        {
+          "name": "Antifire potion(4)",
+          "itemId": 2452,
+          "quantity": 1
+        },
+        {
+          "name": "Lava scale shard",
+          "itemId": 11994,
+          "quantity": 4
+        }
+      ],
+      "outputItemId": 11951,
+      "materialsDisplay": "Antifire potion(4) + Lava scale shard x4"
+    },
+    {
+      "name": "Ancient brew",
+      "category": "Potion",
+      "levelRequired": 85,
+      "experience": 190,
+      "ingredients": [
+        {
+          "name": "Dwarf weed",
+          "itemId": 267,
+          "quantity": 1
+        },
+        {
+          "name": "Nihil dust",
+          "itemId": 26368,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Dwarf weed potion (unf)",
+        "itemId": 109,
+        "quantity": 1
+      },
+      "outputItemId": 26342,
+      "materialsDisplay": "Dwarf weed + Nihil dust"
+    },
+    {
+      "name": "Extended stamina potion",
+      "category": "Potion",
+      "levelRequired": 85,
+      "experience": 110,
+      "ingredients": [
+        {
+          "name": "Stamina potion(4)",
+          "itemId": 12625,
+          "quantity": 1
+        },
+        {
+          "name": "Marlin scales",
+          "itemId": 32362,
+          "quantity": 4
+        }
+      ],
+      "outputItemId": 31638,
+      "materialsDisplay": "Stamina potion(4) + Marlin scales x4"
+    },
+    {
+      "name": "Divine bastion potion",
+      "category": "Potion",
+      "levelRequired": 86,
+      "experience": 2,
+      "ingredients": [
+        {
+          "name": "Bastion potion(4)",
+          "itemId": 22461,
+          "quantity": 1
+        },
+        {
+          "name": "Crystal dust",
+          "itemId": 23964,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 24635,
+      "materialsDisplay": "Bastion potion(4) + Crystal dust"
+    },
+    {
+      "name": "Divine battlemage potion",
+      "category": "Potion",
+      "levelRequired": 86,
+      "experience": 2,
+      "ingredients": [
+        {
+          "name": "Battlemage potion(4)",
+          "itemId": 22449,
+          "quantity": 1
+        },
+        {
+          "name": "Crystal dust",
+          "itemId": 23964,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 24641,
+      "materialsDisplay": "Battlemage potion(4) + Crystal dust"
+    },
+    {
+      "name": "Anti-venom",
+      "category": "Potion",
+      "levelRequired": 87,
+      "experience": 120,
+      "ingredients": [
+        {
+          "name": "Antidote++(4)",
+          "itemId": 5952,
+          "quantity": 1
+        },
+        {
+          "name": "Zulrah's scales",
+          "itemId": 12934,
+          "quantity": 20
+        }
+      ],
+      "outputItemId": 12905,
+      "materialsDisplay": "Antidote++(4) + Zulrah's scales x20"
+    },
+    {
+      "name": "Menaphite remedy",
+      "category": "Potion",
+      "levelRequired": 88,
+      "experience": 200,
+      "ingredients": [
+        {
+          "name": "Dwarf weed",
+          "itemId": 267,
+          "quantity": 1
+        },
+        {
+          "name": "Lily of the sands",
+          "itemId": 27272,
+          "quantity": 1
+        }
+      ],
+      "unfPotionAlternative": {
+        "name": "Dwarf weed potion (unf)",
+        "itemId": 109,
+        "quantity": 1
+      },
+      "outputItemId": 27205,
+      "materialsDisplay": "Dwarf weed + Lily of the sands"
+    },
+    {
+      "name": "Armadyl brew",
+      "category": "Potion",
+      "levelRequired": 89,
+      "experience": 205,
+      "ingredients": [
+        {
+          "name": "Umbral coral",
+          "itemId": 31487,
+          "quantity": 1
+        },
+        {
+          "name": "Rainbow crab paste",
+          "itemId": 31710,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 31653,
+      "materialsDisplay": "Umbral coral + Rainbow crab paste"
+    },
+    {
+      "name": "Super combat potion",
+      "category": "Potion",
+      "levelRequired": 90,
+      "experience": 150,
+      "ingredients": [
+        {
+          "name": "Torstol",
+          "itemId": 269,
+          "quantity": 1
+        },
+        {
+          "name": "Super attack(4)",
+          "itemId": 2436,
+          "quantity": 1
+        },
+        {
+          "name": "Super strength(4)",
+          "itemId": 2440,
+          "quantity": 1
+        },
+        {
+          "name": "Super defence(4)",
+          "itemId": 2442,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 12695,
+      "materialsDisplay": "Torstol + Super attack(4) + Super strength(4) + Super defence(4)"
+    },
+    {
+      "name": "Forgotten brew",
+      "category": "Potion",
+      "levelRequired": 91,
+      "experience": 145,
+      "ingredients": [
+        {
+          "name": "Ancient brew(4)",
+          "itemId": 26340,
+          "quantity": 1
+        },
+        {
+          "name": "Ancient essence",
+          "itemId": 27616,
+          "quantity": 80
+        }
+      ],
+      "outputItemId": 27629,
+      "materialsDisplay": "Ancient brew(4) + Ancient essence x80"
+    },
+    {
+      "name": "Super antifire potion",
+      "category": "Potion",
+      "levelRequired": 92,
+      "experience": 130,
+      "ingredients": [
+        {
+          "name": "Antifire potion(4)",
+          "itemId": 2452,
+          "quantity": 1
+        },
+        {
+          "name": "Crushed superior dragon bones",
+          "itemId": 21975,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 21978,
+      "materialsDisplay": "Antifire potion(4) + Crushed superior dragon bones"
+    },
+    {
+      "name": "Anti-venom+",
+      "category": "Potion",
+      "levelRequired": 94,
+      "experience": 125,
+      "ingredients": [
+        {
+          "name": "Anti-venom(4)",
+          "itemId": 12905,
+          "quantity": 1
+        },
+        {
+          "name": "Torstol",
+          "itemId": 269,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 12913,
+      "materialsDisplay": "Anti-venom(4) + Torstol"
+    },
+    {
+      "name": "Extended anti-venom+",
+      "category": "Potion",
+      "levelRequired": 94,
+      "experience": 20,
+      "ingredients": [
+        {
+          "name": "Anti-venom+(4)",
+          "itemId": 12913,
+          "quantity": 1
+        },
+        {
+          "name": "Araxyte venom sack",
+          "itemId": 29784,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 29824,
+      "materialsDisplay": "Anti-venom+(4) + Araxyte venom sack"
+    },
+    {
+      "name": "Divine super combat potion",
+      "category": "Potion",
+      "levelRequired": 97,
+      "experience": 2,
+      "ingredients": [
+        {
+          "name": "Super combat potion(4)",
+          "itemId": 12695,
+          "quantity": 1
+        },
+        {
+          "name": "Crystal dust",
+          "itemId": 23964,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 23757,
+      "materialsDisplay": "Super combat potion(4) + Crystal dust"
+    },
+    {
+      "name": "Extended super antifire",
+      "category": "Potion",
+      "levelRequired": 98,
+      "experience": 160,
+      "ingredients": [
+        {
+          "name": "Super antifire potion(4)",
+          "itemId": 21978,
+          "quantity": 1
+        },
+        {
+          "name": "Lava scale shard",
+          "itemId": 11994,
+          "quantity": 4
+        }
+      ],
+      "outputItemId": 22209,
+      "materialsDisplay": "Super antifire potion(4) + Lava scale shard x4"
+    },
+    {
+      "name": "Guam tar",
+      "category": "Tar",
+      "levelRequired": 19,
+      "experience": 30,
+      "ingredients": [
+        {
+          "name": "Guam leaf",
+          "itemId": 249,
+          "quantity": 1
+        },
+        {
+          "name": "Swamp tar",
+          "itemId": 1939,
+          "quantity": 15
+        }
+      ],
+      "materialsDisplay": "Guam leaf + Swamp tar x15"
+    },
+    {
+      "name": "Marrentill tar",
+      "category": "Tar",
+      "levelRequired": 31,
+      "experience": 42.5,
+      "ingredients": [
+        {
+          "name": "Marrentill",
+          "itemId": 251,
+          "quantity": 1
+        },
+        {
+          "name": "Swamp tar",
+          "itemId": 1939,
+          "quantity": 15
+        }
+      ],
+      "materialsDisplay": "Marrentill + Swamp tar x15"
+    },
+    {
+      "name": "Tarromin tar",
+      "category": "Tar",
+      "levelRequired": 39,
+      "experience": 55,
+      "ingredients": [
+        {
+          "name": "Tarromin",
+          "itemId": 253,
+          "quantity": 1
+        },
+        {
+          "name": "Swamp tar",
+          "itemId": 1939,
+          "quantity": 15
+        }
+      ],
+      "materialsDisplay": "Tarromin + Swamp tar x15"
+    },
+    {
+      "name": "Harralander tar",
+      "category": "Tar",
+      "levelRequired": 44,
+      "experience": 72.5,
+      "ingredients": [
+        {
+          "name": "Harralander",
+          "itemId": 255,
+          "quantity": 1
+        },
+        {
+          "name": "Swamp tar",
+          "itemId": 1939,
+          "quantity": 15
+        }
+      ],
+      "materialsDisplay": "Harralander + Swamp tar x15"
+    },
+    {
+      "name": "Irit tar",
+      "category": "Tar",
+      "levelRequired": 55,
+      "experience": 85,
+      "ingredients": [
+        {
+          "name": "Irit leaf",
+          "itemId": 259,
+          "quantity": 1
+        },
+        {
+          "name": "Swamp tar",
+          "itemId": 1939,
+          "quantity": 15
+        }
+      ],
+      "materialsDisplay": "Irit leaf + Swamp tar x15"
+    }
+  ],
+  "quests": [],
+  "outfit": null
+}

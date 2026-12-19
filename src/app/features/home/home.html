@@ -1,45 +1,209 @@
-<h1>OSRS Hiscore Lookup</h1>
-
-<div class="search-bar">
-  <label for="playerName">Character Name:</label>
-  <input
-    id="playerName"
-    type="text"
-    [(ngModel)]="searchName"
-    name="playerName"
-    (keydown.enter)="lookup()"
-    [disabled]="loading()"
-  />
-  <button (click)="lookup()" [disabled]="loading() || !searchName.trim()">
-    {{ loading() ? 'Loading…' : 'Lookup' }}
-  </button>
-</div>
-
-@if (error()) {
-  <p class="error-text">{{ error() }}</p>
-}
-
-@if (playerState.lastUpdated()) {
-  <p><em>Last updated: {{ playerState.lastUpdated() | date:'HH:mm:ss' }}</em></p>
-}
-
-@if (playerState.skills().length > 0) {
-  <p class="muted-text">Click a skill card to open the XP calculator.</p>
-  <div class="skill-grid">
-    @for (skill of orderedSkills; track skill.skillName) {
-      <div class="skill-card" (click)="openCalculator(skill)">
-        <div class="card-header">
-          @if (skillIcons().get(skill.skillName); as iconUri) {
-            <img [src]="iconUri" class="skill-icon" [alt]="skill.skillName" />
-          }
-          <span class="skill-name">{{ skill.skillName }}</span>
-        </div>
-        <div class="card-body">
-          <div class="card-stat">Level: <strong>{{ skill.level }}</strong></div>
-          <div class="card-stat">Experience: <strong>{{ skill.experience | number }}</strong></div>
-          <div class="card-stat">Rank: <strong>{{ skill.rank > 0 ? (skill.rank | number) : 'Unranked' }}</strong></div>
-        </div>
-      </div>
-    }
+<section class="hero" aria-labelledby="home-title">
+  <div class="hero__copy">
+    <p class="eyebrow">Free Old School RuneScape tools</p>
+    <h1 id="home-title">Old School RuneScape skill calculators</h1>
+    <p class="lead">
+      Look up your hiscores, pick a skill and see how much XP and how many actions separate you from
+      your goal level, for every training method in the data. It is free and needs no account.
+    </p>
+    <ul class="hero__facts">
+      <li>{{ calculatorCount }} skill calculators</li>
+      <li>Hiscore lookup</li>
+      <li>Grand Exchange prices</li>
+    </ul>
   </div>
+
+  <form class="lookup-card" (ngSubmit)="lookup()" aria-labelledby="lookup-heading">
+    <h2 id="lookup-heading">Look up a player</h2>
+    <label for="playerName">Character name</label>
+    <div class="lookup-card__row">
+      <input
+        id="playerName"
+        type="text"
+        [(ngModel)]="searchName"
+        name="playerName"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        placeholder="Enter a name"
+        [disabled]="loading()"
+        [attr.aria-describedby]="error() ? 'lookup-error' : null"
+        [attr.aria-invalid]="error() ? 'true' : null"
+      />
+      <button type="submit" [disabled]="loading() || !searchName.trim()">
+        {{ loading() ? 'Looking up…' : 'Look up' }}
+      </button>
+    </div>
+    <p class="lookup-card__status visually-hidden" role="status">{{ statusMessage() }}</p>
+    @if (error(); as failure) {
+      <p
+        id="lookup-error"
+        class="lookup-card__error"
+        [class.lookup-card__error--soft]="failure.kind === 'not-found'"
+        role="alert"
+      >
+        <app-icon [name]="failure.kind === 'not-found' ? 'info' : 'alert'" />
+        <span>{{ failure.message }}</span>
+      </p>
+    }
+    <p class="lookup-card__hint">
+      Optional: you can also open any calculator and type your own level or XP.
+    </p>
+  </form>
+</section>
+
+@if (ready() && playerState.skills().length > 0) {
+  <details
+    class="panel stats"
+    [open]="statsOpen()"
+    (toggle)="statsOpen.set($any($event.target).open)"
+  >
+    <summary>
+      <app-icon class="panel__chevron" name="chevron-right" />
+      <h2 id="stats-heading" class="panel__title">{{ playerState.playerName() }}'s stats</h2>
+      @if (overall(); as total) {
+        <span class="panel__meta">Total level {{ total.level | number }}</span>
+      }
+    </summary>
+    <div class="panel__body">
+      <div class="stats__head">
+        @if (playerState.lastUpdated()) {
+          <p class="muted-text">Last updated {{ playerState.lastUpdated() | date: 'HH:mm:ss' }}</p>
+        }
+      </div>
+      <p class="muted-text">
+        Select a skill to open its calculator. Skills without a method list open the
+        <a routerLink="/xp-calculator">XP calculator</a> with your level and XP filled in.
+      </p>
+
+      @if (overall(); as total) {
+        <div class="skill-card skill-card--overall">
+          <ng-container *ngTemplateOutlet="cardContent; context: { $implicit: total }" />
+        </div>
+      }
+
+      <div class="skill-grid">
+        @for (skill of skillEntries(); track skill.skillName) {
+          @if (hasCalculator(skill)) {
+            <a
+              class="skill-card skill-card--interactive"
+              [routerLink]="['/skills', skill.skillName.toLowerCase()]"
+              [queryParams]="{ level: skill.level, xp: skill.experience, rank: skill.rank }"
+            >
+              <ng-container *ngTemplateOutlet="cardContent; context: { $implicit: skill }" />
+            </a>
+          } @else {
+            <a
+              class="skill-card skill-card--interactive"
+              routerLink="/xp-calculator"
+              [queryParams]="{
+                skill: skill.skillName.toLowerCase(),
+                level: skill.level,
+                xp: skill.experience,
+              }"
+            >
+              <ng-container *ngTemplateOutlet="cardContent; context: { $implicit: skill }" />
+            </a>
+          }
+        }
+      </div>
+    </div>
+  </details>
 }
+
+<ng-template #icon let-name>
+  <span class="icon-slot" aria-hidden="true">
+    @if (skillIcons().get(name); as iconUri) {
+      <img [src]="iconUri" class="icon-slot__img" alt="" width="28" height="28" />
+    }
+  </span>
+</ng-template>
+
+<ng-template #cardContent let-skill>
+  <div class="card-header">
+    <ng-container *ngTemplateOutlet="icon; context: { $implicit: skill.skillName }" />
+    <span class="skill-name">{{ skill.skillName }}</span>
+  </div>
+  <p class="card-level">{{ skill.level }}</p>
+  <dl class="card-stats">
+    <div>
+      <dt>XP</dt>
+      <dd>{{ skill.experience | number }}</dd>
+    </div>
+    <div>
+      <dt>Rank</dt>
+      <dd>{{ skill.rank > 0 ? (skill.rank | number) : 'Unranked' }}</dd>
+    </div>
+  </dl>
+</ng-template>
+
+<section class="calculators" aria-labelledby="home-calculators">
+  <div class="section-head">
+    <h2 id="home-calculators">Skill calculators</h2>
+    <p class="prose">
+      {{ calculatorCount }} skills have a calculator. Each one lists the training methods in the
+      data with their level requirement and XP, and works out how many actions your goal takes. See
+      the <a routerLink="/skills">full list of calculators</a>.
+    </p>
+  </div>
+  <ul class="calc-grid">
+    @for (calculator of calculators; track calculator.slug) {
+      <li>
+        <a class="link-card calc-card" [routerLink]="['/skills', calculator.slug]">
+          <ng-container *ngTemplateOutlet="icon; context: { $implicit: calculator.name }" />
+          <span class="calc-card__body">
+            <span class="calc-card__head">
+              <span class="link-card__title">{{ calculator.name }}</span>
+              @if (ready() && levelOf(calculator.name) > 0) {
+                <span class="calc-card__level" [title]="'Your ' + calculator.name + ' level'"
+                  >Lv {{ levelOf(calculator.name) }}</span
+                >
+              }
+            </span>
+            <span class="link-card__text">{{ calculator.methods }}</span>
+          </span>
+        </a>
+      </li>
+    }
+  </ul>
+</section>
+
+<section class="how" aria-labelledby="home-how">
+  <h2 id="home-how">How it works</h2>
+  <ol class="steps">
+    <li>
+      <span class="steps__title">Load your stats</span>
+      Type a player name above to load their levels, XP and ranks, or skip this and enter your own
+      figures.
+    </li>
+    <li>
+      <span class="steps__title">Set a goal</span>
+      Open a skill calculator and set a target level or XP.
+    </li>
+    <li>
+      <span class="steps__title">Read the table</span>
+      For every training method it shows the level needed, the XP it gives and how many actions it
+      takes to reach the target.
+    </li>
+  </ol>
+  <p class="prose">
+    Attack, Defence, Strength, Hitpoints, Ranged and Slayer have no method list, but the
+    <a routerLink="/xp-calculator">XP calculator</a> still works out the XP between any two levels.
+    The <a routerLink="/xp-table">XP table</a> lists the XP for every level, and the
+    <a routerLink="/guides">guides</a> collect reference tables for prayer, farming and skilling
+    outfits.
+  </p>
+</section>
+
+<app-ad-slot [slot]="adSlotId" />
+
+<section class="prose data-note" aria-labelledby="home-data">
+  <h2 id="home-data">Where the data comes from</h2>
+  <p>
+    Levels, XP and ranks come from the official Old School RuneScape hiscores and Grand Exchange
+    prices from the OSRS Wiki real-time prices API. Training methods, XP values and requirements are
+    data tables bundled into the site, last refreshed on {{ dataUpdated }}. The
+    <a routerLink="/about">about page</a> and the <a routerLink="/faq">FAQ</a> explain the sources
+    and the arithmetic. This is a fan-made tool, not affiliated with or endorsed by Jagex.
+  </p>
+</section>

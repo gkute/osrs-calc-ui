@@ -1,0 +1,368 @@
+{
+  "skill": "firemaking",
+  "actions": [
+    {
+      "name": "Logs",
+      "category": "Log",
+      "levelRequired": 1,
+      "experience": 40,
+      "members": false,
+      "itemId": 1511,
+      "ingredients": [
+        {
+          "name": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Achey tree logs",
+      "category": "Log",
+      "levelRequired": 1,
+      "experience": 40,
+      "members": true,
+      "itemId": 2862,
+      "ingredients": [
+        {
+          "name": "Achey tree logs",
+          "itemId": 2862,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Oak logs",
+      "category": "Log",
+      "levelRequired": 15,
+      "experience": 60,
+      "members": false,
+      "itemId": 1521,
+      "ingredients": [
+        {
+          "name": "Oak logs",
+          "itemId": 1521,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Willow logs",
+      "category": "Log",
+      "levelRequired": 30,
+      "experience": 90,
+      "members": false,
+      "itemId": 1519,
+      "ingredients": [
+        {
+          "name": "Willow logs",
+          "itemId": 1519,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Teak logs",
+      "category": "Log",
+      "levelRequired": 35,
+      "experience": 105,
+      "members": true,
+      "itemId": 6333,
+      "ingredients": [
+        {
+          "name": "Teak logs",
+          "itemId": 6333,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Arctic pine logs",
+      "category": "Log",
+      "levelRequired": 42,
+      "experience": 125,
+      "members": true,
+      "itemId": 10810,
+      "ingredients": [
+        {
+          "name": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Maple logs",
+      "category": "Log",
+      "levelRequired": 45,
+      "experience": 135,
+      "members": false,
+      "itemId": 1517,
+      "ingredients": [
+        {
+          "name": "Maple logs",
+          "itemId": 1517,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mahogany logs",
+      "category": "Log",
+      "levelRequired": 50,
+      "experience": 157.5,
+      "members": true,
+      "itemId": 6332,
+      "ingredients": [
+        {
+          "name": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Yew logs",
+      "category": "Log",
+      "levelRequired": 60,
+      "experience": 202.5,
+      "members": false,
+      "itemId": 1515,
+      "ingredients": [
+        {
+          "name": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Blisterwood logs",
+      "category": "Log",
+      "levelRequired": 62,
+      "experience": 96,
+      "members": true,
+      "itemId": 19467,
+      "ingredients": [
+        {
+          "name": "Blisterwood logs",
+          "itemId": 19467,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Magic logs",
+      "category": "Log",
+      "levelRequired": 75,
+      "experience": 303.8,
+      "members": true,
+      "itemId": 1513,
+      "ingredients": [
+        {
+          "name": "Magic logs",
+          "itemId": 1513,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Redwood logs",
+      "category": "Log",
+      "levelRequired": 90,
+      "experience": 350,
+      "members": true,
+      "itemId": 19669,
+      "ingredients": [
+        {
+          "name": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Pyre logs",
+      "category": "Pyre Log",
+      "levelRequired": 5,
+      "experience": 50,
+      "members": true,
+      "notes": "Logs + sacred oil",
+      "itemId": 3438,
+      "ingredients": [
+        {
+          "name": "Pyre logs",
+          "itemId": 3438,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Oak pyre logs",
+      "category": "Pyre Log",
+      "levelRequired": 20,
+      "experience": 70,
+      "members": true,
+      "notes": "Oak logs + sacred oil",
+      "itemId": 3440,
+      "ingredients": [
+        {
+          "name": "Oak pyre logs",
+          "itemId": 3440,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Willow pyre logs",
+      "category": "Pyre Log",
+      "levelRequired": 35,
+      "experience": 100,
+      "members": true,
+      "notes": "Willow logs + sacred oil",
+      "itemId": 3442,
+      "ingredients": [
+        {
+          "name": "Willow pyre logs",
+          "itemId": 3442,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Teak pyre logs",
+      "category": "Pyre Log",
+      "levelRequired": 40,
+      "experience": 120,
+      "members": true,
+      "notes": "Teak logs + sacred oil",
+      "itemId": 3444,
+      "ingredients": [
+        {
+          "name": "Teak pyre logs",
+          "itemId": 3444,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Arctic pyre logs",
+      "category": "Pyre Log",
+      "levelRequired": 47,
+      "experience": 158,
+      "members": true,
+      "notes": "Arctic pine logs + sacred oil",
+      "itemId": 3446,
+      "ingredients": [
+        {
+          "name": "Arctic pyre logs",
+          "itemId": 3446,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Maple pyre logs",
+      "category": "Pyre Log",
+      "levelRequired": 50,
+      "experience": 175,
+      "members": true,
+      "notes": "Maple logs + sacred oil",
+      "itemId": 3448,
+      "ingredients": [
+        {
+          "name": "Maple pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mahogany pyre logs",
+      "category": "Pyre Log",
+      "levelRequired": 55,
+      "experience": 210,
+      "members": true,
+      "notes": "Mahogany logs + sacred oil",
+      "itemId": 3450,
+      "ingredients": [
+        {
+          "name": "Mahogany pyre logs",
+          "itemId": 3450,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Yew pyre logs",
+      "category": "Pyre Log",
+      "levelRequired": 65,
+      "experience": 225,
+      "members": true,
+      "notes": "Yew logs + sacred oil",
+      "itemId": 3452,
+      "ingredients": [
+        {
+          "name": "Yew pyre logs",
+          "itemId": 3452,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Magic pyre logs",
+      "category": "Pyre Log",
+      "levelRequired": 80,
+      "experience": 404.5,
+      "members": true,
+      "notes": "Magic logs + sacred oil",
+      "itemId": 3454,
+      "ingredients": [
+        {
+          "name": "Magic pyre logs",
+          "itemId": 3454,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Redwood pyre logs",
+      "category": "Pyre Log",
+      "levelRequired": 95,
+      "experience": 500,
+      "members": true,
+      "notes": "Redwood logs + sacred oil",
+      "itemId": 19672,
+      "ingredients": [
+        {
+          "name": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "quests": [],
+  "outfit": {
+    "outfitName": "Pyromancer",
+    "pieces": [
+      {
+        "name": "Pyromancer hood",
+        "bonusPercent": 0.4
+      },
+      {
+        "name": "Pyromancer garb",
+        "bonusPercent": 0.8
+      },
+      {
+        "name": "Pyromancer robe",
+        "bonusPercent": 0.6
+      },
+      {
+        "name": "Pyromancer boots",
+        "bonusPercent": 0.2
+      }
+    ],
+    "fullSetBonusPercent": 0.5
+  }
+}

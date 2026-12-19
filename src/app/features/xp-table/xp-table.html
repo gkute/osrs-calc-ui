@@ -1,0 +1,108 @@
+<app-breadcrumbs [items]="crumbs" />
+
+<h1>OSRS XP table</h1>
+<div class="prose">
+  <p class="lead">
+    The experience needed for every Old School RuneScape skill level, from level 1 to level
+    {{ lastRealLevel }} and on into the virtual levels, as used by every calculator on this site.
+  </p>
+  <p>
+    Level {{ lastRealLevel }} takes {{ xpFor99 | number }} XP. Because each level costs more than
+    the last, the halfway point in XP comes late: level {{ halfwayLevel }} is the first level at
+    which you hold half of that total ({{ halfwayXp | number }} XP). Past level
+    {{ lastRealLevel }} the same formula keeps going; those are the virtual levels, and the table
+    ends at the {{ maxXp | number }} XP cap, which the calculators treat as level {{ maxLevel }}.
+  </p>
+  <p>
+    Use the <a routerLink="/xp-calculator">XP calculator</a> to turn two levels into an XP gap, or
+    open one of the <a routerLink="/skills">skill calculators</a> to see how many actions of each
+    training method that gap is.
+  </p>
+
+  <h2 id="formula">The formula</h2>
+  <p>
+    The XP for level <em>L</em> is the sum of a per-level amount for each level below it, divided by
+    four and rounded down. In symbols:
+  </p>
+  <p class="formula">
+    XP(L) = floor( ( Σ floor( i + 300 × 2<sup>i/7</sup> ) for i = 1 to L − 1 ) / 4 )
+  </p>
+  <p>
+    The calculators compute this table once, from exactly that formula, and use it everywhere they
+    convert between a level and an amount of XP.
+  </p>
+</div>
+
+<h2 id="levels">Levels 1 to {{ lastRealLevel }}</h2>
+<div class="data-table-wrap">
+  <table>
+    <caption class="visually-hidden">
+      Total XP and XP to the next level for levels 1 to
+      {{
+        lastRealLevel
+      }}
+    </caption>
+    <thead>
+      <tr>
+        <th scope="col">Level</th>
+        <th scope="col" class="num">Total XP</th>
+        <th scope="col" class="num">XP to next level</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (row of realRows; track row.level) {
+        <tr>
+          <th scope="row">{{ row.level }}</th>
+          <td class="num">{{ row.xp | number }}</td>
+          <td class="num">{{ row.toNext !== null ? (row.toNext | number) : '' }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>
+
+<h2 id="virtual-levels">Virtual levels {{ firstVirtualLevel }} to {{ lastVirtualLevel }}</h2>
+<div class="prose">
+  <p>
+    Virtual levels are the levels above {{ lastRealLevel }}. The XP for them follows the same table,
+    so the calculators accept them as goals. The last row is not a level: it is the
+    {{ maxXp | number }} XP cap, which the calculators treat as level {{ maxLevel }}.
+  </p>
+</div>
+<div class="data-table-wrap">
+  <table>
+    <caption class="visually-hidden">
+      Total XP and XP to the next level for virtual levels
+      {{
+        firstVirtualLevel
+      }}
+      to
+      {{
+        lastVirtualLevel
+      }}, followed by the XP cap
+    </caption>
+    <thead>
+      <tr>
+        <th scope="col">Level</th>
+        <th scope="col" class="num">Total XP</th>
+        <th scope="col" class="num">XP to next level</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (row of virtualRows; track row.level) {
+        <tr>
+          <th scope="row">{{ row.level === maxLevel ? 'XP cap' : row.level }}</th>
+          <td class="num">{{ row.xp | number }}</td>
+          <td class="num">
+            @if (row.toNext === null) {
+            } @else if (row.level === lastVirtualLevel) {
+              {{ row.toNext | number }} (to the cap)
+            } @else {
+              {{ row.toNext | number }}
+            }
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

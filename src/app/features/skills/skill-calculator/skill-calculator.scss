@@ -1,80 +1,217 @@
-.skill-header-icon {
-  width: 25px;
-  height: 25px;
-  vertical-align: middle;
+@use '../../../../styles/breakpoints' as bp;
+
+// The skill components render inside this page; make their hosts block boxes so spacing works.
+$skill-hosts:
+  agility, construction, cooking, crafting, farming, firemaking, fishing, fletching, herblore,
+  hunter, magic, mining, prayer, runecrafting, sailing, smithing, thieving, woodcutting;
+
+.calc-main {
+  min-width: 0;
+
+  @each $skill in $skill-hosts {
+    > app-#{$skill} {
+      display: block;
+    }
+  }
+}
+
+// ---- Skills rail (from 1024px) ----
+.calc-rail {
+  display: none;
+}
+
+@include bp.up(bp.$bp-lg) {
+  .calc-layout {
+    display: grid;
+    grid-template-columns: 13.5rem minmax(0, 1fr);
+    gap: var(--space-6);
+    align-items: start;
+  }
+
+  .calc-rail {
+    display: block;
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-4));
+    max-height: calc(100vh - var(--header-height) - var(--space-5));
+    overflow-y: auto;
+    margin-top: var(--space-4);
+    padding: var(--space-3);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2);
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li + li {
+      margin-top: 0;
+    }
+
+    a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 var(--space-3);
+      border-radius: var(--radius-1);
+      color: var(--color-text);
+      text-decoration: none;
+
+      &:hover {
+        background: var(--color-hover);
+      }
+
+      &.is-current {
+        background: var(--color-accent-soft);
+        color: var(--color-accent);
+        font-weight: 700;
+      }
+    }
+  }
+
+  .calc-rail__title {
+    margin: 0 0 var(--space-2);
+    padding: 0 var(--space-3);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+  }
+}
+
+// ---- Title ----
+.calc-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: var(--space-2) 0 var(--space-4);
+
+  h1 {
+    margin: 0;
+    line-height: 1.1;
+  }
+}
+
+.calc-title__meta {
+  margin: var(--space-1) 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+// A fixed-size box so the icon (fetched at run time) never shifts the title. Until the icon has a value
+// the box is hidden but keeps its space, so it is never an empty grey square.
+.skill-badge {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2);
+  background: var(--color-surface-2);
+}
+
+.skill-badge--pending {
+  visibility: hidden;
+}
+
+.skill-badge__icon {
+  width: 32px;
+  height: 32px;
   object-fit: contain;
   image-rendering: pixelated;
-  margin-right: 0.3rem;
 }
 
-.calc-summary {
-  border: 1px solid var(--border-color);
-  padding: 1rem;
-  border-radius: 6px;
-  background-color: var(--calc-bg);
-  margin-bottom: 1.5rem;
+// ---- Goal card: the answer (XP needed) is the visual focus ----
+.goal-card {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0 0 var(--space-5);
+  padding: var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-3);
+  box-shadow: var(--shadow-2);
 }
 
-.stat-row {
-  display: flex;
-  gap: 1.5rem;
-  flex-wrap: wrap;
-  align-items: center;
-  margin-bottom: 0.75rem;
+.goal-card__inputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  align-content: start;
+
+  input {
+    width: 100%;
+    min-width: 0;
+  }
 
   label {
     display: flex;
     align-items: center;
-    gap: 0.4rem;
-    font-weight: 600;
+    gap: var(--space-1);
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
   }
 }
 
-.inline-input {
-  width: 80px;
-  font-size: 0.95rem;
-
-  &.xp-input { width: 130px; }
-}
-
-.target-row {
+.goal-card__result {
   display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 0.75rem;
-
-  input { width: 80px; }
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-2);
+  background: var(--color-accent-soft);
 }
 
-.xp-summary { margin-top: 0.5rem; }
-
-.progress-track {
-  background-color: var(--progress-bg);
-  border-radius: 4px;
-  height: 20px;
-  width: 100%;
-  max-width: 400px;
-}
-
-.progress-fill {
-  background-color: var(--progress-fill);
-  height: 100%;
-  border-radius: 4px;
-  transition: width 0.3s ease;
-}
-
-.virtual-badge {
-  color: var(--progress-fill);
-  font-size: 0.75rem;
+.goal-card__label {
+  margin: 0;
+  font-size: 0.8rem;
   font-weight: 700;
-  title: attr(title);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
 }
 
-.back-btn {
-  margin-top: 1.5rem;
+.goal-card__figure {
+  margin: 0;
+  font-size: clamp(2.5rem, 1.6rem + 4vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--color-accent);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
 
-  &.back-btn-top {
-    margin-top: 0;
-    margin-bottom: 1rem;
+  &--small {
+    font-size: 2rem;
+  }
+}
+
+.goal-card__sub {
+  margin: var(--space-2) 0 0;
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+
+.goal-card__rank {
+  display: inline-block;
+  margin-left: var(--space-2);
+  padding: 0 var(--space-2);
+  border-radius: 999px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+@include bp.up(bp.$bp-md) {
+  .goal-card {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    padding: var(--space-5);
+    gap: var(--space-5);
   }
 }

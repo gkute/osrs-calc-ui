@@ -1,0 +1,1367 @@
+{
+  "skill": "cooking",
+  "actions": [
+    {
+      "name": "Cooked meat",
+      "category": "Meat / Fish",
+      "levelRequired": 1,
+      "experience": 30,
+      "members": false,
+      "itemId": 2142,
+      "ingredients": [
+        {
+          "name": "Raw beef",
+          "itemId": 2132,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2142
+    },
+    {
+      "name": "Sinew",
+      "category": "Meat / Fish",
+      "levelRequired": 1,
+      "experience": 3,
+      "members": true,
+      "notes": "Use raw beef on range with empty pot",
+      "itemId": 9436,
+      "ingredients": [
+        {
+          "name": "Raw beef",
+          "itemId": 2132,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 9436
+    },
+    {
+      "name": "Shrimps",
+      "category": "Meat / Fish",
+      "levelRequired": 1,
+      "experience": 30,
+      "members": false,
+      "itemId": 315,
+      "ingredients": [
+        {
+          "name": "Raw shrimps",
+          "itemId": 317,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 315
+    },
+    {
+      "name": "Cooked chicken",
+      "category": "Meat / Fish",
+      "levelRequired": 1,
+      "experience": 30,
+      "members": false,
+      "itemId": 2140,
+      "ingredients": [
+        {
+          "name": "Raw chicken",
+          "itemId": 2138,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2140
+    },
+    {
+      "name": "Cooked rabbit",
+      "category": "Meat / Fish",
+      "levelRequired": 1,
+      "experience": 30,
+      "members": true,
+      "itemId": 3228,
+      "ingredients": [
+        {
+          "name": "Raw rabbit",
+          "itemId": 3226,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 3228
+    },
+    {
+      "name": "Anchovies",
+      "category": "Meat / Fish",
+      "levelRequired": 1,
+      "experience": 30,
+      "members": false,
+      "itemId": 319,
+      "ingredients": [
+        {
+          "name": "Raw anchovies",
+          "itemId": 321,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 319
+    },
+    {
+      "name": "Sardine",
+      "category": "Meat / Fish",
+      "levelRequired": 1,
+      "experience": 40,
+      "members": false,
+      "itemId": 325,
+      "ingredients": [
+        {
+          "name": "Raw sardine",
+          "itemId": 327,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 325
+    },
+    {
+      "name": "Poison karambwan",
+      "category": "Meat / Fish",
+      "levelRequired": 1,
+      "experience": 80,
+      "members": true,
+      "itemId": 3146,
+      "ingredients": [
+        {
+          "name": "Raw karambwan",
+          "itemId": 3142,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 3146
+    },
+    {
+      "name": "Ugthanki meat",
+      "category": "Meat / Fish",
+      "levelRequired": 1,
+      "experience": 40,
+      "members": true,
+      "itemId": 1861,
+      "ingredients": [
+        {
+          "name": "Raw ugthanki meat",
+          "itemId": 1859,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1861
+    },
+    {
+      "name": "Herring",
+      "category": "Meat / Fish",
+      "levelRequired": 5,
+      "experience": 50,
+      "members": false,
+      "itemId": 347,
+      "ingredients": [
+        {
+          "name": "Raw herring",
+          "itemId": 345,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 347
+    },
+    {
+      "name": "Guppy",
+      "category": "Meat / Fish",
+      "levelRequired": 7,
+      "experience": 12,
+      "members": false,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Mackerel",
+      "category": "Meat / Fish",
+      "levelRequired": 10,
+      "experience": 60,
+      "members": true,
+      "itemId": 355,
+      "ingredients": [
+        {
+          "name": "Raw mackerel",
+          "itemId": 353,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 355
+    },
+    {
+      "name": "Roast bird meat",
+      "category": "Meat / Fish",
+      "levelRequired": 11,
+      "experience": 60,
+      "members": true,
+      "notes": "Iron spit required",
+      "itemId": 9980
+    },
+    {
+      "name": "Thin snail",
+      "category": "Meat / Fish",
+      "levelRequired": 12,
+      "experience": 70,
+      "members": true,
+      "itemId": 3369,
+      "ingredients": [
+        {
+          "name": "Thin snail meat",
+          "itemId": 3363,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 3369
+    },
+    {
+      "name": "Trout",
+      "category": "Meat / Fish",
+      "levelRequired": 15,
+      "experience": 70,
+      "members": false,
+      "itemId": 333,
+      "ingredients": [
+        {
+          "name": "Raw trout",
+          "itemId": 335,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 333
+    },
+    {
+      "name": "Spider on stick",
+      "category": "Meat / Fish",
+      "levelRequired": 16,
+      "experience": 80,
+      "members": true,
+      "itemId": 6297
+    },
+    {
+      "name": "Spider on shaft",
+      "category": "Meat / Fish",
+      "levelRequired": 16,
+      "experience": 80,
+      "members": true,
+      "itemId": 6299
+    },
+    {
+      "name": "Roast rabbit",
+      "category": "Meat / Fish",
+      "levelRequired": 16,
+      "experience": 70,
+      "members": true,
+      "notes": "Iron spit required",
+      "itemId": 7223
+    },
+    {
+      "name": "Lean snail",
+      "category": "Meat / Fish",
+      "levelRequired": 17,
+      "experience": 80,
+      "members": true,
+      "itemId": 3371,
+      "ingredients": [
+        {
+          "name": "Lean snail meat",
+          "itemId": 3365,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 3371
+    },
+    {
+      "name": "Cod",
+      "category": "Meat / Fish",
+      "levelRequired": 18,
+      "experience": 75,
+      "members": true,
+      "itemId": 339,
+      "ingredients": [
+        {
+          "name": "Raw cod",
+          "itemId": 341,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 339
+    },
+    {
+      "name": "Pike",
+      "category": "Meat / Fish",
+      "levelRequired": 20,
+      "experience": 80,
+      "members": false,
+      "itemId": 351,
+      "ingredients": [
+        {
+          "name": "Raw pike",
+          "itemId": 349,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 351
+    },
+    {
+      "name": "Cavefish",
+      "category": "Meat / Fish",
+      "levelRequired": 20,
+      "experience": 23,
+      "members": false,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Roast beast meat",
+      "category": "Meat / Fish",
+      "levelRequired": 21,
+      "experience": 82.5,
+      "members": true,
+      "notes": "Iron spit required",
+      "itemId": 9988
+    },
+    {
+      "name": "Red crab meat",
+      "category": "Meat / Fish",
+      "levelRequired": 21,
+      "experience": 85,
+      "members": true,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Cooked giant crab meat",
+      "category": "Meat / Fish",
+      "levelRequired": 21,
+      "experience": 100,
+      "members": true,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Fat snail",
+      "category": "Meat / Fish",
+      "levelRequired": 22,
+      "experience": 95,
+      "members": true,
+      "itemId": 3373,
+      "ingredients": [
+        {
+          "name": "Fat snail meat",
+          "itemId": 3367,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 3373
+    },
+    {
+      "name": "Cooked wild kebbit",
+      "category": "Meat / Fish",
+      "levelRequired": 23,
+      "experience": 73,
+      "members": true,
+      "itemId": 9964
+    },
+    {
+      "name": "Salmon",
+      "category": "Meat / Fish",
+      "levelRequired": 25,
+      "experience": 90,
+      "members": false,
+      "itemId": 329,
+      "ingredients": [
+        {
+          "name": "Raw salmon",
+          "itemId": 331,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 329
+    },
+    {
+      "name": "Slimy eel",
+      "category": "Meat / Fish",
+      "levelRequired": 28,
+      "experience": 95,
+      "members": true,
+      "itemId": 3381,
+      "ingredients": [
+        {
+          "name": "Raw slimy eel",
+          "itemId": 3379,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 3381
+    },
+    {
+      "name": "Tuna",
+      "category": "Meat / Fish",
+      "levelRequired": 30,
+      "experience": 100,
+      "members": false,
+      "itemId": 361,
+      "ingredients": [
+        {
+          "name": "Raw tuna",
+          "itemId": 359,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 361
+    },
+    {
+      "name": "Cooked karambwan",
+      "category": "Meat / Fish",
+      "levelRequired": 30,
+      "experience": 190,
+      "members": true,
+      "itemId": 3144,
+      "ingredients": [
+        {
+          "name": "Raw karambwan",
+          "itemId": 3142,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 3144
+    },
+    {
+      "name": "Cooked chompy",
+      "category": "Meat / Fish",
+      "levelRequired": 30,
+      "experience": 100,
+      "members": true,
+      "notes": "Iron spit required",
+      "itemId": 2878
+    },
+    {
+      "name": "Cooked fishcake",
+      "category": "Meat / Fish",
+      "levelRequired": 31,
+      "experience": 100,
+      "members": true,
+      "itemId": 7530
+    },
+    {
+      "name": "Cooked larupia",
+      "category": "Meat / Fish",
+      "levelRequired": 31,
+      "experience": 92,
+      "members": true,
+      "itemId": 9966
+    },
+    {
+      "name": "Cooked barb-tailed kebbit",
+      "category": "Meat / Fish",
+      "levelRequired": 32,
+      "experience": 106,
+      "members": true,
+      "itemId": 9968
+    },
+    {
+      "name": "Tetra",
+      "category": "Meat / Fish",
+      "levelRequired": 33,
+      "experience": 31,
+      "members": false,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Rainbow fish",
+      "category": "Meat / Fish",
+      "levelRequired": 35,
+      "experience": 110,
+      "members": true,
+      "itemId": 10136,
+      "ingredients": [
+        {
+          "name": "Raw rainbow fish",
+          "itemId": 10138,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 10136
+    },
+    {
+      "name": "Cave eel",
+      "category": "Meat / Fish",
+      "levelRequired": 38,
+      "experience": 115,
+      "members": true,
+      "itemId": 5003,
+      "ingredients": [
+        {
+          "name": "Raw cave eel",
+          "itemId": 5001,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 5003
+    },
+    {
+      "name": "Lobster",
+      "category": "Meat / Fish",
+      "levelRequired": 40,
+      "experience": 120,
+      "members": false,
+      "itemId": 379,
+      "ingredients": [
+        {
+          "name": "Raw lobster",
+          "itemId": 377,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 379
+    },
+    {
+      "name": "Cooked jubbly",
+      "category": "Meat / Fish",
+      "levelRequired": 41,
+      "experience": 160,
+      "members": true,
+      "itemId": 7568
+    },
+    {
+      "name": "Cooked graahk",
+      "category": "Meat / Fish",
+      "levelRequired": 41,
+      "experience": 124,
+      "members": true,
+      "itemId": 9970
+    },
+    {
+      "name": "Bass",
+      "category": "Meat / Fish",
+      "levelRequired": 43,
+      "experience": 130,
+      "members": true,
+      "itemId": 365,
+      "ingredients": [
+        {
+          "name": "Raw bass",
+          "itemId": 363,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 365
+    },
+    {
+      "name": "Swordfish",
+      "category": "Meat / Fish",
+      "levelRequired": 45,
+      "experience": 140,
+      "members": false,
+      "itemId": 373,
+      "ingredients": [
+        {
+          "name": "Raw swordfish",
+          "itemId": 371,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 373
+    },
+    {
+      "name": "Catfish",
+      "category": "Meat / Fish",
+      "levelRequired": 46,
+      "experience": 43,
+      "members": true,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Cooked kyatt",
+      "category": "Meat / Fish",
+      "levelRequired": 51,
+      "experience": 143,
+      "members": true,
+      "itemId": 9972
+    },
+    {
+      "name": "Lava eel",
+      "category": "Meat / Fish",
+      "levelRequired": 53,
+      "experience": 30,
+      "members": true,
+      "itemId": 2149,
+      "ingredients": [
+        {
+          "name": "Raw lava eel",
+          "itemId": 2148,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2149
+    },
+    {
+      "name": "Swordtip squid",
+      "category": "Meat / Fish",
+      "levelRequired": 56,
+      "experience": 150,
+      "members": true,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Cooked pyre fox",
+      "category": "Meat / Fish",
+      "levelRequired": 59,
+      "experience": 154,
+      "members": true
+    },
+    {
+      "name": "Monkfish",
+      "category": "Meat / Fish",
+      "levelRequired": 62,
+      "experience": 150,
+      "members": true,
+      "itemId": 7946,
+      "ingredients": [
+        {
+          "name": "Raw monkfish",
+          "itemId": 7944,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 7946
+    },
+    {
+      "name": "Cooked sunlight antelope",
+      "category": "Meat / Fish",
+      "levelRequired": 68,
+      "experience": 175,
+      "members": true
+    },
+    {
+      "name": "Giant krill",
+      "category": "Meat / Fish",
+      "levelRequired": 69,
+      "experience": 177.5,
+      "members": true,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Jumbo squid",
+      "category": "Meat / Fish",
+      "levelRequired": 71,
+      "experience": 180,
+      "members": true,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Sacred eel",
+      "category": "Meat / Fish",
+      "levelRequired": 72,
+      "experience": 109,
+      "members": true,
+      "notes": "Variable XP (109-124); use knife to process"
+    },
+    {
+      "name": "Haddock",
+      "category": "Meat / Fish",
+      "levelRequired": 73,
+      "experience": 180,
+      "members": true,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Yellowfin",
+      "category": "Meat / Fish",
+      "levelRequired": 79,
+      "experience": 200,
+      "members": true,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Shark",
+      "category": "Meat / Fish",
+      "levelRequired": 80,
+      "experience": 210,
+      "members": true,
+      "itemId": 385,
+      "ingredients": [
+        {
+          "name": "Raw shark",
+          "itemId": 383,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 385
+    },
+    {
+      "name": "Sea turtle",
+      "category": "Meat / Fish",
+      "levelRequired": 82,
+      "experience": 211.3,
+      "members": true,
+      "itemId": 397,
+      "ingredients": [
+        {
+          "name": "Raw sea turtle",
+          "itemId": 395,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 397
+    },
+    {
+      "name": "Cooked dashing kebbit",
+      "category": "Meat / Fish",
+      "levelRequired": 82,
+      "experience": 215,
+      "members": true
+    },
+    {
+      "name": "Halibut",
+      "category": "Meat / Fish",
+      "levelRequired": 83,
+      "experience": 212.5,
+      "members": true,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Anglerfish",
+      "category": "Meat / Fish",
+      "levelRequired": 84,
+      "experience": 230,
+      "members": true,
+      "itemId": 13441,
+      "ingredients": [
+        {
+          "name": "Raw anglerfish",
+          "itemId": 13439,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 13441
+    },
+    {
+      "name": "Bluefin",
+      "category": "Meat / Fish",
+      "levelRequired": 87,
+      "experience": 215,
+      "members": true,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Dark crab",
+      "category": "Meat / Fish",
+      "levelRequired": 90,
+      "experience": 215,
+      "members": true,
+      "itemId": 11936,
+      "ingredients": [
+        {
+          "name": "Raw dark crab",
+          "itemId": 11934,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 11936
+    },
+    {
+      "name": "Manta ray",
+      "category": "Meat / Fish",
+      "levelRequired": 91,
+      "experience": 216.2,
+      "members": true,
+      "itemId": 391,
+      "ingredients": [
+        {
+          "name": "Raw manta ray",
+          "itemId": 389,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 391
+    },
+    {
+      "name": "Marlin",
+      "category": "Meat / Fish",
+      "levelRequired": 91,
+      "experience": 225,
+      "members": true,
+      "notes": "Sailing content"
+    },
+    {
+      "name": "Cooked moonlight antelope",
+      "category": "Meat / Fish",
+      "levelRequired": 92,
+      "experience": 220,
+      "members": true
+    },
+    {
+      "name": "Bread",
+      "category": "Bread",
+      "levelRequired": 1,
+      "experience": 40,
+      "members": false,
+      "itemId": 2309,
+      "ingredients": [
+        {
+          "name": "Bread dough",
+          "itemId": 2307,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2309
+    },
+    {
+      "name": "Pitta bread",
+      "category": "Bread",
+      "levelRequired": 58,
+      "experience": 40,
+      "members": true,
+      "itemId": 1865,
+      "ingredients": [
+        {
+          "name": "Pitta dough",
+          "itemId": 1863,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1865
+    },
+    {
+      "name": "Redberry pie",
+      "category": "Pie",
+      "levelRequired": 10,
+      "experience": 78,
+      "members": false,
+      "itemId": 2325,
+      "ingredients": [
+        {
+          "name": "Uncooked berry pie",
+          "itemId": 2321,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2325
+    },
+    {
+      "name": "Meat pie",
+      "category": "Pie",
+      "levelRequired": 20,
+      "experience": 110,
+      "members": false,
+      "itemId": 2327,
+      "ingredients": [
+        {
+          "name": "Uncooked meat pie",
+          "itemId": 2319,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2327
+    },
+    {
+      "name": "Mud pie",
+      "category": "Pie",
+      "levelRequired": 29,
+      "experience": 128,
+      "members": true,
+      "notes": "Thrown at enemies; does not heal",
+      "itemId": 7170,
+      "ingredients": [
+        {
+          "name": "Raw mud pie",
+          "itemId": 7168,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 7170
+    },
+    {
+      "name": "Apple pie",
+      "category": "Pie",
+      "levelRequired": 30,
+      "experience": 130,
+      "members": false,
+      "itemId": 2323,
+      "ingredients": [
+        {
+          "name": "Uncooked apple pie",
+          "itemId": 2317,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2323
+    },
+    {
+      "name": "Garden pie",
+      "category": "Pie",
+      "levelRequired": 34,
+      "experience": 138,
+      "members": true,
+      "notes": "+3 Farming boost",
+      "itemId": 7178,
+      "ingredients": [
+        {
+          "name": "Raw garden pie",
+          "itemId": 7176,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 7178
+    },
+    {
+      "name": "Fish pie",
+      "category": "Pie",
+      "levelRequired": 47,
+      "experience": 164,
+      "members": true,
+      "notes": "+3 Fishing boost",
+      "itemId": 7188,
+      "ingredients": [
+        {
+          "name": "Raw fish pie",
+          "itemId": 7186,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 7188
+    },
+    {
+      "name": "Botanical pie",
+      "category": "Pie",
+      "levelRequired": 52,
+      "experience": 180,
+      "members": true,
+      "notes": "+4 Herblore boost",
+      "itemId": 19662,
+      "ingredients": [
+        {
+          "name": "Uncooked botanical pie",
+          "itemId": 19660,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 19662
+    },
+    {
+      "name": "Mushroom pie",
+      "category": "Pie",
+      "levelRequired": 60,
+      "experience": 200,
+      "members": true,
+      "notes": "+4 Crafting boost",
+      "itemId": 7198,
+      "ingredients": [
+        {
+          "name": "Raw mushroom pie",
+          "itemId": 7196,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 7198
+    },
+    {
+      "name": "Admiral pie",
+      "category": "Pie",
+      "levelRequired": 70,
+      "experience": 210,
+      "members": true,
+      "notes": "+5 Fishing boost",
+      "itemId": 7208,
+      "ingredients": [
+        {
+          "name": "Raw admiral pie",
+          "itemId": 7206,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 7208
+    },
+    {
+      "name": "Dragonfruit pie",
+      "category": "Pie",
+      "levelRequired": 73,
+      "experience": 220,
+      "members": true,
+      "notes": "+4 Fletching boost",
+      "itemId": 22795,
+      "ingredients": [
+        {
+          "name": "Raw dragonfruit pie",
+          "itemId": 22793,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 22795
+    },
+    {
+      "name": "Wild pie",
+      "category": "Pie",
+      "levelRequired": 85,
+      "experience": 240,
+      "members": true,
+      "notes": "+4 Ranged, +5 Slayer boost",
+      "itemId": 7218,
+      "ingredients": [
+        {
+          "name": "Raw wild pie",
+          "itemId": 7216,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 7218
+    },
+    {
+      "name": "Summer pie",
+      "category": "Pie",
+      "levelRequired": 95,
+      "experience": 260,
+      "members": true,
+      "notes": "+5 Agility boost",
+      "itemId": 7228,
+      "ingredients": [
+        {
+          "name": "Raw summer pie",
+          "itemId": 7226,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 7228
+    },
+    {
+      "name": "Stew",
+      "category": "Stew",
+      "levelRequired": 25,
+      "experience": 117,
+      "members": false,
+      "itemId": 2003,
+      "ingredients": [
+        {
+          "name": "Uncooked stew",
+          "itemId": 2001,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2003
+    },
+    {
+      "name": "Curry",
+      "category": "Stew",
+      "levelRequired": 60,
+      "experience": 280,
+      "members": true,
+      "itemId": 2011,
+      "ingredients": [
+        {
+          "name": "Uncooked curry",
+          "itemId": 2009,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2011
+    },
+    {
+      "name": "Plain pizza",
+      "category": "Pizza",
+      "levelRequired": 35,
+      "experience": 143,
+      "members": false,
+      "itemId": 2289,
+      "ingredients": [
+        {
+          "name": "Uncooked pizza",
+          "itemId": 2287,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 2289
+    },
+    {
+      "name": "Meat pizza",
+      "category": "Pizza",
+      "levelRequired": 45,
+      "experience": 169,
+      "members": false,
+      "itemId": 2293
+    },
+    {
+      "name": "Anchovy pizza",
+      "category": "Pizza",
+      "levelRequired": 55,
+      "experience": 182,
+      "members": false,
+      "itemId": 2297
+    },
+    {
+      "name": "Pineapple pizza",
+      "category": "Pizza",
+      "levelRequired": 65,
+      "experience": 195,
+      "members": true,
+      "itemId": 2301
+    },
+    {
+      "name": "Cake",
+      "category": "Cake",
+      "levelRequired": 40,
+      "experience": 180,
+      "members": false,
+      "itemId": 1891,
+      "ingredients": [
+        {
+          "name": "Uncooked cake",
+          "itemId": 1889,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1891
+    },
+    {
+      "name": "Chocolate cake",
+      "category": "Cake",
+      "levelRequired": 50,
+      "experience": 210,
+      "members": false,
+      "notes": "Add chocolate bar to cake",
+      "itemId": 1897
+    },
+    {
+      "name": "Jug of wine",
+      "category": "Wine",
+      "levelRequired": 35,
+      "experience": 200,
+      "members": false,
+      "itemId": 1993,
+      "ingredients": [
+        {
+          "name": "Grapes",
+          "itemId": 1987,
+          "quantity": 1
+        },
+        {
+          "name": "Jug of water",
+          "itemId": 1937,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 1993
+    },
+    {
+      "name": "Wine of zamorak",
+      "category": "Wine",
+      "levelRequired": 65,
+      "experience": 200,
+      "members": true,
+      "itemId": 245
+    },
+    {
+      "name": "Cup of tea",
+      "category": "Hot Drink",
+      "levelRequired": 20,
+      "experience": 52,
+      "members": true,
+      "notes": "Nettle tea; restores 5% run energy",
+      "itemId": 4838
+    },
+    {
+      "name": "Baked potato",
+      "category": "Vegetable",
+      "levelRequired": 7,
+      "experience": 15,
+      "members": true,
+      "itemId": 6701,
+      "ingredients": [
+        {
+          "name": "Potato",
+          "itemId": 1942,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 6701
+    },
+    {
+      "name": "Spicy sauce",
+      "category": "Vegetable",
+      "levelRequired": 9,
+      "experience": 25,
+      "members": true,
+      "itemId": 7072
+    },
+    {
+      "name": "Chilli con carne",
+      "category": "Vegetable",
+      "levelRequired": 11,
+      "experience": 25,
+      "members": true,
+      "itemId": 7062
+    },
+    {
+      "name": "Scrambled egg",
+      "category": "Vegetable",
+      "levelRequired": 13,
+      "experience": 50,
+      "members": true,
+      "itemId": 7078
+    },
+    {
+      "name": "Egg and tomato",
+      "category": "Vegetable",
+      "levelRequired": 23,
+      "experience": 0,
+      "members": true,
+      "notes": "No cooking XP for combining",
+      "itemId": 7064
+    },
+    {
+      "name": "Cooked sweetcorn",
+      "category": "Vegetable",
+      "levelRequired": 28,
+      "experience": 104,
+      "members": true,
+      "itemId": 5988,
+      "ingredients": [
+        {
+          "name": "Sweetcorn",
+          "itemId": 5986,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 5988
+    },
+    {
+      "name": "Potato with butter",
+      "category": "Vegetable",
+      "levelRequired": 39,
+      "experience": 40,
+      "members": true,
+      "itemId": 6703,
+      "ingredients": [
+        {
+          "name": "Baked potato",
+          "itemId": 6701,
+          "quantity": 1
+        },
+        {
+          "name": "Pat of butter",
+          "itemId": 6697,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 6703
+    },
+    {
+      "name": "Chilli potato",
+      "category": "Vegetable",
+      "levelRequired": 41,
+      "experience": 15,
+      "members": true,
+      "itemId": 7054
+    },
+    {
+      "name": "Fried onions",
+      "category": "Vegetable",
+      "levelRequired": 42,
+      "experience": 60,
+      "members": true,
+      "itemId": 7084
+    },
+    {
+      "name": "Fried mushrooms",
+      "category": "Vegetable",
+      "levelRequired": 46,
+      "experience": 60,
+      "members": true,
+      "itemId": 7082
+    },
+    {
+      "name": "Potato with cheese",
+      "category": "Vegetable",
+      "levelRequired": 47,
+      "experience": 40,
+      "members": true,
+      "itemId": 6705,
+      "ingredients": [
+        {
+          "name": "Baked potato",
+          "itemId": 6701,
+          "quantity": 1
+        },
+        {
+          "name": "Cheese",
+          "itemId": 1985,
+          "quantity": 1
+        }
+      ],
+      "outputItemId": 6705
+    },
+    {
+      "name": "Egg potato",
+      "category": "Vegetable",
+      "levelRequired": 51,
+      "experience": 45,
+      "members": true,
+      "itemId": 7056
+    },
+    {
+      "name": "Mushroom & onion",
+      "category": "Vegetable",
+      "levelRequired": 57,
+      "experience": 120,
+      "members": true,
+      "itemId": 7066
+    },
+    {
+      "name": "Mushroom potato",
+      "category": "Vegetable",
+      "levelRequired": 64,
+      "experience": 55,
+      "members": true,
+      "itemId": 7058
+    },
+    {
+      "name": "Tuna and corn",
+      "category": "Vegetable",
+      "levelRequired": 67,
+      "experience": 0,
+      "members": true,
+      "notes": "No cooking XP for combining",
+      "itemId": 7068
+    },
+    {
+      "name": "Tuna potato",
+      "category": "Vegetable",
+      "levelRequired": 68,
+      "experience": 10,
+      "members": true,
+      "itemId": 7060
+    },
+    {
+      "name": "Pot of cream",
+      "category": "Dairy",
+      "levelRequired": 21,
+      "experience": 18,
+      "members": true,
+      "notes": "Made at dairy churn",
+      "itemId": 2130
+    },
+    {
+      "name": "Pat of butter",
+      "category": "Dairy",
+      "levelRequired": 38,
+      "experience": 40.5,
+      "members": true,
+      "notes": "Made at dairy churn",
+      "itemId": 6697
+    },
+    {
+      "name": "Cheese",
+      "category": "Dairy",
+      "levelRequired": 48,
+      "experience": 64,
+      "members": true,
+      "notes": "Made at dairy churn",
+      "itemId": 1985
+    },
+    {
+      "name": "Ugthanki kebab",
+      "category": "Kebab",
+      "levelRequired": 1,
+      "experience": 40,
+      "members": true,
+      "itemId": 1883
+    }
+  ],
+  "quests": [],
+  "outfit": null
+}

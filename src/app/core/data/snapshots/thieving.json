@@ -1,0 +1,326 @@
+{
+  "skill": "thieving",
+  "actions": [
+    {
+      "name": "Man / Woman",
+      "category": "Pickpocket",
+      "levelRequired": 1,
+      "experience": 8,
+      "members": false
+    },
+    {
+      "name": "Farmer",
+      "category": "Pickpocket",
+      "levelRequired": 10,
+      "experience": 14.5,
+      "members": false
+    },
+    {
+      "name": "Female H.A.M. member",
+      "category": "Pickpocket",
+      "levelRequired": 15,
+      "experience": 18.5,
+      "members": false
+    },
+    {
+      "name": "Male H.A.M. member",
+      "category": "Pickpocket",
+      "levelRequired": 20,
+      "experience": 22.5,
+      "members": false
+    },
+    {
+      "name": "Warrior",
+      "category": "Pickpocket",
+      "levelRequired": 25,
+      "experience": 26,
+      "members": false
+    },
+    {
+      "name": "Rogue",
+      "category": "Pickpocket",
+      "levelRequired": 32,
+      "experience": 35.5,
+      "members": false
+    },
+    {
+      "name": "Cave goblin",
+      "category": "Pickpocket",
+      "levelRequired": 36,
+      "experience": 40,
+      "members": true
+    },
+    {
+      "name": "Master farmer",
+      "category": "Pickpocket",
+      "levelRequired": 38,
+      "experience": 43,
+      "members": true
+    },
+    {
+      "name": "Guard",
+      "category": "Pickpocket",
+      "levelRequired": 40,
+      "experience": 46.8,
+      "members": false
+    },
+    {
+      "name": "Fremennik citizen",
+      "category": "Pickpocket",
+      "levelRequired": 45,
+      "experience": 65,
+      "members": true
+    },
+    {
+      "name": "Bearded Pollnivnian bandit",
+      "category": "Pickpocket",
+      "levelRequired": 45,
+      "experience": 65,
+      "members": true,
+      "questRequirement": "The Feud"
+    },
+    {
+      "name": "Desert bandit",
+      "category": "Pickpocket",
+      "levelRequired": 53,
+      "experience": 79.4,
+      "members": true
+    },
+    {
+      "name": "Knight of Ardougne",
+      "category": "Pickpocket",
+      "levelRequired": 55,
+      "experience": 84.3,
+      "members": true
+    },
+    {
+      "name": "Pollnivnian bandit",
+      "category": "Pickpocket",
+      "levelRequired": 55,
+      "experience": 84.3,
+      "members": true,
+      "questRequirement": "The Feud"
+    },
+    {
+      "name": "Yanille watchman",
+      "category": "Pickpocket",
+      "levelRequired": 65,
+      "experience": 137.5,
+      "members": true
+    },
+    {
+      "name": "Menaphite thug",
+      "category": "Pickpocket",
+      "levelRequired": 65,
+      "experience": 137.5,
+      "members": true,
+      "questRequirement": "The Feud"
+    },
+    {
+      "name": "Paladin",
+      "category": "Pickpocket",
+      "levelRequired": 70,
+      "experience": 151.8,
+      "members": true
+    },
+    {
+      "name": "Gnome",
+      "category": "Pickpocket",
+      "levelRequired": 75,
+      "experience": 198.5,
+      "members": true
+    },
+    {
+      "name": "Hero",
+      "category": "Pickpocket",
+      "levelRequired": 80,
+      "experience": 275,
+      "members": true
+    },
+    {
+      "name": "Vyre",
+      "category": "Pickpocket",
+      "levelRequired": 82,
+      "experience": 306.9,
+      "members": true
+    },
+    {
+      "name": "Elf",
+      "category": "Pickpocket",
+      "levelRequired": 85,
+      "experience": 353,
+      "members": true,
+      "questRequirement": "Song of the Elves"
+    },
+    {
+      "name": "TzHaar-Hur",
+      "category": "Pickpocket",
+      "levelRequired": 90,
+      "experience": 103.4,
+      "members": true
+    },
+    {
+      "name": "Vegetable stall",
+      "category": "Stall",
+      "levelRequired": 2,
+      "experience": 10,
+      "members": true
+    },
+    {
+      "name": "Baker's stall",
+      "category": "Stall",
+      "levelRequired": 5,
+      "experience": 16,
+      "members": false
+    },
+    {
+      "name": "Tea stall",
+      "category": "Stall",
+      "levelRequired": 5,
+      "experience": 16,
+      "members": true
+    },
+    {
+      "name": "Crafting stall",
+      "category": "Stall",
+      "levelRequired": 5,
+      "experience": 16,
+      "members": true,
+      "notes": "Ape Atoll"
+    },
+    {
+      "name": "Silk stall",
+      "category": "Stall",
+      "levelRequired": 20,
+      "experience": 24,
+      "members": false
+    },
+    {
+      "name": "Wine stall",
+      "category": "Stall",
+      "levelRequired": 22,
+      "experience": 27,
+      "members": true
+    },
+    {
+      "name": "Fruit stall",
+      "category": "Stall",
+      "levelRequired": 25,
+      "experience": 28.5,
+      "members": true
+    },
+    {
+      "name": "Seed stall",
+      "category": "Stall",
+      "levelRequired": 27,
+      "experience": 10,
+      "members": true
+    },
+    {
+      "name": "Fur stall",
+      "category": "Stall",
+      "levelRequired": 35,
+      "experience": 36,
+      "members": false
+    },
+    {
+      "name": "Fish stall",
+      "category": "Stall",
+      "levelRequired": 42,
+      "experience": 42,
+      "members": true
+    },
+    {
+      "name": "Silver stall",
+      "category": "Stall",
+      "levelRequired": 50,
+      "experience": 54,
+      "members": false
+    },
+    {
+      "name": "Spice stall",
+      "category": "Stall",
+      "levelRequired": 65,
+      "experience": 81,
+      "members": true
+    },
+    {
+      "name": "Gem stall",
+      "category": "Stall",
+      "levelRequired": 75,
+      "experience": 160,
+      "members": true
+    },
+    {
+      "name": "Ore stall",
+      "category": "Stall",
+      "levelRequired": 82,
+      "experience": 180,
+      "members": true,
+      "notes": "Keldagrim"
+    },
+    {
+      "name": "10 coin chest",
+      "category": "Chest",
+      "levelRequired": 13,
+      "experience": 7.8,
+      "members": false
+    },
+    {
+      "name": "Nature rune chest",
+      "category": "Chest",
+      "levelRequired": 28,
+      "experience": 25,
+      "members": true
+    },
+    {
+      "name": "50 coin chest",
+      "category": "Chest",
+      "levelRequired": 43,
+      "experience": 125,
+      "members": true
+    },
+    {
+      "name": "Steel arrowtip chest",
+      "category": "Chest",
+      "levelRequired": 47,
+      "experience": 150,
+      "members": true
+    },
+    {
+      "name": "Blood rune chest",
+      "category": "Chest",
+      "levelRequired": 59,
+      "experience": 250,
+      "members": true
+    },
+    {
+      "name": "Dorgesh-Kaan rich chest",
+      "category": "Chest",
+      "levelRequired": 78,
+      "experience": 650,
+      "members": true
+    },
+    {
+      "name": "Sorceress's Garden (Summer)",
+      "category": "Other",
+      "levelRequired": 65,
+      "experience": 3000,
+      "members": true,
+      "notes": "Per run; Sq'irk juice teleport"
+    },
+    {
+      "name": "Pyramid Plunder (Room 8)",
+      "category": "Other",
+      "levelRequired": 91,
+      "experience": 6500,
+      "members": true,
+      "notes": "Avg XP per run in final room"
+    }
+  ],
+  "quests": [
+    "The Feud",
+    "Song of the Elves"
+  ],
+  "outfit": null
+}

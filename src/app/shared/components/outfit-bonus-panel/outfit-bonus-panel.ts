@@ -1,11 +1,11 @@
 import { Component, Input, Output, EventEmitter, OnInit, inject, signal } from '@angular/core';
-import { FormsModule } from '@angular/forms';
+import { Icon } from '../icon/icon';
 import { SkillDataService } from '../../../core/services/skill-data.service';
 import { OutfitDefinition } from '../../../core/models/osrs.models';
 
 @Component({
   selector: 'app-outfit-bonus-panel',
-  imports: [FormsModule],
+  imports: [Icon],
   templateUrl: './outfit-bonus-panel.html',
   styleUrl: './outfit-bonus-panel.scss',
 })
@@ -32,7 +32,7 @@ export class OutfitBonusPanel implements OnInit {
     const def = this.outfit();
     if (!def) return 0;
     const checked = this.pieceChecked();
-    const allChecked = checked.every(v => v);
+    const allChecked = checked.every((v) => v);
     const pieceBonus = def.pieces.reduce((sum, p, i) => sum + (checked[i] ? p.bonusPercent : 0), 0);
     const setBonus = allChecked && def.fullSetBonusPercent > 0 ? def.fullSetBonusPercent : 0;
     return pieceBonus + setBonus;

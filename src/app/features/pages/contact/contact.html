@@ -1,0 +1,33 @@
+<app-breadcrumbs [items]="crumbs" />
+
+<h1>Contact</h1>
+<div class="prose">
+  <p class="lead">
+    You can reach the operator of osrscalctool.com through the site's public issue tracker.
+  </p>
+
+  <h2>Report a problem or suggest a change</h2>
+  <p>
+    Use the <a [href]="issuesUrl" rel="noopener">issue tracker on GitHub</a>. It is the right place
+    for a wrong XP value or requirement, a calculator that behaves oddly, a missing training method,
+    or an idea for the site. A short description, the skill, and the page address are usually
+    enough.
+  </p>
+  <p>
+    Issues are public and need a free GitHub account. Please do not post personal information, and
+    note that your player name is not needed to describe a problem.
+  </p>
+
+  @if (email) {
+    <h2>Email</h2>
+    <p>
+      <a [href]="'mailto:' + email">{{ email }}</a>
+    </p>
+  }
+
+  <h2>Before you write</h2>
+  <p>
+    The <a routerLink="/faq">FAQ</a> explains how figures are calculated and where the data comes
+    from, and the <a routerLink="/privacy">privacy policy</a> covers what is stored in your browser.
+  </p>
+</div>

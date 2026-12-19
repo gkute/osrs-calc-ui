@@ -1,0 +1,383 @@
+{
+  "skill": "mining",
+  "actions": [
+    {
+      "name": "Clay",
+      "category": "Ore",
+      "levelRequired": 1,
+      "experience": 5,
+      "members": false,
+      "itemId": 434
+    },
+    {
+      "name": "Copper ore",
+      "category": "Ore",
+      "levelRequired": 1,
+      "experience": 17.5,
+      "members": false,
+      "itemId": 436
+    },
+    {
+      "name": "Tin ore",
+      "category": "Ore",
+      "levelRequired": 1,
+      "experience": 17.5,
+      "members": false,
+      "itemId": 438
+    },
+    {
+      "name": "Blurite ore",
+      "category": "Ore",
+      "levelRequired": 10,
+      "experience": 17.5,
+      "members": false,
+      "notes": "The Knight's Sword quest area; untradeable",
+      "itemId": 668
+    },
+    {
+      "name": "Iron ore",
+      "category": "Ore",
+      "levelRequired": 15,
+      "experience": 35,
+      "members": false,
+      "itemId": 440
+    },
+    {
+      "name": "Silver ore",
+      "category": "Ore",
+      "levelRequired": 20,
+      "experience": 40,
+      "members": false,
+      "itemId": 442
+    },
+    {
+      "name": "Lead ore",
+      "category": "Ore",
+      "levelRequired": 25,
+      "experience": 40.5,
+      "members": true,
+      "notes": "Perilous Moons quest",
+      "itemId": 31716,
+      "questRequirement": "Perilous Moons"
+    },
+    {
+      "name": "Coal",
+      "category": "Ore",
+      "levelRequired": 30,
+      "experience": 50,
+      "members": false,
+      "itemId": 453
+    },
+    {
+      "name": "Gold ore",
+      "category": "Ore",
+      "levelRequired": 40,
+      "experience": 65,
+      "members": false,
+      "itemId": 444
+    },
+    {
+      "name": "Mithril ore",
+      "category": "Ore",
+      "levelRequired": 55,
+      "experience": 80,
+      "members": false,
+      "itemId": 447
+    },
+    {
+      "name": "Lovakite ore",
+      "category": "Ore",
+      "levelRequired": 65,
+      "experience": 60,
+      "members": true,
+      "notes": "Lovakengj; untradeable",
+      "itemId": 13356
+    },
+    {
+      "name": "Adamantite ore",
+      "category": "Ore",
+      "levelRequired": 70,
+      "experience": 95,
+      "members": false,
+      "itemId": 449
+    },
+    {
+      "name": "Nickel ore",
+      "category": "Ore",
+      "levelRequired": 74,
+      "experience": 80.5,
+      "members": true,
+      "notes": "Perilous Moons quest",
+      "itemId": 31719,
+      "questRequirement": "Perilous Moons"
+    },
+    {
+      "name": "Runite ore",
+      "category": "Ore",
+      "levelRequired": 85,
+      "experience": 125,
+      "members": false,
+      "itemId": 451
+    },
+    {
+      "name": "Amethyst",
+      "category": "Ore",
+      "levelRequired": 92,
+      "experience": 240,
+      "members": true,
+      "notes": "Mining Guild only",
+      "itemId": 21347
+    },
+    {
+      "name": "Rune essence",
+      "category": "Essence",
+      "levelRequired": 1,
+      "experience": 5,
+      "members": false,
+      "itemId": 1436
+    },
+    {
+      "name": "Daeyalt ore",
+      "category": "Essence",
+      "levelRequired": 20,
+      "experience": 17.5,
+      "members": true,
+      "notes": "Meiyerditch mine; untradeable",
+      "itemId": 9632
+    },
+    {
+      "name": "Pure essence",
+      "category": "Essence",
+      "levelRequired": 30,
+      "experience": 5,
+      "members": true,
+      "itemId": 7936
+    },
+    {
+      "name": "Dense essence block",
+      "category": "Essence",
+      "levelRequired": 38,
+      "experience": 12,
+      "members": true,
+      "notes": "Arceuus; blood/soul runes; untradeable",
+      "itemId": 13445
+    },
+    {
+      "name": "Daeyalt shard",
+      "category": "Essence",
+      "levelRequired": 60,
+      "experience": 5,
+      "members": true,
+      "notes": "Darkmeyer; untradeable",
+      "itemId": 24706
+    },
+    {
+      "name": "Ancient essence",
+      "category": "Essence",
+      "levelRequired": 75,
+      "experience": 13.5,
+      "members": true,
+      "notes": "Arceuus",
+      "itemId": 27616
+    },
+    {
+      "name": "Gem rocks",
+      "category": "Gem",
+      "levelRequired": 40,
+      "experience": 65,
+      "members": true,
+      "notes": "Drops various uncut gems",
+      "itemId": 11381
+    },
+    {
+      "name": "Sandstone (1kg)",
+      "category": "Sandstone & Granite",
+      "levelRequired": 35,
+      "experience": 30,
+      "members": true,
+      "itemId": 6971
+    },
+    {
+      "name": "Sandstone (2kg)",
+      "category": "Sandstone & Granite",
+      "levelRequired": 35,
+      "experience": 40,
+      "members": true,
+      "itemId": 6973
+    },
+    {
+      "name": "Sandstone (5kg)",
+      "category": "Sandstone & Granite",
+      "levelRequired": 35,
+      "experience": 50,
+      "members": true,
+      "itemId": 6975
+    },
+    {
+      "name": "Sandstone (10kg)",
+      "category": "Sandstone & Granite",
+      "levelRequired": 35,
+      "experience": 60,
+      "members": true,
+      "itemId": 6977
+    },
+    {
+      "name": "Granite (500g)",
+      "category": "Sandstone & Granite",
+      "levelRequired": 45,
+      "experience": 50,
+      "members": true,
+      "notes": "Popular for 3-tick mining",
+      "itemId": 6979
+    },
+    {
+      "name": "Granite (2kg)",
+      "category": "Sandstone & Granite",
+      "levelRequired": 45,
+      "experience": 60,
+      "members": true,
+      "itemId": 6981
+    },
+    {
+      "name": "Granite (5kg)",
+      "category": "Sandstone & Granite",
+      "levelRequired": 45,
+      "experience": 75,
+      "members": true,
+      "itemId": 6983
+    },
+    {
+      "name": "Limestone",
+      "category": "Special",
+      "levelRequired": 10,
+      "experience": 26.5,
+      "members": true,
+      "itemId": 3211
+    },
+    {
+      "name": "Stardust (Shooting Stars)",
+      "category": "Special",
+      "levelRequired": 10,
+      "experience": 32,
+      "members": false,
+      "notes": "D&D; star tiers require lvl 10–90; untradeable",
+      "itemId": 25527
+    },
+    {
+      "name": "Barronite shards",
+      "category": "Special",
+      "levelRequired": 14,
+      "experience": 16,
+      "members": false,
+      "notes": "Ruins of Camdozaal; untradeable",
+      "itemId": 25676
+    },
+    {
+      "name": "Volcanic ash",
+      "category": "Special",
+      "levelRequired": 22,
+      "experience": 10,
+      "members": true,
+      "itemId": 21622
+    },
+    {
+      "name": "Pay-dirt (Motherlode Mine)",
+      "category": "Special",
+      "levelRequired": 30,
+      "experience": 60,
+      "members": true,
+      "notes": "Random ores from hopper; untradeable",
+      "itemId": 12011
+    },
+    {
+      "name": "Calcified rocks",
+      "category": "Special",
+      "levelRequired": 41,
+      "experience": 33,
+      "members": true,
+      "notes": "Cam Torum Mine; untradeable",
+      "itemId": 29088
+    },
+    {
+      "name": "Volcanic sulphur",
+      "category": "Special",
+      "levelRequired": 42,
+      "experience": 25,
+      "members": true,
+      "notes": "Untradeable",
+      "itemId": 13571
+    },
+    {
+      "name": "Blasted ore (Blast Mine)",
+      "category": "Special",
+      "levelRequired": 43,
+      "experience": 20,
+      "members": true,
+      "notes": "Lovakengj; uses dynamite; untradeable",
+      "itemId": 13575
+    },
+    {
+      "name": "Lunar ore",
+      "category": "Special",
+      "levelRequired": 60,
+      "experience": 0,
+      "members": true,
+      "notes": "Lunar Diplomacy quest; no XP; untradeable",
+      "itemId": 9076,
+      "questRequirement": "Lunar Diplomacy"
+    },
+    {
+      "name": "Soft clay",
+      "category": "Special",
+      "levelRequired": 70,
+      "experience": 5,
+      "members": true,
+      "notes": "Requires bracelet of clay",
+      "itemId": 1761
+    },
+    {
+      "name": "Salts",
+      "category": "Special",
+      "levelRequired": 72,
+      "experience": 5,
+      "members": true,
+      "notes": "Weiss; untradeable",
+      "itemId": 22593
+    },
+    {
+      "name": "Infernal shale",
+      "category": "Special",
+      "levelRequired": 78,
+      "experience": 56.5,
+      "members": true,
+      "notes": "Avg XP; 10–103 range; untradeable",
+      "itemId": 30846
+    }
+  ],
+  "quests": [
+    "Lunar Diplomacy",
+    "Perilous Moons"
+  ],
+  "outfit": {
+    "outfitName": "Prospector",
+    "pieces": [
+      {
+        "name": "Prospector helmet",
+        "bonusPercent": 0.4
+      },
+      {
+        "name": "Prospector jacket",
+        "bonusPercent": 0.8
+      },
+      {
+        "name": "Prospector legs",
+        "bonusPercent": 0.6
+      },
+      {
+        "name": "Prospector boots",
+        "bonusPercent": 0.2
+      }
+    ],
+    "fullSetBonusPercent": 0.5
+  }
+}
