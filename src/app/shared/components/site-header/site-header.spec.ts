@@ -23,7 +23,23 @@ describe('SiteHeader', () => {
     fixture.detectChanges();
   });
 
-  afterEach(() => document.documentElement.removeAttribute('data-theme'));
+  afterEach(() => {
+    document.documentElement.removeAttribute('data-theme');
+    document.getElementById(phoneLayoutStyleId)?.remove();
+  });
+
+  /**
+   * jsdom applies media queries against a fixed 1024px-wide viewport, where the bar is inline and the
+   * hamburger is `display: none` (and so cannot take focus). The drawer tests need the phone layout,
+   * so this puts the hamburger back on screen the way a viewport under the `md` breakpoint does.
+   */
+  const phoneLayoutStyleId = 'site-header-spec-phone-layout';
+  const usePhoneLayout = () => {
+    const style = document.createElement('style');
+    style.id = phoneLayoutStyleId;
+    style.textContent = '.hamburger { display: inline-grid !important; }';
+    document.head.appendChild(style);
+  };
 
   it('renders one header with a labelled nav', () => {
     expect(el.querySelectorAll('header').length).toBe(1);
@@ -94,6 +110,7 @@ describe('SiteHeader', () => {
   });
 
   it('closes the drawer on Escape and returns focus to the hamburger', () => {
+    usePhoneLayout();
     const hamburger = q<HTMLButtonElement>('.hamburger');
     hamburger.click();
     fixture.detectChanges();
@@ -152,6 +169,8 @@ describe('SiteHeader', () => {
       hamburger().click();
       fixture.detectChanges();
     };
+
+    beforeEach(() => usePhoneLayout());
 
     it('moves focus to the first item of the drawer when it opens', () => {
       openDrawer();

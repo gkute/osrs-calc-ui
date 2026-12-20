@@ -2,7 +2,7 @@
 
 The front end of [osrscalctool.com](https://osrscalctool.com): free Old School RuneScape skill calculators. Look up a player on the hiscores, pick a skill and see the XP and the number of actions between your level and a goal for every training method in the data, with Grand Exchange prices where a method has materials or an output.
 
-Angular 21 (standalone components, signals), hand-written SCSS with design tokens, Vitest. The site is **prerendered at build time** and served as static files by OpenResty on Cloud Run behind Cloudflare. A separate API repository provides the hiscore lookup, prices and icons.
+Angular 22 (standalone components, signals), hand-written SCSS with design tokens, Vitest. The site is **prerendered at build time** and served as static files by OpenResty on Cloud Run behind Cloudflare. A separate API repository provides the hiscore lookup, prices and icons.
 
 ## Getting started
 
@@ -52,7 +52,7 @@ infra/         OpenTofu (Cloud Run, Cloudflare)
 
 ## Deployment
 
-The `Dockerfile` builds with Node 22 (`npm run build`) and serves `dist/osrs-calc-ui/browser` with OpenResty, which also proxies `/api/*` to the API with a service-account token. Pull requests run `npm run test:ci` and `npm run build`. Pushes to `main` build and push the image; the deploy workflow applies the OpenTofu configuration.
+The `Dockerfile` builds with Node 26 on a Red Hat hardened image (`npm run build`) and serves `dist/osrs-calc-ui/browser` with OpenResty, which also proxies `/api/*` to the API with a service-account token. Pull requests run `npm run test:ci` and `npm run build`. Pushes to `main` build and push the image; the deploy workflow applies the OpenTofu configuration.
 
 ## AI Disclosure
 

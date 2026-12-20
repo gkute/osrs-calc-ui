@@ -1,4 +1,13 @@
-import { Component, Input, OnInit, OnChanges, SimpleChanges, inject, signal } from '@angular/core';
+import {
+  Component,
+  Input,
+  OnInit,
+  OnChanges,
+  SimpleChanges,
+  inject,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Icon } from '../../../shared/components/icon/icon';
 import { QuestPanel } from '../../../shared/components/quest-panel/quest-panel';
@@ -58,6 +67,7 @@ export const PLAN_CROP_NAMES: Record<string, string | undefined> = {
     ScrollHint,
   ],
   templateUrl: './farming.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './farming.scss',
 })
 export class Farming implements OnInit, OnChanges {

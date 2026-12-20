@@ -1,4 +1,11 @@
-import { Component, ViewEncapsulation, afterNextRender, computed, input } from '@angular/core';
+import {
+  Component,
+  ViewEncapsulation,
+  afterNextRender,
+  computed,
+  input,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { siteConfig } from '../../../core/seo/site.config';
 
 declare global {
@@ -27,6 +34,7 @@ export function isValidAdSlotId(slot: string | null | undefined): boolean {
   templateUrl: './ad-slot.html',
   styleUrl: './ad-slot.scss',
   encapsulation: ViewEncapsulation.None,
+  changeDetection: ChangeDetectionStrategy.Eager,
   host: { ngSkipHydration: 'true' },
 })
 export class AdSlot {

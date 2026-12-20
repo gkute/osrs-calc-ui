@@ -12,7 +12,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '26'
           cache: 'npm'
 
       - name: Install dependencies
@@ -23,3 +23,37 @@ jobs:
 
       - name: Build (prerender and verify)
         run: npm run build
+
+  docker-build:
+    name: Build and smoke-test the image
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Docker image (not pushed)
+        run: docker build -t osrs-ui:pr -f Dockerfile .
+
+      - name: Start the container and request the home page
+        run: |
+          docker run -d --name osrs-ui -p 8080:8080 osrs-ui:pr
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:8080/ > /dev/null; then
+              echo "UI answered after ${i}s"
+              exit 0
+            fi
+            sleep 1
+          done
+          docker logs osrs-ui
+          exit 1
+
+      # API_URL is not set here, so the Lua proxy must answer with its own
+      # "not configured" message. Any other body means the Lua code (or
+      # lua-resty-http, which it requires first) failed to load.
+      - name: Check that the Lua API proxy loads
+        run: |
+          body=$(curl -s http://localhost:8080/api/skills)
+          echo "$body"
+          if ! echo "$body" | grep -q "API_URL environment variable is not configured"; then
+            docker logs osrs-ui
+            exit 1
+          fi

@@ -1,4 +1,4 @@
-import { Component, Input, OnInit, inject, signal } from '@angular/core';
+import { Component, Input, OnInit, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { QuestPanel } from '../../../shared/components/quest-panel/quest-panel';
 import { SkillActionsTable } from '../../../shared/components/skill-actions-table/skill-actions-table';
@@ -9,6 +9,7 @@ import { PlayerStateService } from '../../../core/services/player-state.service'
   selector: 'app-fletching',
   imports: [SkillActionsTable, QuestPanel, FormsModule],
   templateUrl: './fletching.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './fletching.scss',
 })
 export class Fletching implements OnInit {

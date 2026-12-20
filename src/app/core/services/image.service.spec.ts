@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing';
-import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClient, withXhr } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ImageService } from './image.service';
 import { IconCacheService } from './icon-cache.service';
@@ -15,7 +15,10 @@ describe('ImageService', () => {
   const store = new Map<string, string>();
   const mockCache = {
     get: (key: string) => Promise.resolve(store.get(key) ?? null),
-    set: (key: string, value: string) => { store.set(key, value); return Promise.resolve(); },
+    set: (key: string, value: string) => {
+      store.set(key, value);
+      return Promise.resolve();
+    },
   };
 
   beforeEach(() => {
@@ -23,7 +26,7 @@ describe('ImageService', () => {
     store.clear();
     TestBed.configureTestingModule({
       providers: [
-        provideHttpClient(),
+        provideHttpClient(withXhr()),
         provideHttpClientTesting(),
         { provide: IconCacheService, useValue: mockCache },
       ],
@@ -57,7 +60,7 @@ describe('ImageService', () => {
     const promise = service.getItemImagesBatch([1]);
     await flush();
 
-    const req = httpTesting.expectOne(r => r.url.includes('/images/items/batch'));
+    const req = httpTesting.expectOne((r) => r.url.includes('/images/items/batch'));
     req.flush({ '1': 'data:image/gif;base64,fetched' });
 
     const result = await promise;
@@ -68,7 +71,7 @@ describe('ImageService', () => {
     const promise = service.getItemImagesBatch([42]);
     await flush();
 
-    const req = httpTesting.expectOne(r => r.url.includes('/images/items/batch'));
+    const req = httpTesting.expectOne((r) => r.url.includes('/images/items/batch'));
     req.flush({ '42': 'data:image/gif;base64,stored' });
     await promise;
 
@@ -81,7 +84,7 @@ describe('ImageService', () => {
     const promise = service.getItemImagesBatch([1, 2]);
     await flush();
 
-    const req = httpTesting.expectOne(r => r.url.includes('/images/items/batch'));
+    const req = httpTesting.expectOne((r) => r.url.includes('/images/items/batch'));
     expect(req.request.params.get('ids')).toBe('2');
     req.flush({ '2': 'data:image/gif;base64,fetched' });
 
@@ -94,7 +97,7 @@ describe('ImageService', () => {
     const promise = service.getItemImagesBatch([1, 2]);
     await flush();
 
-    const req = httpTesting.expectOne(r => r.url.includes('/images/items/batch'));
+    const req = httpTesting.expectOne((r) => r.url.includes('/images/items/batch'));
     req.flush({ '1': 'data:image/gif;base64,ok', '2': null });
 
     const result = await promise;

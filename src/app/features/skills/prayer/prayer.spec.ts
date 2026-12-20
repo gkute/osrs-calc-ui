@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClient, withXhr } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { loadSkillSnapshot } from '../../../core/data/skill-snapshot.loader';
 import { SkillSnapshotStore } from '../../../core/services/skill-snapshot.store';
@@ -43,7 +43,7 @@ describe('Prayer altar options', () => {
 
   beforeEach(async () => {
     TestBed.configureTestingModule({
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideHttpClient(withXhr()), provideHttpClientTesting()],
     });
     const snapshot = (await loadSkillSnapshot('prayer'))!;
     TestBed.inject(SkillSnapshotStore).set(snapshot);

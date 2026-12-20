@@ -1,4 +1,12 @@
-import { Component, inject, OnInit, PLATFORM_ID, signal, computed } from '@angular/core';
+import {
+  Component,
+  inject,
+  OnInit,
+  PLATFORM_ID,
+  signal,
+  computed,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { TitleCasePipe, DecimalPipe, isPlatformBrowser } from '@angular/common';
 import { FormsModule } from '@angular/forms';
@@ -78,6 +86,7 @@ import { Woodcutting } from '../woodcutting/woodcutting';
   ],
   host: { class: 'container container--calculator page' },
   templateUrl: './skill-calculator.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './skill-calculator.scss',
 })
 export class SkillCalculator implements OnInit {

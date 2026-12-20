@@ -1,10 +1,11 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { SkillActionsTable } from '../../../shared/components/skill-actions-table/skill-actions-table';
 
 @Component({
   selector: 'app-cooking',
   imports: [SkillActionsTable],
   templateUrl: './cooking.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './cooking.scss',
 })
 export class Cooking {
