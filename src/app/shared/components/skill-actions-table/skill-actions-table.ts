@@ -1,4 +1,12 @@
-import { Component, Input, OnChanges, SimpleChanges, inject, signal } from '@angular/core';
+import {
+  Component,
+  Input,
+  OnChanges,
+  SimpleChanges,
+  inject,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { DecimalPipe } from '@angular/common';
 import { SkillDataService } from '../../../core/services/skill-data.service';
 import { GrandExchangeService } from '../../../core/services/grand-exchange.service';
@@ -31,6 +39,7 @@ const TEXT_ORDER = new Intl.Collator('en');
   selector: 'app-skill-actions-table',
   imports: [DecimalPipe, Icon, ScrollHint],
   templateUrl: './skill-actions-table.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './skill-actions-table.scss',
 })
 export class SkillActionsTable implements OnChanges {

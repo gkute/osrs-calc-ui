@@ -1,9 +1,10 @@
-import { Component, PLATFORM_ID } from '@angular/core';
+import { Component, PLATFORM_ID, ChangeDetectionStrategy } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { ScrollHint } from './scroll-hint';
 
 @Component({
   imports: [ScrollHint],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `<div appScrollHint>
     <div class="table-scroll"><table></table></div>
   </div>`,

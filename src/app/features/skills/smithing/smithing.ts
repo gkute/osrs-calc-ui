@@ -1,4 +1,4 @@
-import { Component, Input, OnInit, inject, signal } from '@angular/core';
+import { Component, Input, OnInit, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Icon } from '../../../shared/components/icon/icon';
 import { QuestPanel } from '../../../shared/components/quest-panel/quest-panel';
@@ -10,6 +10,7 @@ import { PlayerStateService } from '../../../core/services/player-state.service'
   selector: 'app-smithing',
   imports: [SkillActionsTable, QuestPanel, FormsModule, Icon],
   templateUrl: './smithing.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './smithing.scss',
 })
 export class Smithing implements OnInit {

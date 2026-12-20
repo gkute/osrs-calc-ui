@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClient, withXhr } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ImageService } from '../../../core/services/image.service';
 import { SkillSnapshotStore } from '../../../core/services/skill-snapshot.store';
@@ -13,7 +13,7 @@ function renderFixture(
   skill = 'testskill',
 ): ComponentFixture<SkillActionsTable> {
   TestBed.configureTestingModule({
-    providers: [provideHttpClient(), provideHttpClientTesting()],
+    providers: [provideHttpClient(withXhr()), provideHttpClientTesting()],
   });
   TestBed.inject(SkillSnapshotStore).set({ skill, actions, quests: [], outfit: null });
   const fixture = TestBed.createComponent(SkillActionsTable);

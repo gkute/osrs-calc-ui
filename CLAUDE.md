@@ -19,7 +19,7 @@ The backend API must be running on port 5023 for local development: all `/api/*`
 
 ## Architecture
 
-**Angular 21 standalone app** (no NgModules), hand-written SCSS with design tokens, no UI library. State is Angular signals and RxJS. The site is **prerendered at build time** (`@angular/ssr`, `outputMode: "static"`) and served as plain files; there is no server-side rendering at runtime.
+**Angular 22 standalone app** (no NgModules), hand-written SCSS with design tokens, no UI library. State is Angular signals and RxJS. The site is **prerendered at build time** (`@angular/ssr`, `outputMode: "static"`) and served as plain files; there is no server-side rendering at runtime.
 
 ### Prerendering: how routes exist in production
 
@@ -28,7 +28,7 @@ The backend API must be running on port 5023 for local development: all `/api/*`
 - `scripts/generate-sitemap.mjs` writes `sitemap.xml` from the prerendered `index.html` files (not-found excluded).
 - Unknown URLs render the `NotFound` component (`noindex`); nginx maps them to `/not-found/index.html` with a real 404 status.
 - Everything that touches `window`, `localStorage`, `indexedDB` or HTTP for prices/hiscores/images must be guarded with `isPlatformBrowser`. A page's first render on the server and in the browser must match (hydration is on, `withEventReplay`): anything that depends on browser-only state (the saved player, for example) renders only after `afterNextRender`. Check the dev-mode console for NG05xx errors when you change a page.
-- The initial bundle budget is 500 kB (about 365 kB now) and each component stylesheet has a 4 kB warning budget. Shared rules go into the global partials in `src/styles/`, not into component styles.
+- The initial bundle budget is 500 kB (about 391 kB now) and each component stylesheet has a 4 kB warning budget. Shared rules go into the global partials in `src/styles/`, not into component styles.
 
 ### Data snapshots
 
@@ -91,10 +91,10 @@ Defined in `src/app/app.routes.ts` (all lazy except the 404 page): `/` home, `/s
 
 ## Production Deployment
 
-Two-stage Docker build:
+Multi-stage Docker build:
 
-1. **Build stage**: Node 22-Alpine runs `npm run build` (compile, prerender, verify)
-2. **Runtime stage**: OpenResty (nginx + Lua) serves the prerendered files and acts as BFF proxy
+1. **Build stage**: the Red Hat hardened Node 26 image (`hi/nodejs:26-builder`) runs `npm run build` (compile, prerender, verify)
+2. **Runtime stage**: OpenResty (nginx + Lua, the slim `openresty:alpine` image with `lua-resty-http` copied in from a throwaway `alpine-fat` stage) serves the prerendered files and acts as BFF proxy
 
 The Lua layer intercepts `/api/*` requests, fetches a GCP Service Account identity token from the metadata server (cached 55 min in shared memory), injects it as a Bearer token, and forwards the request to the upstream Cloud Run API service. The `API_URL` env var is set at runtime to the API Cloud Run service URL.
 

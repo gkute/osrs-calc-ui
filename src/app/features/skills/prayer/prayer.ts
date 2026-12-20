@@ -1,4 +1,12 @@
-import { Component, Input, OnInit, computed, inject, signal } from '@angular/core';
+import {
+  Component,
+  Input,
+  OnInit,
+  computed,
+  inject,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Icon } from '../../../shared/components/icon/icon';
 import { SkillActionsTable } from '../../../shared/components/skill-actions-table/skill-actions-table';
@@ -9,6 +17,7 @@ import { PrayerBonus } from '../../../core/models/osrs.models';
   selector: 'app-prayer',
   imports: [SkillActionsTable, FormsModule, Icon],
   templateUrl: './prayer.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './prayer.scss',
 })
 export class Prayer implements OnInit {

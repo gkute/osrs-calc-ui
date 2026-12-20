@@ -1,4 +1,4 @@
-import { Component, Input, OnInit, inject, signal } from '@angular/core';
+import { Component, Input, OnInit, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { QuestPanel } from '../../../shared/components/quest-panel/quest-panel';
 import { SkillActionsTable } from '../../../shared/components/skill-actions-table/skill-actions-table';
@@ -10,6 +10,7 @@ import { PlayerStateService } from '../../../core/services/player-state.service'
   selector: 'app-mining',
   imports: [SkillActionsTable, QuestPanel, OutfitBonusPanel, FormsModule],
   templateUrl: './mining.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './mining.scss',
 })
 export class Mining implements OnInit {

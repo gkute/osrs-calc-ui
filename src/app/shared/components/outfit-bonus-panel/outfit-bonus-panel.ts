@@ -1,4 +1,13 @@
-import { Component, Input, Output, EventEmitter, OnInit, inject, signal } from '@angular/core';
+import {
+  Component,
+  Input,
+  Output,
+  EventEmitter,
+  OnInit,
+  inject,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { Icon } from '../icon/icon';
 import { SkillDataService } from '../../../core/services/skill-data.service';
 import { OutfitDefinition } from '../../../core/models/osrs.models';
@@ -7,6 +16,7 @@ import { OutfitDefinition } from '../../../core/models/osrs.models';
   selector: 'app-outfit-bonus-panel',
   imports: [Icon],
   templateUrl: './outfit-bonus-panel.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './outfit-bonus-panel.scss',
 })
 export class OutfitBonusPanel implements OnInit {

@@ -1,4 +1,4 @@
-import { Component, Input, signal } from '@angular/core';
+import { Component, Input, signal, ChangeDetectionStrategy } from '@angular/core';
 import { SkillActionsTable } from '../../../shared/components/skill-actions-table/skill-actions-table';
 import { OutfitBonusPanel } from '../../../shared/components/outfit-bonus-panel/outfit-bonus-panel';
 
@@ -6,6 +6,7 @@ import { OutfitBonusPanel } from '../../../shared/components/outfit-bonus-panel/
   selector: 'app-woodcutting',
   imports: [SkillActionsTable, OutfitBonusPanel],
   templateUrl: './woodcutting.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './woodcutting.scss',
 })
 export class Woodcutting {

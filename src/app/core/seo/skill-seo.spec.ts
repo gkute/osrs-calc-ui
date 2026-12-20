@@ -12,6 +12,7 @@ describe('skill-seo', () => {
       calculatorSlugMatch(
         {} as never,
         paths.map((p) => new UrlSegment(p, {})),
+        {} as never,
       ),
     );
 
