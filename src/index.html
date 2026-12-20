@@ -17,7 +17,12 @@
     </script>
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <!-- Tab icon: the header's "OC" mark. Browsers that take SVG use favicon.svg; the .ico (16/32/48)
+         is the fallback. nginx caches these for a year, so the .ico carries a version to replace the
+         copy browsers already hold; bump it (and add one to the others) when the artwork changes. -->
+    <link rel="icon" href="favicon.ico?v=2" sizes="32x32" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <!-- Google AdSense verification & ad loading -->
     <script
       async
