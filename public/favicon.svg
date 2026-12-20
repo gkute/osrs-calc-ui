@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>OSRS Calc Tool</title>
+  <rect width="32" height="32" rx="7" fill="#e2b34a" />
+  <g fill="none" stroke="#1a1405" stroke-width="4">
+    <ellipse cx="10" cy="16" rx="4" ry="6" />
+    <path d="M26.57 11.4A4 6 0 1 0 26.57 20.6" />
+  </g>
+</svg>
