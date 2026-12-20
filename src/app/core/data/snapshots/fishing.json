@@ -1,0 +1,384 @@
+{
+  "skill": "fishing",
+  "actions": [
+    {
+      "name": "Raw shrimps",
+      "category": "Net",
+      "levelRequired": 1,
+      "experience": 10,
+      "members": false,
+      "itemId": 317
+    },
+    {
+      "name": "Raw karambwanji",
+      "category": "Net",
+      "levelRequired": 5,
+      "experience": 5,
+      "members": true,
+      "notes": "Karamja lake",
+      "itemId": 3150
+    },
+    {
+      "name": "Raw anchovies",
+      "category": "Net",
+      "levelRequired": 15,
+      "experience": 40,
+      "members": false,
+      "itemId": 321
+    },
+    {
+      "name": "Raw monkfish",
+      "category": "Net",
+      "levelRequired": 62,
+      "experience": 120,
+      "members": true,
+      "notes": "Requires Swan Song quest",
+      "itemId": 7944,
+      "questRequirement": "Swan Song"
+    },
+    {
+      "name": "Minnow",
+      "category": "Net",
+      "levelRequired": 82,
+      "experience": 26.1,
+      "members": true,
+      "notes": "Fishing Guild; requires angler outfit shown to Kylie Minnow",
+      "itemId": 21356
+    },
+    {
+      "name": "Raw sardine",
+      "category": "Bait",
+      "levelRequired": 5,
+      "experience": 20,
+      "members": false,
+      "itemId": 327
+    },
+    {
+      "name": "Raw herring",
+      "category": "Bait",
+      "levelRequired": 10,
+      "experience": 30,
+      "members": false,
+      "itemId": 345
+    },
+    {
+      "name": "Raw pike",
+      "category": "Bait",
+      "levelRequired": 25,
+      "experience": 60,
+      "members": false,
+      "itemId": 349
+    },
+    {
+      "name": "Raw slimy eel",
+      "category": "Bait",
+      "levelRequired": 28,
+      "experience": 65,
+      "members": true,
+      "notes": "Lumbridge Swamp Caves / Mort Myre Swamp",
+      "itemId": 3379
+    },
+    {
+      "name": "Raw cave eel",
+      "category": "Bait",
+      "levelRequired": 38,
+      "experience": 80,
+      "members": true,
+      "notes": "Lumbridge Swamp Caves",
+      "itemId": 5001
+    },
+    {
+      "name": "Raw lava eel",
+      "category": "Bait",
+      "levelRequired": 53,
+      "experience": 30,
+      "members": true,
+      "notes": "Requires oily fishing rod; Taverley Dungeon",
+      "itemId": 2148
+    },
+    {
+      "name": "Raw anglerfish",
+      "category": "Bait",
+      "levelRequired": 82,
+      "experience": 120,
+      "members": true,
+      "notes": "Requires sandworms as bait; Port Piscarilius",
+      "itemId": 13439
+    },
+    {
+      "name": "Sacred eel",
+      "category": "Bait",
+      "levelRequired": 87,
+      "experience": 105,
+      "members": true,
+      "notes": "Zul-Andra; partial Regicide completion",
+      "itemId": 13339
+    },
+    {
+      "name": "Infernal eel",
+      "category": "Bait",
+      "levelRequired": 80,
+      "experience": 95,
+      "members": true,
+      "notes": "Requires oily fishing rod + ice gloves; Mor Ul Rek",
+      "itemId": 21293
+    },
+    {
+      "name": "Raw trout",
+      "category": "Lure",
+      "levelRequired": 20,
+      "experience": 50,
+      "members": false,
+      "itemId": 335
+    },
+    {
+      "name": "Raw salmon",
+      "category": "Lure",
+      "levelRequired": 30,
+      "experience": 70,
+      "members": false,
+      "itemId": 331
+    },
+    {
+      "name": "Raw rainbow fish",
+      "category": "Lure",
+      "levelRequired": 38,
+      "experience": 80,
+      "members": true,
+      "notes": "Requires stripy feather",
+      "itemId": 10138
+    },
+    {
+      "name": "Raw lobster",
+      "category": "Cage",
+      "levelRequired": 40,
+      "experience": 90,
+      "members": false,
+      "itemId": 377
+    },
+    {
+      "name": "Raw dark crab",
+      "category": "Cage",
+      "levelRequired": 85,
+      "experience": 130,
+      "members": true,
+      "notes": "Wilderness Resource Area; requires dark fishing bait",
+      "itemId": 11934
+    },
+    {
+      "name": "Raw tuna",
+      "category": "Harpoon",
+      "levelRequired": 35,
+      "experience": 80,
+      "members": false,
+      "itemId": 359
+    },
+    {
+      "name": "Raw swordfish",
+      "category": "Harpoon",
+      "levelRequired": 50,
+      "experience": 100,
+      "members": false,
+      "itemId": 371
+    },
+    {
+      "name": "Raw shark",
+      "category": "Harpoon",
+      "levelRequired": 76,
+      "experience": 110,
+      "members": true,
+      "itemId": 383
+    },
+    {
+      "name": "Raw mackerel",
+      "category": "Big Net",
+      "levelRequired": 16,
+      "experience": 20,
+      "members": true,
+      "itemId": 353
+    },
+    {
+      "name": "Raw cod",
+      "category": "Big Net",
+      "levelRequired": 23,
+      "experience": 45,
+      "members": true,
+      "itemId": 341
+    },
+    {
+      "name": "Raw bass",
+      "category": "Big Net",
+      "levelRequired": 46,
+      "experience": 100,
+      "members": true,
+      "itemId": 363
+    },
+    {
+      "name": "Leaping trout",
+      "category": "Barbarian",
+      "levelRequired": 48,
+      "experience": 50,
+      "members": true,
+      "notes": "Requires 15 Agility & 15 Strength; also gives Str & Agi XP",
+      "itemId": 11328
+    },
+    {
+      "name": "Leaping salmon",
+      "category": "Barbarian",
+      "levelRequired": 58,
+      "experience": 70,
+      "members": true,
+      "notes": "Requires 30 Agility & 30 Strength; also gives Str & Agi XP",
+      "itemId": 11330
+    },
+    {
+      "name": "Leaping sturgeon",
+      "category": "Barbarian",
+      "levelRequired": 70,
+      "experience": 80,
+      "members": true,
+      "notes": "Requires 45 Agility & 45 Strength; also gives Str & Agi XP",
+      "itemId": 11332
+    },
+    {
+      "name": "Bluegill",
+      "category": "Aerial",
+      "levelRequired": 43,
+      "experience": 11.5,
+      "members": true,
+      "notes": "Requires 35 Hunter; Lake Molch",
+      "itemId": 22826
+    },
+    {
+      "name": "Common tench",
+      "category": "Aerial",
+      "levelRequired": 56,
+      "experience": 40,
+      "members": true,
+      "notes": "Requires 51 Hunter; Lake Molch",
+      "itemId": 22829
+    },
+    {
+      "name": "Mottled eel",
+      "category": "Aerial",
+      "levelRequired": 73,
+      "experience": 65,
+      "members": true,
+      "notes": "Requires 68 Hunter; Lake Molch",
+      "itemId": 22832
+    },
+    {
+      "name": "Greater siren",
+      "category": "Aerial",
+      "levelRequired": 91,
+      "experience": 100,
+      "members": true,
+      "notes": "Requires 87 Hunter; Lake Molch",
+      "itemId": 22835
+    },
+    {
+      "name": "Raw karambwan",
+      "category": "Karambwan",
+      "levelRequired": 65,
+      "experience": 50,
+      "members": true,
+      "notes": "Requires Tai Bwo Wannai Trio quest; karambwan vessel + raw karambwanji",
+      "itemId": 3142,
+      "questRequirement": "Tai Bwo Wannai Trio"
+    },
+    {
+      "name": "Fish shoal (Drift net)",
+      "category": "Drift Net",
+      "levelRequired": 47,
+      "experience": 77,
+      "members": true,
+      "notes": "Requires 44 Hunter; Fossil Island underwater",
+      "itemId": 21510
+    },
+    {
+      "name": "Harpoonfish (Tempoross)",
+      "category": "Tempoross",
+      "levelRequired": 35,
+      "experience": 65,
+      "members": true,
+      "notes": "Ruins of Unkah; XP varies by contribution",
+      "itemId": 25564
+    },
+    {
+      "name": "Raw guppy",
+      "category": "Camdozaal",
+      "levelRequired": 7,
+      "experience": 8,
+      "members": false,
+      "notes": "Ruins of Camdozaal; Below Ice Mountain quest",
+      "itemId": 25652,
+      "questRequirement": "Below Ice Mountain"
+    },
+    {
+      "name": "Raw cavefish",
+      "category": "Camdozaal",
+      "levelRequired": 20,
+      "experience": 16,
+      "members": false,
+      "notes": "Ruins of Camdozaal; Below Ice Mountain quest",
+      "itemId": 25654,
+      "questRequirement": "Below Ice Mountain"
+    },
+    {
+      "name": "Raw tetra",
+      "category": "Camdozaal",
+      "levelRequired": 33,
+      "experience": 24,
+      "members": false,
+      "notes": "Ruins of Camdozaal; Below Ice Mountain quest",
+      "itemId": 25656,
+      "questRequirement": "Below Ice Mountain"
+    },
+    {
+      "name": "Raw catfish",
+      "category": "Camdozaal",
+      "levelRequired": 46,
+      "experience": 33,
+      "members": false,
+      "notes": "Ruins of Camdozaal; Below Ice Mountain quest; big net",
+      "itemId": 25658,
+      "questRequirement": "Below Ice Mountain"
+    },
+    {
+      "name": "Frog spawn",
+      "category": "Special",
+      "levelRequired": 33,
+      "experience": 10,
+      "members": true,
+      "notes": "Lumbridge Swamp Caves / Dorgesh-Kaan",
+      "itemId": 5004
+    }
+  ],
+  "quests": [
+    "Below Ice Mountain",
+    "Swan Song",
+    "Tai Bwo Wannai Trio"
+  ],
+  "outfit": {
+    "outfitName": "Angler",
+    "pieces": [
+      {
+        "name": "Angler hat",
+        "bonusPercent": 0.4
+      },
+      {
+        "name": "Angler top",
+        "bonusPercent": 0.8
+      },
+      {
+        "name": "Angler waders",
+        "bonusPercent": 0.6
+      },
+      {
+        "name": "Angler boots",
+        "bonusPercent": 0.2
+      }
+    ],
+    "fullSetBonusPercent": 0.5
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "skill": "magic",
+  "actions": [
+    {
+      "name": "Wind Strike",
+      "category": "Standard Combat",
+      "levelRequired": 1,
+      "experience": 5.5,
+      "members": false
+    },
+    {
+      "name": "Water Strike",
+      "category": "Standard Combat",
+      "levelRequired": 5,
+      "experience": 7.5,
+      "members": false
+    },
+    {
+      "name": "Earth Strike",
+      "category": "Standard Combat",
+      "levelRequired": 9,
+      "experience": 9.5,
+      "members": false
+    },
+    {
+      "name": "Fire Strike",
+      "category": "Standard Combat",
+      "levelRequired": 13,
+      "experience": 11.5,
+      "members": false
+    },
+    {
+      "name": "Wind Bolt",
+      "category": "Standard Combat",
+      "levelRequired": 17,
+      "experience": 13.5,
+      "members": false
+    },
+    {
+      "name": "Water Bolt",
+      "category": "Standard Combat",
+      "levelRequired": 23,
+      "experience": 16.5,
+      "members": false
+    },
+    {
+      "name": "Earth Bolt",
+      "category": "Standard Combat",
+      "levelRequired": 29,
+      "experience": 19.5,
+      "members": false
+    },
+    {
+      "name": "Fire Bolt",
+      "category": "Standard Combat",
+      "levelRequired": 35,
+      "experience": 22.5,
+      "members": false
+    },
+    {
+      "name": "Wind Blast",
+      "category": "Standard Combat",
+      "levelRequired": 41,
+      "experience": 25.5,
+      "members": false
+    },
+    {
+      "name": "Water Blast",
+      "category": "Standard Combat",
+      "levelRequired": 47,
+      "experience": 28.5,
+      "members": false
+    },
+    {
+      "name": "Earth Blast",
+      "category": "Standard Combat",
+      "levelRequired": 53,
+      "experience": 31.5,
+      "members": false
+    },
+    {
+      "name": "Fire Blast",
+      "category": "Standard Combat",
+      "levelRequired": 59,
+      "experience": 34.5,
+      "members": false
+    },
+    {
+      "name": "Wind Wave",
+      "category": "Standard Combat",
+      "levelRequired": 62,
+      "experience": 36,
+      "members": true
+    },
+    {
+      "name": "Water Wave",
+      "category": "Standard Combat",
+      "levelRequired": 65,
+      "experience": 37.5,
+      "members": true
+    },
+    {
+      "name": "Earth Wave",
+      "category": "Standard Combat",
+      "levelRequired": 70,
+      "experience": 40,
+      "members": true
+    },
+    {
+      "name": "Fire Wave",
+      "category": "Standard Combat",
+      "levelRequired": 75,
+      "experience": 42.5,
+      "members": true
+    },
+    {
+      "name": "Wind Surge",
+      "category": "Standard Combat",
+      "levelRequired": 81,
+      "experience": 44.5,
+      "members": true
+    },
+    {
+      "name": "Water Surge",
+      "category": "Standard Combat",
+      "levelRequired": 85,
+      "experience": 46.5,
+      "members": true
+    },
+    {
+      "name": "Earth Surge",
+      "category": "Standard Combat",
+      "levelRequired": 90,
+      "experience": 48.5,
+      "members": true
+    },
+    {
+      "name": "Fire Surge",
+      "category": "Standard Combat",
+      "levelRequired": 95,
+      "experience": 50.5,
+      "members": true
+    },
+    {
+      "name": "Lvl-1 Enchant",
+      "category": "Enchant",
+      "levelRequired": 7,
+      "experience": 17.5,
+      "members": false,
+      "notes": "Sapphire jewellery"
+    },
+    {
+      "name": "Lvl-2 Enchant",
+      "category": "Enchant",
+      "levelRequired": 27,
+      "experience": 37,
+      "members": false,
+      "notes": "Emerald jewellery"
+    },
+    {
+      "name": "Lvl-3 Enchant",
+      "category": "Enchant",
+      "levelRequired": 49,
+      "experience": 59,
+      "members": false,
+      "notes": "Ruby jewellery"
+    },
+    {
+      "name": "Lvl-4 Enchant",
+      "category": "Enchant",
+      "levelRequired": 57,
+      "experience": 67,
+      "members": true,
+      "notes": "Diamond jewellery"
+    },
+    {
+      "name": "Lvl-5 Enchant",
+      "category": "Enchant",
+      "levelRequired": 68,
+      "experience": 78,
+      "members": true,
+      "notes": "Dragonstone jewellery"
+    },
+    {
+      "name": "Lvl-6 Enchant",
+      "category": "Enchant",
+      "levelRequired": 87,
+      "experience": 97,
+      "members": true,
+      "notes": "Onyx jewellery"
+    },
+    {
+      "name": "Lvl-7 Enchant",
+      "category": "Enchant",
+      "levelRequired": 93,
+      "experience": 110,
+      "members": true,
+      "notes": "Zenyte jewellery"
+    },
+    {
+      "name": "Enchant opal bolts (×10)",
+      "category": "Enchant Bolt",
+      "levelRequired": 4,
+      "experience": 9,
+      "members": false,
+      "itemId": 9236
+    },
+    {
+      "name": "Enchant sapphire bolts (×10)",
+      "category": "Enchant Bolt",
+      "levelRequired": 7,
+      "experience": 17,
+      "members": false,
+      "itemId": 9240
+    },
+    {
+      "name": "Enchant jade bolts (×10)",
+      "category": "Enchant Bolt",
+      "levelRequired": 14,
+      "experience": 19,
+      "members": false,
+      "itemId": 9237
+    },
+    {
+      "name": "Enchant pearl bolts (×10)",
+      "category": "Enchant Bolt",
+      "levelRequired": 24,
+      "experience": 29,
+      "members": false,
+      "itemId": 9238
+    },
+    {
+      "name": "Enchant emerald bolts (×10)",
+      "category": "Enchant Bolt",
+      "levelRequired": 27,
+      "experience": 37,
+      "members": false,
+      "itemId": 9241
+    },
+    {
+      "name": "Enchant red topaz bolts (×10)",
+      "category": "Enchant Bolt",
+      "levelRequired": 29,
+      "experience": 33,
+      "members": false,
+      "itemId": 9239
+    },
+    {
+      "name": "Enchant ruby bolts (×10)",
+      "category": "Enchant Bolt",
+      "levelRequired": 49,
+      "experience": 59,
+      "members": false,
+      "itemId": 9242
+    },
+    {
+      "name": "Enchant diamond bolts (×10)",
+      "category": "Enchant Bolt",
+      "levelRequired": 57,
+      "experience": 67,
+      "members": true,
+      "itemId": 9243
+    },
+    {
+      "name": "Enchant dragonstone bolts (×10)",
+      "category": "Enchant Bolt",
+      "levelRequired": 68,
+      "experience": 78,
+      "members": true,
+      "itemId": 9244
+    },
+    {
+      "name": "Enchant onyx bolts (×10)",
+      "category": "Enchant Bolt",
+      "levelRequired": 87,
+      "experience": 97,
+      "members": true,
+      "itemId": 9245
+    },
+    {
+      "name": "Low Level Alchemy",
+      "category": "Alchemy",
+      "levelRequired": 21,
+      "experience": 31,
+      "members": false,
+      "notes": "1 nature rune + 1 fire rune"
+    },
+    {
+      "name": "High Level Alchemy",
+      "category": "Alchemy",
+      "levelRequired": 55,
+      "experience": 65,
+      "members": false,
+      "notes": "1 nature rune + 5 fire runes"
+    },
+    {
+      "name": "Varrock Teleport",
+      "category": "Teleport",
+      "levelRequired": 25,
+      "experience": 35,
+      "members": false
+    },
+    {
+      "name": "Lumbridge Teleport",
+      "category": "Teleport",
+      "levelRequired": 31,
+      "experience": 41,
+      "members": false
+    },
+    {
+      "name": "Falador Teleport",
+      "category": "Teleport",
+      "levelRequired": 37,
+      "experience": 48,
+      "members": false
+    },
+    {
+      "name": "Camelot Teleport",
+      "category": "Teleport",
+      "levelRequired": 45,
+      "experience": 55.5,
+      "members": true
+    },
+    {
+      "name": "Ardougne Teleport",
+      "category": "Teleport",
+      "levelRequired": 51,
+      "experience": 61,
+      "members": true
+    },
+    {
+      "name": "Watchtower Teleport",
+      "category": "Teleport",
+      "levelRequired": 58,
+      "experience": 68,
+      "members": true
+    },
+    {
+      "name": "Trollheim Teleport",
+      "category": "Teleport",
+      "levelRequired": 61,
+      "experience": 68,
+      "members": true
+    },
+    {
+      "name": "Kourend Castle Teleport",
+      "category": "Teleport",
+      "levelRequired": 69,
+      "experience": 82,
+      "members": true
+    },
+    {
+      "name": "Superheat Item",
+      "category": "Utility",
+      "levelRequired": 43,
+      "experience": 53,
+      "members": false,
+      "notes": "1 nature rune + 4 fire runes; also gives Smithing XP"
+    },
+    {
+      "name": "Bones to Bananas",
+      "category": "Utility",
+      "levelRequired": 15,
+      "experience": 25,
+      "members": false,
+      "notes": "1 nature + 2 earth + 2 water"
+    },
+    {
+      "name": "Bones to Peaches",
+      "category": "Utility",
+      "levelRequired": 60,
+      "experience": 65,
+      "members": true,
+      "notes": "MTA unlock"
+    },
+    {
+      "name": "Plank Make",
+      "category": "Utility",
+      "levelRequired": 86,
+      "experience": 90,
+      "members": true,
+      "notes": "Lunar spellbook",
+      "questRequirement": "Lunar Diplomacy"
+    },
+    {
+      "name": "Tan Leather",
+      "category": "Utility",
+      "levelRequired": 78,
+      "experience": 81,
+      "members": true,
+      "notes": "Tans 5 hides; Lunar spellbook",
+      "questRequirement": "Lunar Diplomacy"
+    },
+    {
+      "name": "Spin Flax",
+      "category": "Utility",
+      "levelRequired": 76,
+      "experience": 75,
+      "members": true,
+      "notes": "Spins 5 flax; Lunar spellbook",
+      "questRequirement": "Lunar Diplomacy"
+    },
+    {
+      "name": "String Jewellery",
+      "category": "Utility",
+      "levelRequired": 80,
+      "experience": 83,
+      "members": true,
+      "notes": "Lunar spellbook",
+      "questRequirement": "Lunar Diplomacy"
+    },
+    {
+      "name": "Humidify",
+      "category": "Utility",
+      "levelRequired": 68,
+      "experience": 65,
+      "members": true,
+      "notes": "Fills containers with water; Lunar spellbook",
+      "questRequirement": "Dream Mentor"
+    },
+    {
+      "name": "Smoke Rush",
+      "category": "Ancient Combat",
+      "levelRequired": 50,
+      "experience": 30,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Shadow Rush",
+      "category": "Ancient Combat",
+      "levelRequired": 52,
+      "experience": 31,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Blood Rush",
+      "category": "Ancient Combat",
+      "levelRequired": 56,
+      "experience": 33,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Ice Rush",
+      "category": "Ancient Combat",
+      "levelRequired": 58,
+      "experience": 34,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Smoke Burst",
+      "category": "Ancient Combat",
+      "levelRequired": 62,
+      "experience": 36,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Shadow Burst",
+      "category": "Ancient Combat",
+      "levelRequired": 64,
+      "experience": 37,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Blood Burst",
+      "category": "Ancient Combat",
+      "levelRequired": 68,
+      "experience": 39,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Ice Burst",
+      "category": "Ancient Combat",
+      "levelRequired": 70,
+      "experience": 40,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Smoke Blitz",
+      "category": "Ancient Combat",
+      "levelRequired": 74,
+      "experience": 42,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Shadow Blitz",
+      "category": "Ancient Combat",
+      "levelRequired": 76,
+      "experience": 43,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Blood Blitz",
+      "category": "Ancient Combat",
+      "levelRequired": 80,
+      "experience": 45,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Ice Blitz",
+      "category": "Ancient Combat",
+      "levelRequired": 82,
+      "experience": 46,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Smoke Barrage",
+      "category": "Ancient Combat",
+      "levelRequired": 86,
+      "experience": 48,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Shadow Barrage",
+      "category": "Ancient Combat",
+      "levelRequired": 88,
+      "experience": 49,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Blood Barrage",
+      "category": "Ancient Combat",
+      "levelRequired": 92,
+      "experience": 51,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Ice Barrage",
+      "category": "Ancient Combat",
+      "levelRequired": 94,
+      "experience": 52,
+      "members": true,
+      "questRequirement": "Desert Treasure I"
+    },
+    {
+      "name": "Superglass Make",
+      "category": "Lunar",
+      "levelRequired": 77,
+      "experience": 78,
+      "members": true,
+      "notes": "Crafting training method",
+      "questRequirement": "Lunar Diplomacy"
+    }
+  ],
+  "quests": [
+    "Desert Treasure I",
+    "Lunar Diplomacy",
+    "Dream Mentor"
+  ],
+  "outfit": null
+}

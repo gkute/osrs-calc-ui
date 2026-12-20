@@ -1,0 +1,759 @@
+{
+  "skill": "prayer",
+  "actions": [
+    {
+      "name": "Bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 4.5,
+      "members": false,
+      "itemId": 526,
+      "ingredients": [
+        {
+          "name": "Bones",
+          "itemId": 526,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Burnt bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 4.5,
+      "members": false,
+      "itemId": 528,
+      "ingredients": [
+        {
+          "name": "Burnt bones",
+          "itemId": 528,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Wolf bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 4.5,
+      "members": true,
+      "itemId": 2859,
+      "ingredients": [
+        {
+          "name": "Wolf bones",
+          "itemId": 2859,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Monkey bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 5,
+      "members": false,
+      "itemId": 3183,
+      "ingredients": [
+        {
+          "name": "Monkey bones",
+          "itemId": 3183,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Bat bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 5.3,
+      "members": false,
+      "itemId": 530,
+      "ingredients": [
+        {
+          "name": "Bat bones",
+          "itemId": 530,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Big bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 15,
+      "members": false,
+      "itemId": 532,
+      "ingredients": [
+        {
+          "name": "Big bones",
+          "itemId": 532,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Jogre bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 15,
+      "members": true,
+      "itemId": 3125,
+      "ingredients": [
+        {
+          "name": "Jogre bones",
+          "itemId": 3125,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Zogre bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 22.5,
+      "members": true,
+      "itemId": 4812,
+      "ingredients": [
+        {
+          "name": "Zogre bones",
+          "itemId": 4812,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Shaikahan bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 25,
+      "members": true,
+      "itemId": 3123,
+      "ingredients": [
+        {
+          "name": "Shaikahan bones",
+          "itemId": 3123,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Babydragon bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 30,
+      "members": true,
+      "itemId": 534,
+      "ingredients": [
+        {
+          "name": "Babydragon bones",
+          "itemId": 534,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Wyrm bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 50,
+      "members": true,
+      "itemId": 22780,
+      "ingredients": [
+        {
+          "name": "Wyrm bones",
+          "itemId": 22780,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Wyvern bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 72,
+      "members": true,
+      "itemId": 6812,
+      "ingredients": [
+        {
+          "name": "Wyvern bones",
+          "itemId": 6812,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Dragon bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 72,
+      "members": true,
+      "itemId": 536,
+      "ingredients": [
+        {
+          "name": "Dragon bones",
+          "itemId": 536,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Drake bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 80,
+      "members": true,
+      "itemId": 22783,
+      "ingredients": [
+        {
+          "name": "Drake bones",
+          "itemId": 22783,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Fayrg bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 84,
+      "members": true,
+      "itemId": 4830,
+      "ingredients": [
+        {
+          "name": "Fayrg bones",
+          "itemId": 4830,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Lava dragon bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 85,
+      "members": true,
+      "itemId": 11943,
+      "ingredients": [
+        {
+          "name": "Lava dragon bones",
+          "itemId": 11943,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Raurg bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 96,
+      "members": true,
+      "itemId": 4832,
+      "ingredients": [
+        {
+          "name": "Raurg bones",
+          "itemId": 4832,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Hydra bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 110,
+      "members": true,
+      "itemId": 22786,
+      "ingredients": [
+        {
+          "name": "Hydra bones",
+          "itemId": 22786,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Dagannoth bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 125,
+      "members": true,
+      "itemId": 6729,
+      "ingredients": [
+        {
+          "name": "Dagannoth bones",
+          "itemId": 6729,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ourg bones",
+      "category": "Bones",
+      "levelRequired": 1,
+      "experience": 140,
+      "members": true,
+      "itemId": 4834,
+      "ingredients": [
+        {
+          "name": "Ourg bones",
+          "itemId": 4834,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Superior dragon bones",
+      "category": "Bones",
+      "levelRequired": 70,
+      "experience": 150,
+      "members": true,
+      "itemId": 22124,
+      "ingredients": [
+        {
+          "name": "Superior dragon bones",
+          "itemId": 22124,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Fiendish ashes",
+      "category": "Ashes",
+      "levelRequired": 1,
+      "experience": 10,
+      "members": true,
+      "itemId": 25766,
+      "ingredients": [
+        {
+          "name": "Fiendish ashes",
+          "itemId": 25766,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Vile ashes",
+      "category": "Ashes",
+      "levelRequired": 1,
+      "experience": 25,
+      "members": true,
+      "itemId": 25769,
+      "ingredients": [
+        {
+          "name": "Vile ashes",
+          "itemId": 25769,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Malicious ashes",
+      "category": "Ashes",
+      "levelRequired": 1,
+      "experience": 65,
+      "members": true,
+      "itemId": 25772,
+      "ingredients": [
+        {
+          "name": "Malicious ashes",
+          "itemId": 25772,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Abyssal ashes",
+      "category": "Ashes",
+      "levelRequired": 1,
+      "experience": 85,
+      "members": true,
+      "itemId": 25775,
+      "ingredients": [
+        {
+          "name": "Abyssal ashes",
+          "itemId": 25775,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Infernal ashes",
+      "category": "Ashes",
+      "levelRequired": 1,
+      "experience": 110,
+      "members": true,
+      "itemId": 25778,
+      "ingredients": [
+        {
+          "name": "Infernal ashes",
+          "itemId": 25778,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled goblin head",
+      "category": "Ensouled Head",
+      "levelRequired": 3,
+      "experience": 130,
+      "members": true,
+      "itemId": 13448,
+      "ingredients": [
+        {
+          "name": "Ensouled goblin head",
+          "itemId": 13448,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled monkey head",
+      "category": "Ensouled Head",
+      "levelRequired": 7,
+      "experience": 182,
+      "members": true,
+      "itemId": 13451,
+      "ingredients": [
+        {
+          "name": "Ensouled monkey head",
+          "itemId": 13451,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled imp head",
+      "category": "Ensouled Head",
+      "levelRequired": 12,
+      "experience": 286,
+      "members": true,
+      "itemId": 13454,
+      "ingredients": [
+        {
+          "name": "Ensouled imp head",
+          "itemId": 13454,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled minotaur head",
+      "category": "Ensouled Head",
+      "levelRequired": 17,
+      "experience": 364,
+      "members": true,
+      "itemId": 13457,
+      "ingredients": [
+        {
+          "name": "Ensouled minotaur head",
+          "itemId": 13457,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled scorpion head",
+      "category": "Ensouled Head",
+      "levelRequired": 22,
+      "experience": 454,
+      "members": true,
+      "itemId": 13460,
+      "ingredients": [
+        {
+          "name": "Ensouled scorpion head",
+          "itemId": 13460,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled bear head",
+      "category": "Ensouled Head",
+      "levelRequired": 27,
+      "experience": 480,
+      "members": true,
+      "itemId": 13463,
+      "ingredients": [
+        {
+          "name": "Ensouled bear head",
+          "itemId": 13463,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled unicorn head",
+      "category": "Ensouled Head",
+      "levelRequired": 32,
+      "experience": 494,
+      "members": true,
+      "itemId": 13466,
+      "ingredients": [
+        {
+          "name": "Ensouled unicorn head",
+          "itemId": 13466,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled dog head",
+      "category": "Ensouled Head",
+      "levelRequired": 37,
+      "experience": 520,
+      "members": true,
+      "itemId": 13469,
+      "ingredients": [
+        {
+          "name": "Ensouled dog head",
+          "itemId": 13469,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled chaos druid head",
+      "category": "Ensouled Head",
+      "levelRequired": 45,
+      "experience": 584,
+      "members": true,
+      "itemId": 13472,
+      "ingredients": [
+        {
+          "name": "Ensouled chaos druid head",
+          "itemId": 13472,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled giant head",
+      "category": "Ensouled Head",
+      "levelRequired": 50,
+      "experience": 650,
+      "members": true,
+      "itemId": 13475,
+      "ingredients": [
+        {
+          "name": "Ensouled giant head",
+          "itemId": 13475,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled ogre head",
+      "category": "Ensouled Head",
+      "levelRequired": 55,
+      "experience": 716,
+      "members": true,
+      "itemId": 13478,
+      "ingredients": [
+        {
+          "name": "Ensouled ogre head",
+          "itemId": 13478,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled elf head",
+      "category": "Ensouled Head",
+      "levelRequired": 60,
+      "experience": 754,
+      "members": true,
+      "itemId": 13481,
+      "ingredients": [
+        {
+          "name": "Ensouled elf head",
+          "itemId": 13481,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled troll head",
+      "category": "Ensouled Head",
+      "levelRequired": 65,
+      "experience": 780,
+      "members": true,
+      "itemId": 13484,
+      "ingredients": [
+        {
+          "name": "Ensouled troll head",
+          "itemId": 13484,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled horror head",
+      "category": "Ensouled Head",
+      "levelRequired": 70,
+      "experience": 832,
+      "members": true,
+      "itemId": 13487,
+      "ingredients": [
+        {
+          "name": "Ensouled horror head",
+          "itemId": 13487,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled kalphite head",
+      "category": "Ensouled Head",
+      "levelRequired": 75,
+      "experience": 884,
+      "members": true,
+      "itemId": 13490,
+      "ingredients": [
+        {
+          "name": "Ensouled kalphite head",
+          "itemId": 13490,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled dagannoth head",
+      "category": "Ensouled Head",
+      "levelRequired": 80,
+      "experience": 936,
+      "members": true,
+      "itemId": 13493,
+      "ingredients": [
+        {
+          "name": "Ensouled dagannoth head",
+          "itemId": 13493,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled bloodveld head",
+      "category": "Ensouled Head",
+      "levelRequired": 82,
+      "experience": 1040,
+      "members": true,
+      "itemId": 13496,
+      "ingredients": [
+        {
+          "name": "Ensouled bloodveld head",
+          "itemId": 13496,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled tzhaar head",
+      "category": "Ensouled Head",
+      "levelRequired": 85,
+      "experience": 1104,
+      "members": true,
+      "itemId": 13499,
+      "ingredients": [
+        {
+          "name": "Ensouled tzhaar head",
+          "itemId": 13499,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled demon head",
+      "category": "Ensouled Head",
+      "levelRequired": 88,
+      "experience": 1170,
+      "members": true,
+      "itemId": 13502,
+      "ingredients": [
+        {
+          "name": "Ensouled demon head",
+          "itemId": 13502,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled aviansie head",
+      "category": "Ensouled Head",
+      "levelRequired": 93,
+      "experience": 1234,
+      "members": true,
+      "itemId": 13505,
+      "ingredients": [
+        {
+          "name": "Ensouled aviansie head",
+          "itemId": 13505,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled abyssal head",
+      "category": "Ensouled Head",
+      "levelRequired": 93,
+      "experience": 1300,
+      "members": true,
+      "itemId": 13508,
+      "ingredients": [
+        {
+          "name": "Ensouled abyssal head",
+          "itemId": 13508,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Ensouled dragon head",
+      "category": "Ensouled Head",
+      "levelRequired": 93,
+      "experience": 1560,
+      "members": true,
+      "itemId": 13511,
+      "ingredients": [
+        {
+          "name": "Ensouled dragon head",
+          "itemId": 13511,
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "quests": [],
+  "outfit": null,
+  "prayerBonuses": [
+    {
+      "name": "None (bury / scatter)",
+      "multiplier": 1,
+      "description": "Base XP — bury bones or scatter ashes"
+    },
+    {
+      "name": "Lit gilded altar (2 burners)",
+      "multiplier": 3.5,
+      "description": "Player-owned house gilded altar with both burners lit (×3.5)"
+    },
+    {
+      "name": "Chaos altar (Wilderness)",
+      "multiplier": 3.5,
+      "description": "Chaos Temple altar — same ×3.5 but 50% chance bone is not consumed"
+    },
+    {
+      "name": "Ectofuntus",
+      "multiplier": 4,
+      "description": "Port Phasmatys Ectofuntus (×4, requires bonemeal + slime)"
+    },
+    {
+      "name": "Sinister Offering",
+      "multiplier": 3,
+      "description": "Sinister Offering spell (×3, Arceuus spellbook)"
+    },
+    {
+      "name": "Sacred bone burner",
+      "multiplier": 3,
+      "description": "Fortis Colosseum sacred bone burner (×3)"
+    }
+  ]
+}

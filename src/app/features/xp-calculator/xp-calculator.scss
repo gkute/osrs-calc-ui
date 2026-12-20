@@ -1,0 +1,72 @@
+@use '../../../styles/breakpoints' as bp;
+
+.calc-form {
+  margin-bottom: var(--space-4);
+
+  &__grid {
+    display: grid;
+    gap: var(--space-4);
+    grid-template-columns: 1fr;
+
+    @include bp.up(bp.$bp-sm) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include bp.up(bp.$bp-lg) {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+  }
+
+  &__skill {
+    @include bp.up(bp.$bp-sm) {
+      grid-column: 1 / -1;
+    }
+
+    @include bp.up(bp.$bp-lg) {
+      grid-column: auto;
+    }
+  }
+
+  input,
+  select {
+    width: 100%;
+  }
+}
+
+.result {
+  margin-bottom: var(--space-6);
+
+  h2 {
+    margin-top: 0;
+  }
+
+  &__figure {
+    margin: 0 0 var(--space-3);
+    font-size: 1.2rem;
+  }
+
+  &__value {
+    font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+  }
+
+  &__next {
+    margin: var(--space-3) 0 0;
+  }
+}
+
+.progress {
+  height: 12px;
+  max-width: 480px;
+  border-radius: 999px;
+  background: var(--color-border);
+  overflow: hidden;
+
+  &__fill {
+    height: 100%;
+    background: var(--color-success);
+    border-radius: 999px;
+  }
+}

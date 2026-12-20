@@ -1,0 +1,57 @@
+@if (overview(); as o) {
+  <section class="skill-overview" aria-labelledby="skill-overview-heading">
+    <div class="skill-overview__intro prose">
+      <h2 id="skill-overview-heading">About the {{ o.name }} data</h2>
+      @for (paragraph of o.intro; track $index) {
+        <p class="lead-paragraph">{{ paragraph }}</p>
+      }
+    </div>
+
+    <div class="skill-overview__columns">
+      @for (section of o.sections; track section.id) {
+        <section [attr.aria-labelledby]="'overview-' + section.id">
+          <h3 [id]="'overview-' + section.id">{{ section.heading }}</h3>
+          @for (paragraph of section.paragraphs; track $index) {
+            <p>{{ paragraph }}</p>
+          }
+          @if (section.items.length > 0) {
+            <ul>
+              @for (item of section.items; track $index) {
+                <li>
+                  @if (item.label) {
+                    <strong>{{ item.label }}:</strong>
+                  }
+                  {{ item.text }}
+                </li>
+              }
+            </ul>
+          }
+        </section>
+      }
+
+      @for (paragraph of editorial(); track $index) {
+        <p>{{ paragraph }}</p>
+      }
+
+      <section aria-labelledby="overview-faq">
+        <h3 id="overview-faq">{{ o.name }} calculator questions</h3>
+        @for (faq of o.faqs; track faq.question) {
+          <h4 [attr.data-boilerplate]="faq.boilerplate ? '' : null">{{ faq.question }}</h4>
+          <p [attr.data-boilerplate]="faq.boilerplate ? '' : null">{{ faq.answer }}</p>
+        }
+      </section>
+
+      <section data-boilerplate aria-labelledby="overview-how">
+        <h3 id="overview-how">How this calculator works</h3>
+        @for (paragraph of o.howItWorks; track $index) {
+          <p>{{ paragraph }}</p>
+        }
+        <p>
+          Every skill uses the same XP table, which the <a routerLink="/xp-table">XP table</a> page
+          lists level by level. The <a routerLink="/faq">FAQ</a> explains the XP bonuses, Grand
+          Exchange prices and where the data comes from.
+        </p>
+      </section>
+    </div>
+  </section>
+}

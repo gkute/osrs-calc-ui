@@ -1,0 +1,19 @@
+// Breakpoints (px). Use through the mixins so every component agrees on the same values.
+$bp-sm: 480px;
+$bp-md: 768px;
+$bp-lg: 1024px;
+$bp-xl: 1280px;
+
+/// Applies the styles from `$width` upwards.
+@mixin up($width) {
+  @media (min-width: $width) {
+    @content;
+  }
+}
+
+/// Applies the styles below `$width`.
+@mixin down($width) {
+  @media (max-width: $width - 0.02px) {
+    @content;
+  }
+}

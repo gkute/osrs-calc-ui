@@ -1,0 +1,23 @@
+<app-breadcrumbs [items]="crumbs" />
+
+<h1>OSRS skilling reference guides</h1>
+<p class="lead">
+  Reference tables built from the same data as the calculators. They show what the data contains and
+  how the calculators use it; they do not recommend how to train.
+</p>
+
+<ul class="card-grid">
+  @for (guide of guides; track guide.path) {
+    <li>
+      <a class="link-card" [routerLink]="guide.path">
+        <span class="link-card__title">{{ guide.label }}</span>
+        <span class="link-card__text">{{ guide.summary }}</span>
+      </a>
+    </li>
+  }
+</ul>
+
+<p class="prose">
+  For XP between levels see the <a routerLink="/xp-table">XP table</a>; for a goal in a single skill
+  start from the <a routerLink="/skills">skill calculators</a>.
+</p>

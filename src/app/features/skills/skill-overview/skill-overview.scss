@@ -1,0 +1,59 @@
+:host {
+  display: block;
+  margin-top: var(--space-6);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-border);
+}
+
+.skill-overview__intro {
+  max-width: 78ch;
+
+  .lead-paragraph {
+    font-size: 1.05rem;
+  }
+}
+
+// Sections flow into columns of a readable width: one column on narrow screens, two on wide ones.
+.skill-overview__columns {
+  column-width: 30rem;
+  column-gap: var(--space-6);
+  margin-top: var(--space-4);
+
+  > section {
+    break-inside: avoid;
+    margin: 0 0 var(--space-5);
+    padding: var(--space-4);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2);
+  }
+
+  > section > :first-child {
+    margin-top: 0;
+  }
+
+  > section > :last-child {
+    margin-bottom: 0;
+  }
+
+  > p {
+    break-inside: avoid;
+  }
+
+  h3 {
+    break-after: avoid;
+  }
+
+  ul {
+    padding-left: 1.2rem;
+  }
+}
+
+h4 {
+  margin: var(--space-4) 0 var(--space-1);
+  break-after: avoid;
+}
+
+li strong {
+  color: var(--color-text);
+}

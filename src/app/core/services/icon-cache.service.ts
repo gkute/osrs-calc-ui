@@ -1,4 +1,5 @@
-import { Injectable } from '@angular/core';
+import { Injectable, inject, PLATFORM_ID } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
 
 const DB_NAME = 'osrs-icon-cache';
 const DB_VERSION = 1;
@@ -7,10 +8,12 @@ const STORE_NAME = 'icons';
 @Injectable({ providedIn: 'root' })
 export class IconCacheService {
   private db: IDBDatabase | null = null;
-  private readonly ready: Promise<IDBDatabase>;
+  private readonly isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
+  private readonly ready: Promise<IDBDatabase> | null;
 
   constructor() {
-    this.ready = this.openDb();
+    // IndexedDB does not exist on the server (prerender); the cache is simply a no-op there.
+    this.ready = this.isBrowser ? this.openDb() : null;
   }
 
   private openDb(): Promise<IDBDatabase> {
@@ -31,6 +34,7 @@ export class IconCacheService {
   }
 
   async get(key: string): Promise<string | null> {
+    if (!this.ready) return null;
     const db = await this.ready;
     return new Promise((resolve) => {
       const tx = db.transaction(STORE_NAME, 'readonly');
@@ -41,6 +45,7 @@ export class IconCacheService {
   }
 
   async set(key: string, value: string): Promise<void> {
+    if (!this.ready) return;
     const db = await this.ready;
     return new Promise((resolve) => {
       const tx = db.transaction(STORE_NAME, 'readwrite');

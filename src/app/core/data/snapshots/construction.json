@@ -1,0 +1,353 @@
+{
+  "skill": "construction",
+  "actions": [
+    {
+      "name": "Crude wooden chair",
+      "category": "Plank",
+      "levelRequired": 1,
+      "experience": 58,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Plank",
+          "itemId": 960,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Wooden bookcase",
+      "category": "Plank",
+      "levelRequired": 4,
+      "experience": 115,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Plank",
+          "itemId": 960,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "name": "Wooden chair",
+      "category": "Plank",
+      "levelRequired": 8,
+      "experience": 87,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Plank",
+          "itemId": 960,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Wooden larder",
+      "category": "Plank",
+      "levelRequired": 9,
+      "experience": 228,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Plank",
+          "itemId": 960,
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "name": "Repair bench",
+      "category": "Plank",
+      "levelRequired": 15,
+      "experience": 120,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Plank",
+          "itemId": 960,
+          "quantity": 2
+        },
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Crafting table 1",
+      "category": "Plank",
+      "levelRequired": 16,
+      "experience": 240,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Plank",
+          "itemId": 960,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "name": "Oak chair",
+      "category": "Oak",
+      "levelRequired": 19,
+      "experience": 120,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Oak plank",
+          "itemId": 8778,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Oak dining table",
+      "category": "Oak",
+      "levelRequired": 22,
+      "experience": 240,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Oak plank",
+          "itemId": 8778,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "name": "Oak armchair",
+      "category": "Oak",
+      "levelRequired": 26,
+      "experience": 180,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Oak plank",
+          "itemId": 8778,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Oak larder",
+      "category": "Oak",
+      "levelRequired": 33,
+      "experience": 480,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Oak plank",
+          "itemId": 8778,
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "name": "Oak dungeon door",
+      "category": "Oak",
+      "levelRequired": 74,
+      "experience": 600,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Oak plank",
+          "itemId": 8778,
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "name": "Teak table",
+      "category": "Teak",
+      "levelRequired": 38,
+      "experience": 360,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Teak plank",
+          "itemId": 8780,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "name": "Teak larder",
+      "category": "Teak",
+      "levelRequired": 43,
+      "experience": 540,
+      "members": true,
+      "notes": "8 teak + 2 steel bars",
+      "ingredients": [
+        {
+          "name": "Teak plank",
+          "itemId": 8780,
+          "quantity": 8
+        },
+        {
+          "name": "Steel bar",
+          "itemId": 2353,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "name": "Teak bench",
+      "category": "Teak",
+      "levelRequired": 44,
+      "experience": 540,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Teak plank",
+          "itemId": 8780,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "name": "Teak dining bench",
+      "category": "Teak",
+      "levelRequired": 44,
+      "experience": 540,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Teak plank",
+          "itemId": 8780,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "name": "Teak garden bench",
+      "category": "Teak",
+      "levelRequired": 66,
+      "experience": 540,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Teak plank",
+          "itemId": 8780,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "name": "Mahogany table",
+      "category": "Mahogany",
+      "levelRequired": 52,
+      "experience": 840,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Mahogany plank",
+          "itemId": 8782,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "name": "Mahogany bench",
+      "category": "Mahogany",
+      "levelRequired": 56,
+      "experience": 840,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Mahogany plank",
+          "itemId": 8782,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "name": "Mahogany bookcase",
+      "category": "Mahogany",
+      "levelRequired": 57,
+      "experience": 840,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Mahogany plank",
+          "itemId": 8782,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "name": "Mahogany dining bench",
+      "category": "Mahogany",
+      "levelRequired": 56,
+      "experience": 840,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Mahogany plank",
+          "itemId": 8782,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "name": "Gilded bench",
+      "category": "Mahogany",
+      "levelRequired": 61,
+      "experience": 1760,
+      "members": true,
+      "notes": "6 mahogany + 4 gold leaves",
+      "ingredients": [
+        {
+          "name": "Mahogany plank",
+          "itemId": 8782,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "name": "Gilded clock",
+      "category": "Mahogany",
+      "levelRequired": 85,
+      "experience": 602,
+      "members": true,
+      "notes": "1 mahogany + 1 gold leaf",
+      "ingredients": [
+        {
+          "name": "Mahogany plank",
+          "itemId": 8782,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Gnome bench",
+      "category": "Mahogany",
+      "levelRequired": 77,
+      "experience": 840,
+      "members": true,
+      "ingredients": [
+        {
+          "name": "Mahogany plank",
+          "itemId": 8782,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "name": "Mythical cape (mounted)",
+      "category": "Special",
+      "levelRequired": 47,
+      "experience": 370,
+      "members": true,
+      "notes": "Requires Dragon Slayer II; teak planks",
+      "questRequirement": "Dragon Slayer II"
+    }
+  ],
+  "quests": [
+    "Dragon Slayer II"
+  ],
+  "outfit": null
+}

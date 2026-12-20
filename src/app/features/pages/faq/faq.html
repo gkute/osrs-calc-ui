@@ -1,0 +1,124 @@
+<app-breadcrumbs [items]="crumbs" />
+
+<h1>OSRS Calc Tool FAQ</h1>
+<p class="lead">
+  How the calculators work out their numbers, where the data comes from, and what is stored about
+  you.
+</p>
+
+<div class="faq-list">
+  <details open>
+    <summary>How is the XP needed for a goal calculated?</summary>
+    <p>
+      The calculator takes the XP for your goal, either a goal level looked up in the
+      <a routerLink="/xp-table">XP table</a> or a goal XP amount that you type, and subtracts your
+      current XP; if you are already past the goal the answer is zero. If you enter a level instead
+      of an XP amount for your current position, the XP for that level is used. Levels above 99 are
+      treated as virtual levels, and goals run up to level {{ maxLevel }}, which is the
+      {{ maxXp | number }} XP cap.
+    </p>
+  </details>
+
+  <details open>
+    <summary>How is the number of actions worked out?</summary>
+    <p>
+      For every training method the calculator divides the XP you still need by the XP that one
+      action gives, then rounds up to a whole number. If a bonus is ticked (see the next question)
+      the bonus-adjusted XP is used, and the adjusted figure is shown in brackets next to the normal
+      one. The result is arithmetic on the XP column only; it does not model drops, failures,
+      banking, travel or any other part of training.
+    </p>
+  </details>
+
+  <details open>
+    <summary>Which XP bonuses does it apply?</summary>
+    <p>
+      Three kinds, all of them chosen by you. Outfit pieces (Firemaking, Fishing, Mining and
+      Woodcutting): each ticked piece adds its percentage, and ticking every piece adds the set
+      bonus, and the total multiplies the XP of every method in the table. The Prayer altar and
+      offering options multiply the XP of bones and ashes, never ensouled heads. The goldsmith
+      gauntlets option, in Smithing, replaces the XP of the Gold bar method only. The
+      <a routerLink="/guides/skilling-outfits">skilling outfits</a> and
+      <a routerLink="/guides/prayer-altar-xp">prayer altar XP</a> guides list the figures. Nothing
+      is applied unless you tick it.
+    </p>
+  </details>
+
+  <details open>
+    <summary>How are costs, output value and profit calculated?</summary>
+    <p>
+      Where the data lists the materials a method uses, the table adds up the Grand Exchange price
+      of each material times the quantity to get a material cost. Where it names the item a method
+      produces, the output value is that item's price after a tax adjustment: the calculator
+      subtracts
+      {{ taxPercent }}% of the price, rounded down, when the price is {{ taxThreshold }} gp or more,
+      and {{ taxFlat }} gp when it is lower. Profit is the output value minus the material cost. GP
+      per XP divides the profit by the XP of one action, including any XP bonus that applies to it;
+      a method with only an output shows its output value per XP, and one with only materials shows
+      its material cost per XP as a negative number. Total multiplies the gain or cost of one action
+      (its profit, its output value, or its material cost as a negative number) by the number of
+      actions needed. Where a price is missing, the cell shows a dash instead of a guess. That
+      includes a method with a material that has no item in the data: its material cost, profit, GP
+      per XP and Total are dashes.
+    </p>
+  </details>
+
+  <details open>
+    <summary>Where do the prices come from, and how fresh are they?</summary>
+    <p>
+      Prices are fetched when you open a calculator. The site's API takes them from the OSRS Wiki
+      real-time prices feed and uses the most recent high price, or the low price when there is no
+      high one. The API keeps the feed in memory for five minutes, so a price can be a few minutes
+      old. Prices are never baked into the page, and they are not predictions.
+    </p>
+  </details>
+
+  <details open>
+    <summary>Where does the method data come from, and when was it updated?</summary>
+    <p>
+      The training methods, level requirements, XP values, quests, outfits and farming patches are
+      tables maintained alongside the site's API and bundled into this site when it is built. The
+      bundled copy was last refreshed on {{ dataUpdated }}. If a game update changes a value, the
+      site shows the old value until the tables are updated and the site is rebuilt. If you spot
+      something out of date, please <a [href]="issuesUrl" rel="noopener">open an issue</a>.
+    </p>
+  </details>
+
+  <details open>
+    <summary>Where do hiscores come from, and what happens to the name I type?</summary>
+    <p>
+      The lookup sends the name to this site's API, which asks the official Old School RuneScape
+      hiscores for that player and returns the levels, XP and ranks. The result is kept in your
+      browser so the calculators can start from your figures; the
+      <a routerLink="/privacy">privacy policy</a> lists exactly what is stored and where.
+    </p>
+  </details>
+
+  <details open>
+    <summary>Why is a training method missing from the table?</summary>
+    <p>
+      The table lists every method in the skill's data. Only the search box and the Category filter
+      hide rows, so clear them if a method seems to be missing. A method that needs a quest you have
+      not ticked in the Completed Quests panel stays in the table, marked with a lock and the quest
+      it needs. A method above your current level stays in the table too, dimmed.
+    </p>
+  </details>
+
+  <details open>
+    <summary>Which skills have a calculator?</summary>
+    <p>
+      {{ calculatorCount }} skills have a method list: see the
+      <a routerLink="/skills">calculators page</a>. Attack, Defence, Strength, Hitpoints, Ranged and
+      Slayer have none in our data, but the <a routerLink="/xp-calculator">XP calculator</a> works
+      out the XP between any two levels for them.
+    </p>
+  </details>
+
+  <details open>
+    <summary>Is this affiliated with Jagex?</summary>
+    <p>
+      No. Old School RuneScape is a trademark of Jagex Ltd. This is a fan-made tool, not affiliated
+      with or endorsed by Jagex.
+    </p>
+  </details>
+</div>

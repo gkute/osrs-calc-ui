@@ -1,0 +1,128 @@
+<app-breadcrumbs [items]="crumbs" />
+
+<h1>OSRS XP calculator</h1>
+<p class="lead">
+  Work out how much XP separates two levels in any Old School RuneScape skill, including the combat
+  skills and Slayer. Enter where you are and where you want to be.
+</p>
+
+<form class="card calc-form" (submit)="$event.preventDefault()" aria-label="XP goal">
+  <div class="calc-form__grid">
+    <div class="field calc-form__skill">
+      <label for="xpc-skill">Skill</label>
+      <select id="xpc-skill" [value]="skill()" (change)="onSkillChange($event)">
+        <option value="">Any skill</option>
+        @for (option of skillOptions; track option.slug) {
+          <option [value]="option.slug" [selected]="option.slug === skill()">
+            {{ option.name }}
+          </option>
+        }
+      </select>
+    </div>
+    <div class="field">
+      <label for="xpc-level">Current level</label>
+      <input
+        id="xpc-level"
+        type="number"
+        aria-describedby="xpc-range-hint"
+        inputmode="numeric"
+        min="1"
+        [max]="maxLevel"
+        [value]="currentLevel()"
+        (change)="onCurrentLevelChange($event)"
+      />
+    </div>
+    <div class="field">
+      <label for="xpc-xp">Current XP</label>
+      <input
+        id="xpc-xp"
+        type="number"
+        aria-describedby="xpc-range-hint"
+        inputmode="numeric"
+        min="0"
+        [max]="maxXp"
+        [value]="currentXp()"
+        (change)="onCurrentXpChange($event)"
+      />
+    </div>
+    <div class="field">
+      <label for="xpc-target-level">Target level</label>
+      <input
+        id="xpc-target-level"
+        type="number"
+        aria-describedby="xpc-range-hint"
+        inputmode="numeric"
+        min="1"
+        [max]="maxLevel"
+        [value]="targetLevel()"
+        (change)="onTargetLevelChange($event)"
+      />
+    </div>
+    <div class="field">
+      <label for="xpc-target-xp">Target XP</label>
+      <input
+        id="xpc-target-xp"
+        type="number"
+        aria-describedby="xpc-range-hint"
+        inputmode="numeric"
+        min="0"
+        [max]="maxXp"
+        [value]="targetXp()"
+        (change)="onTargetXpChange($event)"
+      />
+    </div>
+  </div>
+  <p id="xpc-range-hint" class="muted-text">
+    Levels go up to {{ maxLevel }}; anything above 99 is a virtual level, and XP is capped at
+    {{ maxXp | number }}.
+  </p>
+</form>
+
+<section class="card result" aria-labelledby="xpc-result-heading">
+  <h2 id="xpc-result-heading">{{ skillName() ? skillName() + ' XP needed' : 'XP needed' }}</h2>
+  <p class="result__figure" aria-live="polite">
+    <span class="result__value">{{ xpNeeded() | number }}</span> XP
+  </p>
+  <div
+    class="progress"
+    role="progressbar"
+    aria-label="Progress towards the target XP"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    [attr.aria-valuenow]="progressPercent().toFixed(1)"
+  >
+    <div class="progress__fill" [style.width.%]="progressPercent()"></div>
+  </div>
+  <p class="muted-text">
+    {{ progressPercent().toFixed(1) }}% of the way to
+    {{ isVirtualTarget() ? 'virtual level' : 'level' }} {{ targetLevel() }} ({{
+      targetXp() | number
+    }}
+    XP).
+  </p>
+  <p class="result__next">
+    @if (hasCalculator()) {
+      <a class="btn" [routerLink]="['/skills', skill()]" [queryParams]="calculatorQuery()">
+        Open the {{ skillName() }} calculator for training methods
+      </a>
+    } @else {
+      <a class="btn btn--secondary" routerLink="/skills">Browse the skill calculators</a>
+    }
+  </p>
+</section>
+
+<div class="prose">
+  <h2>How the calculation works</h2>
+  <p>
+    The XP needed is the XP for your target level minus your current XP, never below zero. Both
+    levels are converted with the same table used by every calculator on this site, so entering a
+    level or an XP amount gives the same answer. The full table is on the
+    <a routerLink="/xp-table">XP table</a> page.
+  </p>
+  <p>
+    Attack, Defence, Strength, Hitpoints, Ranged and Slayer have no training-method list in our
+    data, so this page only does the level and XP arithmetic for them. The skills that do have a
+    list are on the <a routerLink="/skills">calculators page</a>, where the same goal is also turned
+    into a number of actions for each method.
+  </p>
+</div>

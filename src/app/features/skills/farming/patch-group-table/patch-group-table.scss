@@ -1,0 +1,30 @@
+:host {
+  display: block;
+  margin-top: var(--space-4);
+}
+
+.patch-group__title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  margin: 0 0 var(--space-2);
+  font-size: 1.05rem;
+
+  .muted-text {
+    font-size: 0.85rem;
+    font-weight: 400;
+  }
+}
+
+.access {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  white-space: nowrap;
+
+  &--yes {
+    color: var(--color-success);
+    font-weight: 600;
+  }
+}

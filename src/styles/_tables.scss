@@ -1,0 +1,382 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--space-2);
+  font-variant-numeric: tabular-nums;
+}
+
+th {
+  background-color: var(--color-surface-2);
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 2px solid var(--color-border);
+}
+
+td {
+  padding: 0.45rem 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+tbody tr:hover {
+  background-color: var(--color-hover);
+}
+
+caption {
+  text-align: left;
+  font-weight: 600;
+  padding: var(--space-2) 0;
+}
+
+// A table that scrolls sideways inside its own box, so a wide table never widens the page.
+.table-scroll {
+  overflow-x: auto;
+  margin-top: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2);
+  background: var(--color-surface);
+
+  table {
+    margin-top: 0;
+  }
+
+  &:focus-visible {
+    outline-offset: 0;
+  }
+
+  // The methods table also scrolls vertically so its header can stay in view (sticky inside the box).
+  &--tall {
+    max-height: min(78vh, 46rem);
+    overflow: auto;
+  }
+}
+
+// Frame around a .table-scroll (see ScrollHint): an edge shadow on each side that still has content to
+// scroll to, so a table wider than its box is never silently cut off.
+.table-frame {
+  position: relative;
+  margin-top: var(--space-2);
+
+  .table-scroll {
+    margin-top: 0;
+  }
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: 1px;
+    bottom: 1px;
+    width: 2.25rem;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+    z-index: 4;
+  }
+
+  &::after {
+    right: 1px;
+    border-radius: 0 var(--radius-2) var(--radius-2) 0;
+    background: linear-gradient(
+      to left,
+      color-mix(in srgb, var(--color-text) 26%, transparent),
+      transparent
+    );
+  }
+
+  &::before {
+    left: 1px;
+    border-radius: var(--radius-2) 0 0 var(--radius-2);
+    background: linear-gradient(
+      to right,
+      color-mix(in srgb, var(--color-text) 20%, transparent),
+      transparent
+    );
+  }
+
+  &--more-end::after,
+  &--more-start::before {
+    opacity: 1;
+  }
+}
+
+.num {
+  text-align: right;
+}
+
+// Sortable column headings hold a real <button> (keyboard and screen reader friendly).
+.sort-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  width: 100%;
+  min-height: 44px;
+  padding: 0 0.6rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+  text-align: left;
+
+  &:hover:not(:disabled) {
+    background: var(--color-hover);
+    filter: none;
+  }
+
+  app-icon {
+    width: 0.95em;
+    height: 0.95em;
+    opacity: 0.55;
+  }
+
+  .num & {
+    justify-content: flex-end;
+    text-align: right;
+  }
+
+  [aria-sort] & app-icon {
+    opacity: 1;
+    color: var(--color-accent);
+  }
+}
+
+th[aria-sort] {
+  background-color: var(--color-accent-soft);
+}
+
+.methods-table {
+  border-collapse: separate;
+  border-spacing: 0;
+
+  thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    padding: 0;
+    border-bottom: 2px solid var(--color-border);
+    background-clip: padding-box;
+  }
+
+  thead th:not(:has(.sort-btn)) {
+    padding: 0 0.6rem;
+  }
+
+  // Header cells are opaque so rows scrolling under them do not show through.
+  thead th:not([aria-sort]) {
+    background-color: var(--color-surface-2);
+  }
+
+  tbody tr {
+    background-color: var(--color-surface);
+  }
+
+  tbody tr:hover {
+    background-color: color-mix(in srgb, var(--color-surface) 92%, var(--color-text));
+  }
+
+  tbody tr.row-quest-locked {
+    background-color: var(--color-accent-soft);
+
+    &:hover {
+      background-color: color-mix(in srgb, var(--color-accent-soft) 90%, var(--color-text));
+    }
+
+    > th:first-child {
+      box-shadow: inset 4px 0 0 var(--color-accent);
+    }
+  }
+
+  tbody th,
+  tbody td {
+    padding: 0.4rem 0.6rem;
+    vertical-align: middle;
+    border-bottom: 0;
+  }
+
+  // The row separator is the top border of every row but the first, not the bottom border of every row.
+  // Under 768px the method-name cell is sticky and is painted over the bottom edge of the cell above it,
+  // which dropped that cell's line at some row heights; a top border is inside the cell that paints it.
+  tbody tr + tr > th,
+  tbody tr + tr > td {
+    border-top: 1px solid var(--color-border);
+  }
+
+  tbody th.method-name {
+    min-width: 8rem;
+    padding: 0.4rem 0.6rem;
+    background: inherit;
+    text-align: left;
+  }
+
+  // Headings may wrap onto two lines ("Actions needed"), which saves the most width.
+  thead .sort-btn {
+    white-space: normal;
+    line-height: 1.2;
+    padding: 0.25rem 0.4rem;
+    gap: 0.2rem;
+  }
+
+  .actions-cell {
+    font-weight: 700;
+  }
+
+  // The extra start padding keeps a dash in Notes from running into a right-aligned figure (or dash) in
+  // the column before it.
+  .notes-cell {
+    min-width: 9rem;
+    padding-inline-start: 1.5rem;
+  }
+
+  // A right-aligned figure runs straight into the left-aligned text of the next column; that cell gets
+  // more room at its start (the heading's button, for a sortable heading).
+  .num + td:not(.num):not(.notes-cell) {
+    padding-inline-start: 1.1rem;
+  }
+
+  thead .num + th:not(.num):not(.notes-head) .sort-btn,
+  thead .num + th:not(.num):not(.notes-head):not(:has(.sort-btn)) {
+    padding-inline-start: 1.1rem;
+  }
+
+  // The Notes heading starts its text where the cells below do.
+  thead .notes-head .sort-btn {
+    padding-inline-start: 1.5rem;
+  }
+
+  // From 1024px up the table sits beside the left rail. Tighter cell padding and a narrower Materials
+  // column (which wraps) let a table without Materials fit the box at 1280px even when the page and the
+  // box both show a classic vertical scrollbar; the tables with Materials still scroll sideways, with
+  // the edge shadow showing it. Wide screens (1440px and up) have the room and keep the full padding.
+  @media (min-width: 1024px) and (max-width: 1439.98px) {
+    .ingredients-cell {
+      min-width: 9rem;
+    }
+
+    thead .sort-btn {
+      padding-inline: 0.25rem;
+    }
+
+    tbody th,
+    tbody td {
+      padding-inline: 0.3rem;
+    }
+  }
+
+  .empty-row {
+    padding: var(--space-5) var(--space-4);
+    text-align: center;
+    color: var(--color-text-muted);
+
+    .btn {
+      margin-left: var(--space-3);
+    }
+  }
+}
+
+// Under 768px the method name stays visible while the other columns scroll sideways.
+@media (max-width: 767.98px) {
+  .methods-table {
+    .sticky-col {
+      position: sticky;
+      left: 0;
+      z-index: 1;
+      box-shadow: 1px 0 0 var(--color-border);
+    }
+
+    thead .sticky-col {
+      z-index: 3;
+    }
+
+    // The icon is a nicety; on a phone the room goes to the figures.
+    .item-icon-slot {
+      display: none;
+    }
+
+    tbody th.method-name {
+      min-width: 6.5rem;
+      max-width: 8rem;
+    }
+
+    // A note wrapped into a narrow column made some rows several lines tall, leaving a blank gap
+    // beside the method name. On phones the table scrolls sideways instead, so notes stay on one line.
+    .notes-cell {
+      max-width: none;
+      white-space: nowrap;
+    }
+  }
+}
+
+.method-name__line {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.item-icon-slot {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+
+  // A row with an item whose icon has not loaded (or failed): a quiet placeholder. Rows with no item keep
+  // the slot as an empty spacer so every name still lines up.
+  &--empty {
+    border-radius: var(--radius-1);
+    background: var(--color-surface-2);
+  }
+}
+
+// Rows above the player's level: quieter text. Rows that need an unticked quest: a tinted row, an accent
+// bar and a lock with the quest's name, so the state never rests on opacity or colour alone.
+.row-locked > th,
+.row-locked > td {
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+
+.quest-tag {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-top: 2px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-success);
+
+  &--locked {
+    color: var(--color-accent);
+  }
+}
+
+// Profit / GP colouring (tokens, so both themes keep the contrast).
+.gp-white {
+  color: var(--color-text);
+}
+
+.profit-positive,
+.xp-effective {
+  color: var(--color-success);
+}
+
+.profit-positive,
+.profit-negative {
+  font-weight: 600;
+}
+
+.profit-negative {
+  color: var(--color-danger);
+}
+
+.xp-effective {
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+tbody th {
+  background: transparent;
+  font-weight: 600;
+  border-bottom: 1px solid var(--color-border);
+}

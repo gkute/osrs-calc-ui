@@ -1,0 +1,577 @@
+@use 'breakpoints' as bp;
+
+// ---- Shared skill calculator pieces (used by the skill components and the actions table) ----
+.methods__hint {
+  max-width: 72ch;
+  margin-top: 0;
+}
+
+.methods__status {
+  margin: 0 0 var(--space-2);
+  min-height: 1.5em;
+}
+
+.filter-bar {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-3);
+  flex-wrap: wrap;
+
+  .field {
+    gap: var(--space-1);
+  }
+
+  .field > label,
+  legend {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+  }
+}
+
+.search-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+
+  app-icon {
+    position: absolute;
+    left: 0.7rem;
+    color: var(--color-text-muted);
+    pointer-events: none;
+  }
+
+  input {
+    width: min(100%, 17rem);
+    padding-left: 2.2rem;
+  }
+}
+
+.column-toggles {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+
+  legend {
+    float: left;
+    padding: 0 var(--space-2) 0 0;
+    line-height: 44px;
+  }
+}
+
+.toggle-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text);
+  cursor: pointer;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-1);
+  user-select: none;
+
+  &:hover {
+    border-color: var(--color-accent);
+  }
+
+  input[type='checkbox'] {
+    width: 1.05rem;
+    height: 1.05rem;
+    cursor: pointer;
+  }
+}
+
+.item-icon {
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.item-icon-sm {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+  object-fit: contain;
+  image-rendering: pixelated;
+  margin-right: 0.15rem;
+}
+
+.ingredients-cell {
+  white-space: normal;
+  min-width: 200px;
+}
+
+.ingredient-item {
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.ingredient-sep {
+  margin: 0 0.15rem;
+  color: var(--color-text-muted);
+}
+
+// ---- Panels: native <details>/<summary> (quests, outfit and altar bonuses, farm run) ----
+.panel-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  gap: var(--space-3);
+  align-items: start;
+  margin-bottom: var(--space-4);
+
+  &:empty {
+    display: none;
+  }
+
+  // A lone panel spans the row instead of taking half of it beside an empty half.
+  > :only-child {
+    grid-column: 1 / -1;
+  }
+}
+
+.panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2);
+  box-shadow: var(--shadow-1);
+  margin-bottom: var(--space-3);
+
+  .panel-row > & {
+    margin-bottom: 0;
+  }
+
+  > summary {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 44px;
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-2);
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+    user-select: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &:hover {
+      background: var(--color-hover);
+    }
+  }
+
+  &[open] > summary {
+    border-bottom: 1px solid var(--color-border);
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  &__chevron {
+    color: var(--color-text-muted);
+    transition: transform 0.15s ease;
+  }
+
+  &[open] > summary > &__chevron {
+    transform: rotate(90deg);
+  }
+
+  &__meta {
+    margin-left: auto;
+    font-weight: 500;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+
+    &--good {
+      color: var(--color-success);
+      font-weight: 700;
+    }
+  }
+
+  &__body {
+    padding: var(--space-3) var(--space-4) var(--space-4);
+
+    > .muted-text:first-child {
+      margin-top: 0;
+    }
+
+    > :last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+// A tick box or radio with a label that is at least 44px tall to tap.
+.check-option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  font-weight: 400;
+  cursor: pointer;
+
+  input {
+    flex-shrink: 0;
+    width: 1.15rem;
+    height: 1.15rem;
+    cursor: pointer;
+  }
+
+  .bonus-pct {
+    color: var(--color-success);
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  .bonus-name {
+    font-weight: 600;
+  }
+}
+
+.option-list,
+.quest-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  column-gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin: 0;
+  }
+}
+
+.bonus-fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.bonus-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  column-gap: var(--space-4);
+}
+
+// ---- Content pages ----
+.page {
+  padding-bottom: var(--space-7);
+}
+
+.page-intro {
+  margin-bottom: var(--space-5);
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2);
+  padding: var(--space-4) var(--space-5);
+  box-shadow: var(--shadow-1);
+}
+
+.card-grid {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  margin: 0 0 var(--space-6);
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin: 0;
+  }
+}
+
+.link-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  height: 100%;
+  padding: var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2);
+  color: var(--color-text);
+  text-decoration: none;
+  box-shadow: var(--shadow-1);
+
+  &:hover {
+    border-color: var(--color-accent);
+    box-shadow: var(--shadow-2);
+  }
+
+  &__title {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--color-link);
+  }
+
+  &__text {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+  }
+}
+
+.notice {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-accent);
+  border-radius: var(--radius-1);
+  background: var(--color-surface);
+  max-width: 72ch;
+}
+
+.pill {
+  display: inline-block;
+  padding: 0 0.5rem;
+  border-radius: 999px;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.faq-list {
+  max-width: 72ch;
+
+  details {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-1);
+    background: var(--color-surface);
+    margin-bottom: var(--space-2);
+  }
+
+  summary {
+    cursor: pointer;
+    padding: var(--space-3) var(--space-4);
+    font-weight: 600;
+  }
+
+  details > :not(summary) {
+    padding: 0 var(--space-4);
+  }
+
+  details > p:last-child {
+    padding-bottom: var(--space-1);
+  }
+}
+
+.data-table-wrap {
+  overflow-x: auto;
+  margin: var(--space-3) 0 var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-1);
+  background: var(--color-surface);
+
+  table {
+    margin-top: 0;
+  }
+
+  td:last-child,
+  th:last-child {
+    padding-right: var(--space-4);
+  }
+}
+
+.virtual-badge {
+  display: inline-flex;
+  vertical-align: middle;
+  color: var(--color-success);
+}
+
+// ---- Skill icon box: fixed size, filled once the image arrives, so nothing shifts ----
+.icon-slot {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--radius-1);
+  background: var(--color-surface-2);
+}
+
+.icon-slot__img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+// ---- How it works ----
+.steps {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0 0 var(--space-4);
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+
+  > li {
+    position: relative;
+    margin: 0;
+    padding: var(--space-4) var(--space-4) var(--space-4) 4rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2);
+    background: var(--color-surface);
+    counter-increment: step;
+
+    &::before {
+      content: counter(step);
+      position: absolute;
+      left: var(--space-4);
+      top: var(--space-4);
+      display: grid;
+      place-items: center;
+      width: 2.25rem;
+      height: 2.25rem;
+      border-radius: 50%;
+      background: var(--color-accent);
+      color: var(--color-on-accent);
+      font-weight: 800;
+    }
+  }
+}
+
+.steps__title {
+  display: block;
+  font-weight: 700;
+}
+
+@include bp.up(bp.$bp-md) {
+  .steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+// ---- Progress bar (goal card) ----
+.progress {
+  height: 14px;
+  margin-top: var(--space-3);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-accent) 22%, transparent);
+  overflow: hidden;
+}
+
+.progress__fill {
+  height: 100%;
+  min-width: 4px;
+  border-radius: 999px;
+  background: var(--color-accent);
+  transition: width 0.3s ease;
+}
+
+// ---- Hiscore stat cards (home page, after a lookup) ----
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.25rem), 1fr));
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.skill-card {
+  display: block;
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-1);
+
+  &--interactive {
+    text-decoration: none;
+    transition:
+      box-shadow 0.15s ease,
+      transform 0.15s ease,
+      border-color 0.15s ease;
+
+    &:hover {
+      border-color: var(--color-accent);
+      box-shadow: var(--shadow-2);
+      transform: translateY(-1px);
+    }
+  }
+
+  &--overall {
+    margin-top: var(--space-3);
+    background: var(--color-accent-soft);
+  }
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.skill-name {
+  font-weight: 700;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.card-level {
+  margin: var(--space-2) 0 var(--space-1);
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.card-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-4);
+  margin: 0;
+  font-size: 0.85rem;
+
+  div {
+    display: flex;
+    gap: var(--space-1);
+  }
+
+  dt {
+    color: var(--color-text-muted);
+  }
+
+  dd {
+    margin: 0;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+// Smaller icon box inside the stat cards, so long names such as "Runecrafting" fit two to a row on a phone.
+.skill-card .icon-slot {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.skill-card .icon-slot__img {
+  width: 24px;
+  height: 24px;
+}
+
+.skill-card .card-header {
+  gap: var(--space-1);
+}

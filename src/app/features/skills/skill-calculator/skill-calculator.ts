@@ -1,10 +1,32 @@
-import { Component, inject, OnInit, signal, computed } from '@angular/core';
-import { ActivatedRoute, Router } from '@angular/router';
-import { TitleCasePipe, DecimalPipe } from '@angular/common';
+import { Component, inject, OnInit, PLATFORM_ID, signal, computed } from '@angular/core';
+import { ActivatedRoute, RouterLink } from '@angular/router';
+import { TitleCasePipe, DecimalPipe, isPlatformBrowser } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { Breadcrumbs, Crumb } from '../../../shared/components/breadcrumbs/breadcrumbs';
+import { Icon } from '../../../shared/components/icon/icon';
+import { AdSlot } from '../../../shared/components/ad-slot/ad-slot';
+import { environment } from '../../../../environments/environment';
+import { calculatorLinks } from '../../../core/data/site-nav';
+import { methodsLine } from '../../../core/content/skill-summaries';
+import { SkillOverview } from '../skill-overview/skill-overview';
 import { combineLatest } from 'rxjs';
 import { ImageService } from '../../../core/services/image.service';
 import { PlayerStateService } from '../../../core/services/player-state.service';
+import {
+  MAX_VIRTUAL_LEVEL,
+  MAX_XP,
+  getXpForLevel,
+  isVirtualLevel,
+} from '../../../core/xp/xp-table';
+import {
+  XpPoint,
+  goalAbove,
+  nextLevelGoal,
+  parseWhole,
+  pointForLevel,
+  pointForXp,
+  startingPoint,
+} from '../../../core/xp/xp-input';
 import { Agility } from '../agility/agility';
 import { Construction } from '../construction/construction';
 import { Cooking } from '../cooking/cooking';
@@ -24,67 +46,64 @@ import { Smithing } from '../smithing/smithing';
 import { Thieving } from '../thieving/thieving';
 import { Woodcutting } from '../woodcutting/woodcutting';
 
-// OSRS XP table (level 1-99, then virtual levels 100-126, index 127 = 200m max)
-const XP_TABLE: number[] = (() => {
-  const table = [0, 0]; // index 0 unused, level 1 = 0 xp
-  for (let level = 2; level <= 126; level++) {
-    let xp = 0;
-    for (let i = 1; i < level; i++) {
-      xp += Math.floor(i + 300 * Math.pow(2, i / 7));
-    }
-    table.push(Math.floor(xp / 4));
-  }
-  table.push(200_000_000); // index 127 = 200m XP cap
-  return table;
-})();
-
-const MAX_VIRTUAL_LEVEL = 127;
-const MAX_XP = 200_000_000;
-
-function getXpForLevel(level: number): number {
-  if (level <= 1) return 0;
-  if (level >= MAX_VIRTUAL_LEVEL) return MAX_XP;
-  return XP_TABLE[level];
-}
-
-function getLevelForXp(xp: number): number {
-  if (xp >= MAX_XP) return MAX_VIRTUAL_LEVEL;
-  for (let lvl = MAX_VIRTUAL_LEVEL; lvl >= 1; lvl--) {
-    if (xp >= XP_TABLE[lvl]) return lvl;
-  }
-  return 1;
-}
-
-function isVirtualLevel(level: number): boolean {
-  return level > 99;
-}
-
 @Component({
   selector: 'app-skill-calculator',
   imports: [
-    TitleCasePipe, DecimalPipe, FormsModule,
-    Agility, Construction, Cooking, Crafting,
-    Farming, Firemaking, Fishing, Fletching,
-    Herblore, Hunter, Magic, Mining,
-    Prayer, Runecrafting, Sailing, Smithing,
-    Thieving, Woodcutting,
+    TitleCasePipe,
+    DecimalPipe,
+    FormsModule,
+    RouterLink,
+    Breadcrumbs,
+    Icon,
+    AdSlot,
+    SkillOverview,
+    Agility,
+    Construction,
+    Cooking,
+    Crafting,
+    Farming,
+    Firemaking,
+    Fishing,
+    Fletching,
+    Herblore,
+    Hunter,
+    Magic,
+    Mining,
+    Prayer,
+    Runecrafting,
+    Sailing,
+    Smithing,
+    Thieving,
+    Woodcutting,
   ],
+  host: { class: 'container container--calculator page' },
   templateUrl: './skill-calculator.html',
   styleUrl: './skill-calculator.scss',
 })
 export class SkillCalculator implements OnInit {
   private readonly route = inject(ActivatedRoute);
-  private readonly router = inject(Router);
   private readonly imageService = inject(ImageService);
+  private readonly isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
   readonly playerState = inject(PlayerStateService);
 
   readonly skill = signal<string>('');
+  readonly railLinks = calculatorLinks;
+  readonly adSlotId = environment.ads.skillSlotId;
+  /** e.g. "41 methods, levels 1 to 92"; empty for a skill without a summary. */
+  readonly methodsText = computed(() => methodsLine(this.skill()));
+  readonly crumbs = computed<Crumb[]>(() => [
+    { label: 'Home', path: '/' },
+    { label: 'Calculators', path: '/skills' },
+    { label: this.titleCase(this.skill()), path: `/skills/${this.skill()}` },
+  ]);
   readonly currentRank = signal<number>(0);
   currentLevel = signal<number>(1);
   currentXp = signal<number>(0);
   targetLevel = signal<number>(2);
   targetXp = signal<number>(getXpForLevel(2));
   skillIconUri = signal<string | null>(null);
+  /** True once the icon request failed or came back empty in the browser; the badge and its width are then dropped. The server render stays pending so hydration matches. */
+  readonly skillIconFailed = signal(false);
 
   readonly xpNeeded = computed(() => {
     const needed = this.targetXp() - this.currentXp();
@@ -102,93 +121,115 @@ export class SkillCalculator implements OnInit {
   readonly isVirtualLevel = isVirtualLevel;
 
   ngOnInit(): void {
-    combineLatest([this.route.paramMap, this.route.queryParamMap]).subscribe(([params, queryParams]) => {
-      const skillName = params.get('skill') ?? '';
-      this.skill.set(skillName);
-      this.loadIcon(skillName);
+    combineLatest([this.route.paramMap, this.route.queryParamMap]).subscribe(
+      ([params, queryParams]) => {
+        const skillName = params.get('skill') ?? '';
+        const skillChanged = skillName !== this.skill();
+        if (skillChanged) {
+          this.skillIconUri.set(null);
+          this.skillIconFailed.set(false);
+        }
+        this.skill.set(skillName);
+        // A badge that is already showing for this skill is never fetched again.
+        if (skillChanged || !this.skillIconUri()) this.loadIcon(skillName);
 
-      const rawLevel = queryParams.get('level');
-      const rawXp = queryParams.get('xp');
-      const rawRank = queryParams.get('rank');
+        let level = parseWhole(queryParams.get('level'));
+        let xp = parseWhole(queryParams.get('xp'));
+        let rank = Math.max(0, parseWhole(queryParams.get('rank')) ?? 0);
 
-      // Fall back to PlayerStateService when no query params (e.g. navigated from navbar)
-      let level: number;
-      let xp: number;
-      let rank: number;
-      if (!rawLevel && !rawXp && skillName) {
-        const entry = this.playerState.skills().find(s => s.skillName.toLowerCase() === skillName.toLowerCase());
-        level = entry?.level ?? 1;
-        xp = entry?.experience ?? 0;
-        rank = entry?.rank ?? 0;
-      } else {
-        level = parseInt(rawLevel ?? '1', 10);
-        xp = parseInt(rawXp ?? '0', 10);
-        rank = parseInt(rawRank ?? '0', 10);
-      }
+        // Fall back to PlayerStateService when the link carries no usable level or XP
+        if (level === undefined && xp === undefined && skillName) {
+          const entry = this.playerState
+            .skills()
+            .find((s) => s.skillName.toLowerCase() === skillName.toLowerCase());
+          level = entry?.level;
+          xp = entry?.experience;
+          rank = entry?.rank ?? 0;
+        }
 
-      const clampedLevel = Math.max(1, Math.min(MAX_VIRTUAL_LEVEL, isNaN(level) ? 1 : level));
-      const clampedXp = isNaN(xp) ? getXpForLevel(clampedLevel) : Math.min(xp, MAX_XP);
+        // XP wins over a level that disagrees with it; see `startingPoint`.
+        const start = startingPoint(level, xp) ?? pointForLevel(1);
+        this.currentRank.set(rank);
+        this.setCurrent(start, nextLevelGoal(start));
+      },
+    );
+  }
 
-      this.currentLevel.set(clampedLevel);
-      this.currentXp.set(clampedXp);
-      this.currentRank.set(isNaN(rank) ? 0 : rank);
-
-      const tl = Math.min(MAX_VIRTUAL_LEVEL, clampedLevel + 1);
-      this.targetLevel.set(tl);
-      this.targetXp.set(getXpForLevel(tl));
-    });
+  private titleCase(value: string): string {
+    return value.charAt(0).toUpperCase() + value.slice(1);
   }
 
   private loadIcon(skillName: string): void {
     if (!skillName) return;
     const name = skillName.charAt(0).toUpperCase() + skillName.slice(1);
-    this.imageService.getSkillIcon(name).then((dataUri) => this.skillIconUri.set(dataUri)).catch(() => {});
+    const isCurrent = () => skillName === this.skill();
+    const fail = () => {
+      if (this.isBrowser && isCurrent() && !this.skillIconUri()) this.skillIconFailed.set(true);
+    };
+    this.imageService
+      .getSkillIcon(name)
+      .then((dataUri) => {
+        if (!isCurrent()) return;
+        if (dataUri) this.skillIconUri.set(dataUri);
+        else fail();
+      })
+      .catch(fail);
   }
 
+  /*
+   * Typed numbers are clamped to the valid range, stored, and written back into the box, so the box
+   * and the answer always agree (`[value]` does not re-render when the clamped value equals the
+   * signal that is already set). Text that is not a number puts the previous value back instead.
+   */
   onCurrentLevelChange(event: Event): void {
-    const val = parseInt((event.target as HTMLInputElement).value, 10);
-    if (!isNaN(val) && val >= 1 && val <= MAX_VIRTUAL_LEVEL) {
-      this.currentLevel.set(val);
-      this.currentXp.set(getXpForLevel(val));
-      if (this.targetLevel() <= val) {
-        const tl = Math.min(MAX_VIRTUAL_LEVEL, val + 1);
-        this.targetLevel.set(tl);
-        this.targetXp.set(getXpForLevel(tl));
-      }
-    }
+    const field = event.target as HTMLInputElement;
+    const value = parseWhole(field.value);
+    if (value === undefined) return this.restore(field, this.currentLevel());
+    const point = pointForLevel(value);
+    this.setCurrent(point, goalAbove(point, { level: this.targetLevel(), xp: this.targetXp() }));
+    field.value = String(point.level);
   }
 
   onCurrentXpChange(event: Event): void {
-    const val = parseInt((event.target as HTMLInputElement).value, 10);
-    if (!isNaN(val) && val >= 0) {
-      this.currentXp.set(Math.min(val, MAX_XP));
-      this.currentLevel.set(getLevelForXp(val));
-      if (this.targetLevel() <= this.currentLevel()) {
-        const tl = Math.min(MAX_VIRTUAL_LEVEL, this.currentLevel() + 1);
-        this.targetLevel.set(tl);
-        this.targetXp.set(getXpForLevel(tl));
-      }
-    }
+    const field = event.target as HTMLInputElement;
+    const value = parseWhole(field.value);
+    if (value === undefined) return this.restore(field, this.currentXp());
+    const point = pointForXp(value);
+    this.setCurrent(point, goalAbove(point, { level: this.targetLevel(), xp: this.targetXp() }));
+    field.value = String(point.xp);
   }
 
   onTargetLevelChange(event: Event): void {
-    const val = parseInt((event.target as HTMLInputElement).value, 10);
-    if (!isNaN(val) && val >= 1 && val <= MAX_VIRTUAL_LEVEL) {
-      this.targetLevel.set(val);
-      this.targetXp.set(getXpForLevel(val));
-    }
+    const field = event.target as HTMLInputElement;
+    const value = parseWhole(field.value);
+    if (value === undefined) return this.restore(field, this.targetLevel());
+    const point = pointForLevel(value);
+    this.setTarget(point);
+    field.value = String(point.level);
   }
 
   onTargetXpChange(event: Event): void {
-    const val = parseInt((event.target as HTMLInputElement).value, 10);
-    if (!isNaN(val) && val >= 0) {
-      this.targetXp.set(Math.min(val, MAX_XP));
-      this.targetLevel.set(getLevelForXp(val));
-    }
+    const field = event.target as HTMLInputElement;
+    const value = parseWhole(field.value);
+    if (value === undefined) return this.restore(field, this.targetXp());
+    const point = pointForXp(value);
+    this.setTarget(point);
+    field.value = String(point.xp);
   }
 
-  goBack(): void {
-    this.router.navigate(['/']);
+  private restore(field: HTMLInputElement, current: number): void {
+    field.value = String(current);
+  }
+
+  private setCurrent(current: XpPoint, target: XpPoint): void {
+    this.currentLevel.set(current.level);
+    this.currentXp.set(current.xp);
+    this.setTarget(target);
+  }
+
+  private setTarget(point: XpPoint): void {
+    this.targetLevel.set(point.level);
+    this.targetXp.set(point.xp);
   }
 
   getXpForLevel = getXpForLevel;

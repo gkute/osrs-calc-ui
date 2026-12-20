@@ -1,12 +1,19 @@
 import { Injectable, inject } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { Observable } from 'rxjs';
+import { EMPTY, Observable, of } from 'rxjs';
 import { environment } from '../../../environments/environment';
 import { SkillAction, FarmingPatches, OutfitDefinition, PrayerBonus } from '../models/osrs.models';
+import { SkillSnapshotStore } from './skill-snapshot.store';
 
+/**
+ * Static skill tables are served from the committed snapshots (loaded by the route resolver
+ * into {@link SkillSnapshotStore}) so they are available synchronously, including during
+ * prerendering. Skill names are accepted in any casing.
+ */
 @Injectable({ providedIn: 'root' })
 export class SkillDataService {
   private readonly http = inject(HttpClient);
+  private readonly store = inject(SkillSnapshotStore);
   private readonly base = environment.apiBaseUrl;
 
   getSkillNames(): Observable<string[]> {
@@ -14,34 +21,29 @@ export class SkillDataService {
   }
 
   getExperienceTable(): Observable<Record<number, number>> {
-    return this.http.get<Record<number, number>>(
-      `${this.base}/skills/experience-table`
-    );
+    return this.http.get<Record<number, number>>(`${this.base}/skills/experience-table`);
   }
 
   getActions(skill: string): Observable<SkillAction[]> {
-    return this.http.get<SkillAction[]>(
-      `${this.base}/skills/${encodeURIComponent(skill)}/actions`
-    );
+    return of(this.store.get(skill)?.actions ?? []);
   }
 
   getSkillQuests(skill: string): Observable<string[]> {
-    return this.http.get<string[]>(
-      `${this.base}/skills/${encodeURIComponent(skill)}/quests`
-    );
+    return of(this.store.get(skill)?.quests ?? []);
   }
 
   getFarmingPatches(): Observable<FarmingPatches> {
-    return this.http.get<FarmingPatches>(`${this.base}/skills/farming/patches`);
+    const patches = this.store.get('farming')?.farmingPatches;
+    return patches ? of(patches) : EMPTY;
   }
 
+  /** Completes without emitting when the skill has no outfit (consumers dereference `pieces`). */
   getSkillOutfit(skill: string): Observable<OutfitDefinition> {
-    return this.http.get<OutfitDefinition>(
-      `${this.base}/skills/${encodeURIComponent(skill)}/outfit`
-    );
+    const outfit = this.store.get(skill)?.outfit;
+    return outfit ? of(outfit) : EMPTY;
   }
 
   getPrayerBonuses(): Observable<PrayerBonus[]> {
-    return this.http.get<PrayerBonus[]>(`${this.base}/skills/prayer/bonuses`);
+    return of(this.store.get('prayer')?.prayerBonuses ?? []);
   }
 }

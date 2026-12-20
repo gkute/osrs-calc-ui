@@ -1,21 +1,42 @@
 import { Component, Input, OnChanges, SimpleChanges, inject, signal } from '@angular/core';
 import { DecimalPipe } from '@angular/common';
-import { FormsModule } from '@angular/forms';
 import { SkillDataService } from '../../../core/services/skill-data.service';
 import { GrandExchangeService } from '../../../core/services/grand-exchange.service';
 import { ImageService } from '../../../core/services/image.service';
 import { SkillAction } from '../../../core/models/osrs.models';
+import { hasXpFigure, xpOf } from '../../../core/xp/action-xp';
+import { priceAfterTax } from '../../../core/pricing/ge-tax';
+import { outputItemId } from '../../../core/pricing/output-item';
+import { ScrollHint } from '../../directives/scroll-hint';
+import { Icon, IconName } from '../icon/icon';
 
-type SortCol = 'name' | 'category' | 'levelRequired' | 'experience' | 'members' | 'matCost' | 'output' | 'profit' | 'gpPerXp' | 'notes' | 'actionsNeeded' | 'total';
+export type SortCol =
+  | 'name'
+  | 'category'
+  | 'levelRequired'
+  | 'experience'
+  | 'members'
+  | 'matCost'
+  | 'output'
+  | 'profit'
+  | 'gpPerXp'
+  | 'notes'
+  | 'actionsNeeded'
+  | 'total';
+
+/** The one collator the string sorts use, so the order does not depend on the visitor's locale. */
+const TEXT_ORDER = new Intl.Collator('en');
 
 @Component({
   selector: 'app-skill-actions-table',
-  imports: [DecimalPipe, FormsModule],
+  imports: [DecimalPipe, Icon, ScrollHint],
   templateUrl: './skill-actions-table.html',
   styleUrl: './skill-actions-table.scss',
 })
 export class SkillActionsTable implements OnChanges {
   @Input() skillName = '';
+  /** A sentence under the table's intro that explains how this skill's XP figure is read; omitted when empty. */
+  @Input() xpNote = '';
   @Input() currentLevel = 1;
   @Input() currentXp = 0;
   @Input() targetLevel = 2;
@@ -27,13 +48,19 @@ export class SkillActionsTable implements OnChanges {
   private readonly skillDataService = inject(SkillDataService);
   private readonly geService = inject(GrandExchangeService);
   private readonly imageService = inject(ImageService);
+  /** Counts the icon batches started; only the latest one may mark the icons as settled. */
+  private imageBatch = 0;
 
   actions = signal<SkillAction[]>([]);
   prices = signal<Record<number, number>>({});
   itemImages = signal<Map<number, string>>(new Map());
+  /** True once the latest icon batch has finished (loaded or failed); until then a row's icon slot shows a placeholder box. */
+  imagesSettled = signal(false);
   loading = signal(false);
   pricesLoading = signal(false);
+  pricesFailed = signal(false);
   selectedCategory = signal('');
+  nameFilter = signal('');
   sortCol = signal<SortCol>('levelRequired');
   sortAsc = signal(true);
   showMaterials = signal(true);
@@ -41,16 +68,53 @@ export class SkillActionsTable implements OnChanges {
   showProfit = signal(true);
 
   get categories(): string[] {
-    const cats = new Set(this.actions().map(a => a.category).filter(Boolean));
+    const cats = new Set(
+      this.actions()
+        .map((a) => a.category)
+        .filter(Boolean),
+    );
     return Array.from(cats).sort();
   }
 
-  get hasIngredients(): boolean {
-    return this.actions().some(a => (a.ingredients ?? []).length > 0);
+  /** True when any method has an item to show an icon for; every row then reserves the icon slot. */
+  get hasItemIcons(): boolean {
+    return this.actions().some((a) => a.itemId != null || a.outputItemId != null);
   }
 
+  /** True when the row has an item whose icon may load; a row without one, or whose icon never loaded, gets an empty spacer, not a box. */
+  hasItem(action: SkillAction): boolean {
+    return action.itemId != null || action.outputItemId != null;
+  }
+
+  /** The intro sentence about dimmed rows; it mentions the lock only where a method needs a quest. */
+  get levelHint(): string {
+    return this.actions().some((a) => !!a.questRequirement)
+      ? 'Methods above your level are dimmed, and methods that need a quest you have not ticked are marked with a lock.'
+      : 'Methods above your level are dimmed.';
+  }
+
+  /** True when any method has a note; a table with none leaves the Notes column out (it would be all dashes). */
+  get hasNotes(): boolean {
+    return this.actions().some((a) => !!a.notes);
+  }
+
+  get hasIngredients(): boolean {
+    return this.actions().some((a) => (a.ingredients ?? []).length > 0);
+  }
+
+  /** True when any method states whether it is members-only; a table with none leaves the Members column out. */
+  get hasMembers(): boolean {
+    return this.actions().some((a) => a.members != null);
+  }
+
+  /** The item a method produces, by the one shared rule (see `core/pricing/output-item.ts`). */
+  outputIdOf(action: SkillAction): number | undefined {
+    return outputItemId(this.skillName, action);
+  }
+
+  /** True when any method has an output item to price; without one there is no Output or Profit column. */
   get hasOutput(): boolean {
-    return this.actions().some(a => a.outputItemId != null || a.itemId != null);
+    return this.actions().some((a) => this.outputIdOf(a) != null);
   }
 
   get hasProfit(): boolean {
@@ -61,45 +125,72 @@ export class SkillActionsTable implements OnChanges {
     return this.hasIngredients || this.hasOutput;
   }
 
+  /** The number of columns currently shown; a message row spans all of them. */
+  get columnCount(): number {
+    return (
+      5 +
+      (this.hasMembers ? 1 : 0) +
+      (this.hasIngredients && this.showMaterials() ? 2 : 0) +
+      (this.hasOutput && this.showOutput() ? 1 : 0) +
+      (this.hasProfit && this.showProfit() ? 1 : 0) +
+      (this.hasGpData ? 2 : 0) +
+      (this.hasNotes ? 1 : 0)
+    );
+  }
+
   get filteredActions(): SkillAction[] {
     let acts = this.actions();
     const cat = this.selectedCategory();
-    if (cat) acts = acts.filter(a => a.category === cat);
-    acts = acts.filter(a => !this.isQuestLocked(a));
+    if (cat) acts = acts.filter((a) => a.category === cat);
+    const needle = this.nameFilter().trim().toLowerCase();
+    if (needle) acts = acts.filter((a) => a.name.toLowerCase().includes(needle));
 
     const col = this.sortCol();
     const asc = this.sortAsc();
-    const xpNeeded = Math.max(0, this.targetXp - this.currentXp);
 
     return [...acts].sort((a, b) => {
-      let valA: number | string;
-      let valB: number | string;
-
-      switch (col) {
-        case 'name': valA = a.name; valB = b.name; break;
-        case 'category': valA = a.category ?? ''; valB = b.category ?? ''; break;
-        case 'experience': valA = a.experience ?? 0; valB = b.experience ?? 0; break;
-        case 'members': valA = a.members ? 1 : 0; valB = b.members ? 1 : 0; break;
-        case 'notes': valA = a.notes ?? ''; valB = b.notes ?? ''; break;
-        case 'matCost': valA = this.getMatCost(a) ?? (asc ? 1e15 : -1e15); valB = this.getMatCost(b) ?? (asc ? 1e15 : -1e15); break;
-        case 'output': valA = this.getOutputPrice(a) ?? (asc ? 1e15 : -1e15); valB = this.getOutputPrice(b) ?? (asc ? 1e15 : -1e15); break;
-        case 'profit': valA = this.getProfit(a) ?? (asc ? 1e15 : -1e15); valB = this.getProfit(b) ?? (asc ? 1e15 : -1e15); break;
-        case 'gpPerXp': valA = this.getGpPerXp(a) ?? (asc ? 1e15 : -1e15); valB = this.getGpPerXp(b) ?? (asc ? 1e15 : -1e15); break;
-        case 'total':
-          valA = this.getTotal(a) ?? (asc ? 1e15 : -1e15);
-          valB = this.getTotal(b) ?? (asc ? 1e15 : -1e15);
-          break;
-          valA = this.getEffectiveXp(a) > 0 ? Math.ceil(xpNeeded / this.getEffectiveXp(a)) : (asc ? 1e15 : -1);
-          valB = this.getEffectiveXp(b) > 0 ? Math.ceil(xpNeeded / this.getEffectiveXp(b)) : (asc ? 1e15 : -1);
-          break;
-        default: valA = a.levelRequired; valB = b.levelRequired; break;
-      }
-
+      const valA = this.sortValue(a, col);
+      const valB = this.sortValue(b, col);
+      // A missing value (shown as a dash) stays at the end in either direction.
+      if (valA == null || valB == null) return valA == null ? (valB == null ? 0 : 1) : -1;
       if (typeof valA === 'string') {
-        return asc ? valA.localeCompare(valB as string) : (valB as string).localeCompare(valA);
+        return asc
+          ? TEXT_ORDER.compare(valA, valB as string)
+          : TEXT_ORDER.compare(valB as string, valA);
       }
-      return asc ? (valA as number) - (valB as number) : (valB as number) - (valA as number);
+      return asc ? valA - (valB as number) : (valB as number) - valA;
     });
+  }
+
+  /** What a column sorts by for one row; null when the row has no value there. */
+  private sortValue(action: SkillAction, col: SortCol): number | string | null {
+    switch (col) {
+      case 'name':
+        return action.name;
+      case 'category':
+        return action.category || null;
+      case 'experience':
+        return hasXpFigure(action) ? xpOf(action) : null;
+      case 'members':
+        return action.members == null ? null : action.members ? 1 : 0;
+      case 'notes':
+        return action.notes || null;
+      case 'matCost':
+        return this.getMatCost(action);
+      case 'output':
+        return this.getOutputPrice(action);
+      case 'profit':
+        return this.getProfit(action);
+      case 'gpPerXp':
+        return this.getGpPerXp(action);
+      case 'total':
+        return this.getTotal(action);
+      case 'actionsNeeded':
+        // Methods with no XP have no count.
+        return this.getActionsNeeded(action);
+      default:
+        return action.levelRequired;
+    }
   }
 
   ngOnChanges(changes: SimpleChanges): void {
@@ -110,24 +201,41 @@ export class SkillActionsTable implements OnChanges {
 
   sortBy(col: SortCol): void {
     if (this.sortCol() === col) {
-      this.sortAsc.update(v => !v);
+      this.sortAsc.update((v) => !v);
     } else {
       this.sortCol.set(col);
       this.sortAsc.set(true);
     }
   }
 
-  sortIcon(col: SortCol): string {
-    if (this.sortCol() !== col) return '';
-    return this.sortAsc() ? ' ▲' : ' ▼';
+  /** The icon for a sortable column heading: a neutral one until the column is the sorted one. */
+  sortIcon(col: SortCol): IconName {
+    if (this.sortCol() !== col) return 'sort';
+    return this.sortAsc() ? 'arrow-up' : 'arrow-down';
+  }
+
+  /** `aria-sort` for a column heading; only the sorted column carries it. */
+  ariaSort(col: SortCol): 'ascending' | 'descending' | null {
+    if (this.sortCol() !== col) return null;
+    return this.sortAsc() ? 'ascending' : 'descending';
+  }
+
+  clearFilters(): void {
+    this.nameFilter.set('');
+    this.selectedCategory.set('');
   }
 
   getEffectiveXp(action: SkillAction): number {
-    const base = action.experience ?? 0;
+    const base = xpOf(action);
     if (this.goldsmiithGauntlets && action.name === 'Gold bar') return 56.2;
     // Ensouled Heads are not affected by altar bonuses
     if (action.category === 'Ensouled Head') return base;
     return base * this.xpBonusMultiplier;
+  }
+
+  /** The XP column's base figure, or null when the data has none (shown as a dash). */
+  baseXp(action: SkillAction): number | null {
+    return hasXpFigure(action) ? xpOf(action) : null;
   }
 
   getActionsNeeded(action: SkillAction): number | null {
@@ -143,25 +251,19 @@ export class SkillActionsTable implements OnChanges {
     let total = 0;
     const p = this.prices();
     for (const ing of ingredients) {
-      if (ing.itemId != null && p[ing.itemId] != null) {
-        total += p[ing.itemId] * ing.quantity;
-      } else if (ing.itemId != null) {
-        return null;
-      }
+      // An ingredient with no item id or no price makes the cost unknown, never free.
+      if (ing.itemId == null || p[ing.itemId] == null) return null;
+      total += p[ing.itemId] * ing.quantity;
     }
     return total;
   }
 
   getOutputPrice(action: SkillAction): number | null {
-    // itemId is only treated as output when there are no ingredients (it represents the produced item).
-    // If ingredients exist, itemId is the icon/consumed item — output must come from outputItemId.
-    const outId = action.outputItemId ?? ((action.ingredients ?? []).length === 0 ? action.itemId : undefined);
+    const outId = this.outputIdOf(action);
     if (outId == null) return null;
     const p = this.prices();
     if (p[outId] == null) return null;
-    const price = p[outId];
-    const tax = price >= 100 ? Math.floor(price * 0.02) : 1;
-    return price - tax;
+    return priceAfterTax(p[outId]);
   }
 
   getProfit(action: SkillAction): number | null {
@@ -172,25 +274,30 @@ export class SkillActionsTable implements OnChanges {
   }
 
   getGpPerXp(action: SkillAction): number | null {
-    const xp = action.experience ?? 0;
+    const xp = this.getEffectiveXp(action);
     if (xp <= 0) return null;
-    const profit = this.getProfit(action);
-    if (profit != null) return profit / xp;
-    // Only outputs (no ingredients) → net income, positive/green
-    const out = this.getOutputPrice(action);
-    if (out != null && (action.ingredients ?? []).length === 0) return out / xp;
-    // Only mats (no output) → cost, negative/red
-    const mat = this.getMatCost(action);
-    if (mat != null && action.outputItemId == null) return -mat / xp;
-    return null;
+    const value = this.valuePerAction(action);
+    return value == null ? null : value / xp;
   }
 
   getTotal(action: SkillAction): number | null {
     const actions = this.getActionsNeeded(action);
-    const gpPerXp = this.getGpPerXp(action);
-    const xp = action.experience ?? 0;
-    if (actions == null || gpPerXp == null || xp <= 0) return null;
-    return gpPerXp * xp * actions;
+    const value = this.valuePerAction(action);
+    if (actions == null || value == null) return null;
+    return value * actions;
+  }
+
+  /** The gp one action gains (positive) or costs (negative); null when the prices are not known. */
+  private valuePerAction(action: SkillAction): number | null {
+    const profit = this.getProfit(action);
+    if (profit != null) return profit;
+    // Only outputs (no ingredients) → net income, positive/green
+    const out = this.getOutputPrice(action);
+    if (out != null && (action.ingredients ?? []).length === 0) return out;
+    // Only mats (no output) → cost, negative/red
+    const mat = this.getMatCost(action);
+    if (mat != null && this.outputIdOf(action) == null) return -mat;
+    return null;
   }
 
   formatCompact(value: number): string {
@@ -208,7 +315,6 @@ export class SkillActionsTable implements OnChanges {
     return value >= 0 ? `+${formatted}` : formatted;
   }
 
-
   isQuestLocked(action: SkillAction): boolean {
     return !!action.questRequirement && !this.completedQuests.has(action.questRequirement);
   }
@@ -216,6 +322,15 @@ export class SkillActionsTable implements OnChanges {
   profitClass(profit: number | null): string {
     if (profit == null) return '';
     return profit >= 0 ? 'profit-positive' : 'profit-negative';
+  }
+
+  /** GP/XP with one decimal and an explicit sign for a gain. */
+  formatGpPerXp(value: number): string {
+    const formatted = value.toLocaleString('en-US', {
+      minimumFractionDigits: 1,
+      maximumFractionDigits: 1,
+    });
+    return value >= 0 ? `+${formatted}` : formatted;
   }
 
   formatProfit(profit: number): string {
@@ -242,34 +357,57 @@ export class SkillActionsTable implements OnChanges {
   }
 
   private loadPrices(actions: SkillAction[]): void {
-    const ids = this.collectItemIds(actions);
+    const ids = this.collectItemIds(actions, true);
+    this.pricesFailed.set(false);
     if (ids.length === 0) return;
     this.pricesLoading.set(true);
     this.geService.getPricesBatch(ids).subscribe({
-      next: (p) => { this.prices.set(p); this.pricesLoading.set(false); },
-      error: () => this.pricesLoading.set(false),
+      next: (p) => {
+        this.prices.set(p);
+        this.pricesFailed.set(false);
+        this.pricesLoading.set(false);
+      },
+      error: () => {
+        this.pricesFailed.set(true);
+        this.pricesLoading.set(false);
+      },
     });
   }
 
   private loadImages(actions: SkillAction[]): void {
-    const ids = this.collectItemIds(actions).filter(id => !this.itemImages().has(id));
+    const ids = this.collectItemIds(actions).filter((id) => !this.itemImages().has(id));
     if (ids.length === 0) return;
-    this.imageService.getItemImagesBatch(ids).then(imageMap => {
-      if (imageMap.size > 0) {
-        this.itemImages.update(current => {
-          const updated = new Map(current);
-          for (const [id, uri] of imageMap) updated.set(id, uri);
-          return updated;
-        });
-      }
-    }).catch(() => {});
+    const batch = ++this.imageBatch;
+    this.imagesSettled.set(false);
+    const settle = () => {
+      if (batch === this.imageBatch) this.imagesSettled.set(true);
+    };
+    this.imageService
+      .getItemImagesBatch(ids)
+      .then((imageMap) => {
+        if (imageMap.size > 0) {
+          this.itemImages.update((current) => {
+            const updated = new Map(current);
+            for (const [id, uri] of imageMap) updated.set(id, uri);
+            return updated;
+          });
+        }
+        settle();
+      })
+      .catch(settle);
   }
 
-  private collectItemIds(actions: SkillAction[]): number[] {
+  /** The item ids to request: for prices (`pricedOnly`) the output item and the ingredients, for icons every item id the row carries. */
+  private collectItemIds(actions: SkillAction[], pricedOnly = false): number[] {
     const ids = new Set<number>();
     for (const a of actions) {
-      if (a.itemId != null) ids.add(a.itemId);
-      if (a.outputItemId != null) ids.add(a.outputItemId);
+      if (pricedOnly) {
+        const out = this.outputIdOf(a);
+        if (out != null) ids.add(out);
+      } else {
+        if (a.itemId != null) ids.add(a.itemId);
+        if (a.outputItemId != null) ids.add(a.outputItemId);
+      }
       for (const ing of a.ingredients ?? []) {
         if (ing.itemId != null) ids.add(ing.itemId);
       }

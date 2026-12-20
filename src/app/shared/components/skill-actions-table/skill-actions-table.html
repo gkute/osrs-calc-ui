@@ -1,120 +1,298 @@
-<h2>All Training Methods</h2>
-<p class="muted-text">Select a category to filter. Methods you don't have the level for are dimmed. Prices from GE include 2% tax on output.</p>
-
-<div class="filter-bar">
-  <label>Category:</label>
-  <select [value]="selectedCategory()" (change)="selectedCategory.set($any($event.target).value)">
-    <option value="">All</option>
-    @for (cat of categories; track cat) {
-      <option [value]="cat">{{ cat }}</option>
+<section class="methods" aria-labelledby="methods-heading">
+  <h2 id="methods-heading">All training methods</h2>
+  <p class="muted-text methods__hint">
+    Filter by name or category and click a column heading to sort. {{ levelHint }}
+    @if (hasOutput) {
+      Output prices have the Grand Exchange tax taken off.
     }
-  </select>
-  @if (hasIngredients) {
-    <label class="toggle-label">
-      <input type="checkbox" [checked]="showMaterials()" (change)="showMaterials.set($any($event.target).checked)" />
-      Materials
-    </label>
+  </p>
+  @if (xpNote) {
+    <p class="muted-text methods__hint">{{ xpNote }}</p>
   }
-  @if (hasOutput) {
-    <label class="toggle-label">
-      <input type="checkbox" [checked]="showOutput()" (change)="showOutput.set($any($event.target).checked)" />
-      Output
-    </label>
-  }
-  @if (hasProfit) {
-    <label class="toggle-label">
-      <input type="checkbox" [checked]="showProfit()" (change)="showProfit.set($any($event.target).checked)" />
-      Profit
-    </label>
-  }
-  @if (pricesLoading()) {
-    <span class="muted-text">Loading prices…</span>
-  }
-  @if (loading()) {
-    <span class="muted-text">Loading actions…</span>
-  }
-</div>
 
-<div class="table-scroll">
-  <table>
-    <thead>
-      <tr>
-        <th></th>
-        <th class="sortable" (click)="sortBy('name')">Method<span class="sort-indicator">{{ sortIcon('name') }}</span></th>
-        <th class="sortable" (click)="sortBy('category')">Category<span class="sort-indicator">{{ sortIcon('category') }}</span></th>
-        <th class="sortable" (click)="sortBy('levelRequired')">Lvl Req<span class="sort-indicator">{{ sortIcon('levelRequired') }}</span></th>
-        <th class="sortable" (click)="sortBy('experience')">XP<span class="sort-indicator">{{ sortIcon('experience') }}</span></th>
-        <th class="sortable" (click)="sortBy('members')">Members<span class="sort-indicator">{{ sortIcon('members') }}</span></th>
-        @if (hasIngredients && showMaterials()) {
-        <th>Materials</th>
-        <th class="sortable num" (click)="sortBy('matCost')">Mat Cost<span class="sort-indicator">{{ sortIcon('matCost') }}</span></th>
+  <div class="filter-bar">
+    <div class="field field--search">
+      <label for="methods-name-filter">Search methods</label>
+      <div class="search-input">
+        <app-icon name="search" />
+        <input
+          id="methods-name-filter"
+          type="search"
+          autocomplete="off"
+          placeholder="Method name"
+          [value]="nameFilter()"
+          (input)="nameFilter.set($any($event.target).value)"
+        />
+      </div>
+    </div>
+    <div class="field">
+      <label for="methods-category">Category</label>
+      <select id="methods-category" (change)="selectedCategory.set($any($event.target).value)">
+        <option value="" [selected]="selectedCategory() === ''">All</option>
+        @for (cat of categories; track cat) {
+          <option [value]="cat" [selected]="cat === selectedCategory()">{{ cat }}</option>
         }
-        @if (hasOutput && showOutput()) {
-        <th class="sortable num" (click)="sortBy('output')">Output<span class="sort-indicator">{{ sortIcon('output') }}</span></th>
+      </select>
+    </div>
+    @if (hasIngredients || hasOutput || hasProfit) {
+      <fieldset class="column-toggles">
+        <legend>Columns</legend>
+        @if (hasIngredients) {
+          <label class="toggle-label">
+            <input
+              type="checkbox"
+              [checked]="showMaterials()"
+              (change)="showMaterials.set($any($event.target).checked)"
+            />
+            Materials
+          </label>
         }
-        @if (hasProfit && showProfit()) {
-        <th class="sortable num" (click)="sortBy('profit')">Profit<span class="sort-indicator">{{ sortIcon('profit') }}</span></th>
+        @if (hasOutput) {
+          <label class="toggle-label">
+            <input
+              type="checkbox"
+              [checked]="showOutput()"
+              (change)="showOutput.set($any($event.target).checked)"
+            />
+            Output
+          </label>
         }
-        @if (hasGpData) {
-        <th class="sortable num" (click)="sortBy('gpPerXp')">GP/XP<span class="sort-indicator">{{ sortIcon('gpPerXp') }}</span></th>
-        <th class="sortable num" (click)="sortBy('total')">Total<span class="sort-indicator">{{ sortIcon('total') }}</span></th>
+        @if (hasProfit) {
+          <label class="toggle-label">
+            <input
+              type="checkbox"
+              [checked]="showProfit()"
+              (change)="showProfit.set($any($event.target).checked)"
+            />
+            Profit
+          </label>
         }
-        <th class="sortable" (click)="sortBy('notes')">Notes<span class="sort-indicator">{{ sortIcon('notes') }}</span></th>
-        <th class="sortable num" (click)="sortBy('actionsNeeded')">Actions Needed<span class="sort-indicator">{{ sortIcon('actionsNeeded') }}</span></th>
-      </tr>
-    </thead>
-    <tbody>
-      @for (action of filteredActions; track action.name) {
-        @let meetsLevel = currentLevel >= action.levelRequired;
-        @let actionsNeeded = getActionsNeeded(action);
-        @let matCost = getMatCost(action);
-        @let outputPrice = getOutputPrice(action);
-        @let profit = getProfit(action);
-        @let gpPerXp = getGpPerXp(action);
-        @let total = getTotal(action);
-        <tr [class.row-locked]="!meetsLevel" [class.row-quest-locked]="isQuestLocked(action)">
-          <td class="icon-cell">
-            @if (getItemImageUri(action.itemId ?? action.outputItemId); as imgUri) {
-              <img [src]="imgUri" class="item-icon" alt="" />
+      </fieldset>
+    }
+  </div>
+
+  @let rows = filteredActions;
+  @let icons = hasItemIcons;
+  <p class="methods__status muted-text" role="status">
+    @if (loading()) {
+      Loading methods…
+    } @else {
+      Showing {{ rows.length }} of {{ actions().length }} methods.
+    }
+    @if (pricesLoading()) {
+      Loading prices…
+    }
+    @if (pricesFailed() && hasGpData) {
+      Prices could not be loaded, so price columns show a dash.
+    }
+  </p>
+
+  <div appScrollHint>
+    <div
+      class="table-scroll table-scroll--tall"
+      role="region"
+      aria-label="Training methods"
+      tabindex="0"
+    >
+      <table class="methods-table">
+        <thead>
+          <tr>
+            <th scope="col" class="sticky-col" [attr.aria-sort]="ariaSort('name')">
+              <button type="button" class="sort-btn" (click)="sortBy('name')">
+                Method <app-icon [name]="sortIcon('name')" />
+              </button>
+            </th>
+            <th scope="col" class="num" [attr.aria-sort]="ariaSort('experience')">
+              <button type="button" class="sort-btn" (click)="sortBy('experience')">
+                XP <app-icon [name]="sortIcon('experience')" />
+              </button>
+            </th>
+            <th scope="col" class="num" [attr.aria-sort]="ariaSort('actionsNeeded')">
+              <button type="button" class="sort-btn" (click)="sortBy('actionsNeeded')">
+                Actions needed <app-icon [name]="sortIcon('actionsNeeded')" />
+              </button>
+            </th>
+            <th scope="col" [attr.aria-sort]="ariaSort('category')">
+              <button type="button" class="sort-btn" (click)="sortBy('category')">
+                Category <app-icon [name]="sortIcon('category')" />
+              </button>
+            </th>
+            <th scope="col" class="num" [attr.aria-sort]="ariaSort('levelRequired')">
+              <button type="button" class="sort-btn" (click)="sortBy('levelRequired')">
+                Lvl req <app-icon [name]="sortIcon('levelRequired')" />
+              </button>
+            </th>
+            @if (hasMembers) {
+              <th scope="col" [attr.aria-sort]="ariaSort('members')">
+                <button type="button" class="sort-btn" (click)="sortBy('members')">
+                  Members <app-icon [name]="sortIcon('members')" />
+                </button>
+              </th>
             }
-          </td>
-          <td>{{ action.name }}</td>
-          <td>{{ action.category }}</td>
-          <td>{{ action.levelRequired }}</td>
-          <td>{{ action.experience?.toFixed(1) ?? '—' }}@if (getEffectiveXp(action) !== (action.experience ?? 0)) { <span class="xp-effective" title="Effective XP with bonus"> ({{ getEffectiveXp(action).toFixed(1) }})</span> }</td>
-          <td>{{ action.members ? 'Yes' : 'No' }}</td>
-          @if (hasIngredients && showMaterials()) {
-          <td class="ingredients-cell">
-            @if (action.ingredients && action.ingredients.length > 0) {
-              @for (ing of action.ingredients; track ing.name; let last = $last) {
-                <span class="ingredient-item">
-                  @if (getItemImageUri(ing.itemId); as imgUri) {
-                    <img [src]="imgUri" class="item-icon-sm" alt="" [title]="ing.name" />
+            @if (hasIngredients && showMaterials()) {
+              <th scope="col">Materials</th>
+              <th scope="col" class="num" [attr.aria-sort]="ariaSort('matCost')">
+                <button type="button" class="sort-btn" (click)="sortBy('matCost')">
+                  Mat cost <app-icon [name]="sortIcon('matCost')" />
+                </button>
+              </th>
+            }
+            @if (hasOutput && showOutput()) {
+              <th scope="col" class="num" [attr.aria-sort]="ariaSort('output')">
+                <button type="button" class="sort-btn" (click)="sortBy('output')">
+                  Output <app-icon [name]="sortIcon('output')" />
+                </button>
+              </th>
+            }
+            @if (hasProfit && showProfit()) {
+              <th scope="col" class="num" [attr.aria-sort]="ariaSort('profit')">
+                <button type="button" class="sort-btn" (click)="sortBy('profit')">
+                  Profit <app-icon [name]="sortIcon('profit')" />
+                </button>
+              </th>
+            }
+            @if (hasGpData) {
+              <th scope="col" class="num" [attr.aria-sort]="ariaSort('gpPerXp')">
+                <button type="button" class="sort-btn" (click)="sortBy('gpPerXp')">
+                  GP/XP <app-icon [name]="sortIcon('gpPerXp')" />
+                </button>
+              </th>
+              <th scope="col" class="num" [attr.aria-sort]="ariaSort('total')">
+                <button type="button" class="sort-btn" (click)="sortBy('total')">
+                  Total <app-icon [name]="sortIcon('total')" />
+                </button>
+              </th>
+            }
+            @if (hasNotes) {
+              <th scope="col" class="notes-head" [attr.aria-sort]="ariaSort('notes')">
+                <button type="button" class="sort-btn" (click)="sortBy('notes')">
+                  Notes <app-icon [name]="sortIcon('notes')" />
+                </button>
+              </th>
+            }
+          </tr>
+        </thead>
+        <tbody>
+          @for (action of rows; track action.name) {
+            @let meetsLevel = currentLevel >= action.levelRequired;
+            @let questLocked = isQuestLocked(action);
+            @let actionsNeeded = getActionsNeeded(action);
+            @let matCost = getMatCost(action);
+            @let outputPrice = getOutputPrice(action);
+            @let profit = getProfit(action);
+            @let gpPerXp = getGpPerXp(action);
+            @let total = getTotal(action);
+            @let imgUri = getItemImageUri(action.itemId ?? action.outputItemId);
+            <tr [class.row-locked]="!meetsLevel" [class.row-quest-locked]="questLocked">
+              <th scope="row" class="sticky-col method-name">
+                <span class="method-name__line">
+                  @if (icons) {
+                    <span
+                      class="item-icon-slot"
+                      [class.item-icon-slot--empty]="!imgUri && hasItem(action) && !imagesSettled()"
+                    >
+                      @if (imgUri) {
+                        <img [src]="imgUri" class="item-icon" alt="" width="24" height="24" />
+                      }
+                    </span>
                   }
-                  <span>{{ ing.quantity > 1 ? ing.name + ' x' + ing.quantity : ing.name }}</span>
+                  <span>{{ action.name }}</span>
                 </span>
-                @if (!last) { <span class="ingredient-sep"> + </span> }
+                @if (action.questRequirement) {
+                  <span class="quest-tag" [class.quest-tag--locked]="questLocked">
+                    <app-icon [name]="questLocked ? 'lock' : 'check'" />
+                    @if (questLocked) {
+                      <span class="visually-hidden">Locked: </span>
+                    }
+                    Needs {{ action.questRequirement }}
+                  </span>
+                }
+              </th>
+              <td class="num">
+                {{ baseXp(action)?.toFixed(1) ?? '—' }}
+                @if (getEffectiveXp(action) !== (baseXp(action) ?? 0)) {
+                  <span class="xp-effective" title="Effective XP with bonus">
+                    ({{ getEffectiveXp(action).toFixed(1) }})</span
+                  >
+                }
+              </td>
+              <td class="num actions-cell">
+                {{ actionsNeeded != null ? (actionsNeeded | number) : '—' }}
+              </td>
+              <td>{{ action.category }}</td>
+              <td class="num">{{ action.levelRequired }}</td>
+              @if (hasMembers) {
+                <td>{{ action.members == null ? '—' : action.members ? 'Yes' : 'No' }}</td>
               }
-            } @else {
-              <span>—</span>
+              @if (hasIngredients && showMaterials()) {
+                <td class="ingredients-cell">
+                  @if (action.ingredients && action.ingredients.length > 0) {
+                    @for (ing of action.ingredients; track ing.name; let last = $last) {
+                      <span class="ingredient-item">
+                        @if (getItemImageUri(ing.itemId); as ingUri) {
+                          <img
+                            [src]="ingUri"
+                            class="item-icon-sm"
+                            alt=""
+                            [title]="ing.name"
+                            width="18"
+                            height="18"
+                          />
+                        }
+                        <span>{{
+                          ing.quantity > 1 ? ing.name + ' x' + ing.quantity : ing.name
+                        }}</span>
+                      </span>
+                      @if (!last) {
+                        <span class="ingredient-sep"> + </span>
+                      }
+                    }
+                  } @else {
+                    <span>—</span>
+                  }
+                </td>
+                <td class="num">{{ matCost != null ? (matCost | number) : '—' }}</td>
+              }
+              @if (hasOutput && showOutput()) {
+                <td class="num">{{ outputPrice != null ? (outputPrice | number) : '—' }}</td>
+              }
+              @if (hasProfit && showProfit()) {
+                <td class="num">
+                  <span [class]="profitClass(profit)">{{
+                    profit != null ? formatProfit(profit) : '—'
+                  }}</span>
+                </td>
+              }
+              @if (hasGpData) {
+                <td class="num">
+                  <span [class]="profitClass(gpPerXp)">{{
+                    gpPerXp != null ? formatGpPerXp(gpPerXp) : '—'
+                  }}</span>
+                </td>
+                <td class="num">
+                  <span [class]="profitClass(total)">{{
+                    total != null ? formatCompact(total) : '—'
+                  }}</span>
+                </td>
+              }
+              @if (hasNotes) {
+                <td class="notes-cell">{{ action.notes ?? '—' }}</td>
+              }
+            </tr>
+          } @empty {
+            @if (!loading()) {
+              <tr>
+                <td class="empty-row" [attr.colspan]="columnCount">
+                  No method matches the current filter.
+                  <button type="button" class="btn btn--secondary" (click)="clearFilters()">
+                    Clear filters
+                  </button>
+                </td>
+              </tr>
             }
-          </td>
-          <td class="num">{{ matCost != null ? (matCost | number) : '—' }}</td>
           }
-          @if (hasOutput && showOutput()) {
-          <td class="num">{{ outputPrice != null ? (outputPrice | number) : '—' }}</td>
-          }
-          @if (hasProfit && showProfit()) {
-          <td class="num"><span [class]="profitClass(profit)">{{ profit != null ? formatProfit(profit) : '—' }}</span></td>
-          }
-          @if (hasGpData) {
-          <td class="num"><span [class]="profitClass(gpPerXp)">{{ gpPerXp != null ? gpPerXp.toFixed(1) : '—' }}</span></td>
-          <td class="num"><span [class]="profitClass(total)">{{ total != null ? formatCompact(total) : '—' }}</span></td>
-          }
-          <td>{{ action.notes ?? '—' }}</td>
-          <td class="num">{{ actionsNeeded != null ? (actionsNeeded | number) : '—' }}</td>
-        </tr>
-      }
-    </tbody>
-  </table>
-</div>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

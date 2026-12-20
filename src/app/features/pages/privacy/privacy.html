@@ -1,0 +1,120 @@
+<app-breadcrumbs [items]="crumbs" />
+
+<h1>Privacy policy</h1>
+<div class="prose">
+  <p class="lead">
+    This policy describes what osrscalctool.com stores, sends and shares. It refers to the operator
+    of osrscalctool.com as "we". Last updated <time [attr.datetime]="updated">{{ updated }}</time
+    >.
+  </p>
+
+  <h2>In short</h2>
+  <ul>
+    <li>There are no accounts, and you do not have to give us anything to use the calculators.</li>
+    <li>We run no analytics or tracking scripts of our own.</li>
+    <li>
+      Google AdSense is loaded on our pages. Google and its partners may use cookies to serve ads;
+      see the advertising section below.
+    </li>
+    <li>
+      Looking up a player sends the name you type to our server and on to the official Old School
+      RuneScape hiscores.
+    </li>
+  </ul>
+
+  <h2>What is stored in your browser</h2>
+  <p>
+    The site saves a few things on your device so it works the way you left it. None of them is sent
+    to us by the site's code; you can remove all of them by clearing this site's data in your
+    browser settings.
+  </p>
+  <ul>
+    <li>
+      <code>{{ storage.theme }}</code> (local storage): your colour theme choice, one of system,
+      light or dark.
+    </li>
+    <li>
+      <code>{{ storage.player }}</code> (local storage): the last player name you looked up, the
+      levels, XP and ranks returned for it, the time of that lookup, and the quests you ticked in
+      the calculators. This is how a calculator can start from your figures when you come back.
+    </li>
+    <li>
+      <code>{{ storage.icons }}</code> (IndexedDB): item and skill icon images, kept so they are not
+      downloaded again.
+    </li>
+    <li>
+      <code>{{ storage.reload }}</code> (session storage): only used in a rare recovery case, when a
+      part of the site fails to load after an update. It holds the address of the page for a single
+      reload attempt and is removed once the page loads.
+    </li>
+  </ul>
+  <p>The site's own code sets no cookies.</p>
+
+  <h2>What is sent when you use the site</h2>
+  <ul>
+    <li>
+      <strong>Player lookup.</strong> The name you type is sent to our API as part of the request
+      address. The API then asks the official Old School RuneScape hiscores, run by Jagex, for that
+      name and returns the result to you. Jagex therefore receives the name along with the request
+      from our server.
+    </li>
+    <li>
+      <strong>Prices.</strong> Your browser sends a list of item numbers to our API, which gets
+      prices from the OSRS Wiki real-time prices API. No personal information is part of this.
+    </li>
+    <li>
+      <strong>Icons.</strong> Your browser asks our API for item and skill icons by item number or
+      skill name. The API fetches them from the official item database and the OSRS Wiki.
+    </li>
+  </ul>
+  <p>
+    Apart from the advertising script described below, your browser talks only to osrscalctool.com;
+    it does not contact Jagex or the OSRS Wiki directly.
+  </p>
+
+  <h2>Logs</h2>
+  <p>
+    The site is served through Cloudflare and runs on Google Cloud. Like most hosting services, they
+    process each request and may keep standard logs, which can include your IP address, the address
+    requested and your browser's user agent. Because a player lookup puts the name in the request
+    address, the name can appear in those logs. When a lookup fails, our API may also write the name
+    to its own application log. The site has no user accounts and no database of players.
+  </p>
+
+  <h2>Advertising and cookies</h2>
+  <p>
+    Our pages load Google AdSense, Google's advertising service. Third-party vendors, including
+    Google, use cookies to serve ads based on a user's prior visits to this website or other
+    websites. Google's use of advertising cookies enables it and its partners to serve ads to you
+    based on your visit to this site and/or other sites on the Internet.
+  </p>
+  <p>
+    You can opt out of personalised advertising by visiting
+    <a href="https://www.google.com/settings/ads" rel="noopener"
+      >Ads Settings (google.com/settings/ads)</a
+    >. You can also opt out of a third-party vendor's use of cookies for personalised advertising by
+    visiting <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>. To learn how
+    Google uses information from sites that use its services, see
+    <a href="https://policies.google.com/technologies/partner-sites" rel="noopener"
+      >policies.google.com/technologies/partner-sites</a
+    >.
+  </p>
+  <p>
+    Whether an advertisement appears on a given page is up to the page layout and to Google. We do
+    not see or control the cookies Google sets.
+  </p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Clear this site's data in your browser to remove everything listed above.</li>
+    <li>Use the opt-out links above, or your browser's cookie settings, to limit ad cookies.</li>
+    <li>You can use the XP table, XP calculator and guides without looking anyone up.</li>
+  </ul>
+
+  <h2>Changes and contact</h2>
+  <p>
+    If this policy changes, the date at the top changes with it. Questions can be raised through the
+    <a routerLink="/contact">contact page</a>. Public issues can be filed at the
+    <a [href]="issuesUrl" rel="noopener">issue tracker</a>.
+  </p>
+</div>

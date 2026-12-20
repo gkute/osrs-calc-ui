@@ -1,0 +1,109 @@
+<app-breadcrumbs [items]="crumbs" />
+
+<h1>Farming patch locations and requirements</h1>
+
+@if (snapshot() && groups().length > 0) {
+  <div class="prose">
+    <p class="lead">
+      Every farming patch location in the data, grouped by patch type, with the Farming level, quest
+      and other-skill requirement attached to each.
+    </p>
+    <p>
+      The data lists {{ totalLocations() }} locations: {{ groupSummary() }}.
+      @if (multiPatchCount() === 1) {
+        One location holds more than one patch, so the Patches columns add up to
+        {{ totalPatches() }}.
+      } @else if (multiPatchCount() > 1) {
+        {{ multiPatchCount() }} locations hold more than one patch, so the Patches columns add up to
+        {{ totalPatches() }}.
+      }
+      {{ questLocations() }} of the locations name a quest requirement ({{ quests() }}). The Farming
+      calculator uses the same fields: a location counts as accessible when your level is at least
+      the requirement and, where one is named, the quest is ticked in the Completed Quests panel.
+    </p>
+  </div>
+
+  @for (group of groups(); track group.id) {
+    <h2 [id]="group.id">{{ group.title }}</h2>
+    <div class="data-table-wrap">
+      <table>
+        <caption class="visually-hidden">
+          {{
+            group.title
+          }}
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Location</th>
+            <th scope="col" class="num">Farming level</th>
+            <th scope="col">Quest</th>
+            <th scope="col">Other skill</th>
+            <th scope="col" class="num">Patches</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (patch of group.patches; track patch.location) {
+            <tr>
+              <th scope="row">{{ patch.location }}</th>
+              <td class="num">{{ patch.farmingLevelRequired }}</td>
+              <td>{{ patch.questRequired ?? 'None' }}</td>
+              <td>{{ otherSkill(patch) || 'None' }}</td>
+              <td class="num">{{ patch.patchCount }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+    @if ($first) {
+      <app-ad-slot [slot]="adSlotId" />
+    }
+  }
+
+  <h2 id="crops">Crops in the data</h2>
+  <div class="prose">
+    <p>
+      The calculator also holds {{ crops().length }} planting entries in {{ cropCategories() }}
+      categories. For each one the data gives the level required, the XP for planting, the XP for
+      harvesting and the growth time as the data records it. Total XP is the planting and harvesting
+      XP added together.
+    </p>
+  </div>
+  <div class="data-table-wrap">
+    <table>
+      <caption class="visually-hidden">
+        Crops with level, XP and growth time
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Crop</th>
+          <th scope="col">Category</th>
+          <th scope="col" class="num">Level</th>
+          <th scope="col" class="num">Plant XP</th>
+          <th scope="col" class="num">Harvest XP</th>
+          <th scope="col" class="num">Total XP</th>
+          <th scope="col">Growth time</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (crop of crops(); track crop.name) {
+          <tr>
+            <th scope="row">{{ crop.name }}</th>
+            <td>{{ crop.category }}</td>
+            <td class="num">{{ crop.levelRequired }}</td>
+            <td class="num">{{ formatXp(crop.plantXp ?? 0) }}</td>
+            <td class="num">{{ formatXp(crop.harvestXp ?? 0) }}</td>
+            <td class="num">{{ formatXp(crop.totalXp ?? 0) }}</td>
+            <td>{{ crop.growthTimeDisplay ?? crop.growthTime ?? '' }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <p class="prose">
+    Set your level and goal in the <a routerLink="/skills/farming">Farming calculator</a> to see
+    these crops against an XP target.
+  </p>
+} @else {
+  <p class="notice">The Farming data could not be loaded. Reload the page to try again.</p>
+}

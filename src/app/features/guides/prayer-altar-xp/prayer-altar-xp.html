@@ -1,0 +1,84 @@
+<app-breadcrumbs [items]="crumbs" />
+
+<h1>Prayer XP by altar and offering multiplier</h1>
+
+@if (snapshot()) {
+  <div class="prose">
+    <p class="lead">
+      Every bone and ash in the Prayer data, with the XP it gives at each of the
+      {{ multipliers().length }} multipliers the Prayer calculator offers.
+    </p>
+    <p>
+      The table is the same arithmetic the calculator does: the base XP of the item multiplied by
+      the multiplier of the option you pick. Our data lists {{ options().length }} options, which
+      share {{ multipliers().length }} different multipliers. The {{ itemCount() }} items below are
+      the ones those multipliers apply to; the {{ excludedCount() }} ensouled heads in the data are
+      left out, because the calculator never applies an altar multiplier to them.
+    </p>
+
+    <h2>The options</h2>
+    <ul>
+      @for (option of options(); track option.name) {
+        <li>
+          <strong>{{ option.name }}</strong
+          >, ×{{ formatNumber(option.multiplier) }}: {{ option.description }}.
+        </li>
+      }
+    </ul>
+    <p>
+      Columns in the tables are grouped by multiplier:
+      @for (entry of multiplierLegend(); track entry.multiplier; let last = $last) {
+        ×{{ formatNumber(entry.multiplier) }} covers {{ entry.names }}{{ last ? '.' : '; ' }}
+      }
+    </p>
+  </div>
+
+  @for (group of groups(); track group.category) {
+    <h2>{{ group.category }}</h2>
+    <div class="data-table-wrap">
+      <table>
+        <caption class="visually-hidden">
+          XP per
+          {{
+            group.category
+          }}
+          item at each multiplier
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Item</th>
+            <th scope="col" class="num">Level</th>
+            <th scope="col" class="num">Base XP</th>
+            @for (multiplier of multipliers(); track multiplier) {
+              <th scope="col" class="num">×{{ formatNumber(multiplier) }}</th>
+            }
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of group.rows; track row.name) {
+            <tr>
+              <th scope="row">{{ row.name }}</th>
+              <td class="num">{{ row.level }}</td>
+              <td class="num">{{ formatXp(row.baseXp) }}</td>
+              @for (cell of row.cells; track $index) {
+                <td class="num">{{ cell }}</td>
+              }
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+    @if ($first) {
+      <app-ad-slot [slot]="adSlotId" />
+    }
+  }
+
+  <p class="prose">
+    To turn these figures into a number of items for a level goal, open the
+    <a routerLink="/skills/prayer">Prayer calculator</a>, choose an option in the XP Bonus panel and
+    read the Actions needed column. The <a routerLink="/xp-table">XP table</a> has the XP for each
+    level.
+  </p>
+} @else {
+  <p class="notice">The Prayer data could not be loaded. Reload the page to try again.</p>
+}

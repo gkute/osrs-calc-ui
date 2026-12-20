@@ -1,0 +1,90 @@
+@use '../../../../styles/breakpoints' as bp;
+
+:host {
+  display: block;
+}
+
+.site-footer {
+  margin-top: var(--space-7);
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  font-size: 0.9rem;
+}
+
+.site-footer__inner {
+  max-width: var(--container-calculator);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4) var(--space-5);
+}
+
+.site-footer__columns {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: 1fr;
+
+  @include bp.up(bp.$bp-md) {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+}
+
+.site-footer__heading {
+  margin: 0 0 var(--space-3);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.site-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li + li {
+    margin-top: 0;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-text);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--color-link);
+      text-decoration: underline;
+    }
+  }
+
+  &--grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-4);
+
+    @include bp.up(bp.$bp-sm) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+}
+
+.site-footer__more {
+  margin: var(--space-2) 0 0;
+  font-weight: 600;
+}
+
+.site-footer__legal {
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  max-width: 80ch;
+
+  p {
+    margin: 0 0 var(--space-2);
+  }
+}
+
+.site-footer__meta {
+  font-size: 0.85rem;
+}

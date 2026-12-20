@@ -1,0 +1,436 @@
+{
+  "skill": "sailing",
+  "actions": [
+    {
+      "name": "Small shipwreck (Salvage)",
+      "category": "Salvaging",
+      "levelRequired": 15,
+      "experience": 10,
+      "duration": "~1 min",
+      "notes": "Salvage XP only"
+    },
+    {
+      "name": "Fisherman's shipwreck (Salvage)",
+      "category": "Salvaging",
+      "levelRequired": 26,
+      "experience": 17,
+      "duration": "~3 min",
+      "notes": "Salvage XP only"
+    },
+    {
+      "name": "Barracuda shipwreck (Salvage)",
+      "category": "Salvaging",
+      "levelRequired": 35,
+      "experience": 31,
+      "duration": "~3 min",
+      "notes": "Salvage XP only"
+    },
+    {
+      "name": "Large shipwreck (Salvage)",
+      "category": "Salvaging",
+      "levelRequired": 53,
+      "experience": 48,
+      "duration": "~3 min",
+      "notes": "Salvage XP only"
+    },
+    {
+      "name": "Pirate shipwreck (Salvage)",
+      "category": "Salvaging",
+      "levelRequired": 64,
+      "experience": 76,
+      "duration": "~3 min",
+      "notes": "Salvage XP only"
+    },
+    {
+      "name": "Mercenary shipwreck (Salvage)",
+      "category": "Salvaging",
+      "levelRequired": 73,
+      "experience": 138,
+      "duration": "~3:15 min",
+      "notes": "Salvage XP only"
+    },
+    {
+      "name": "Fremennik shipwreck (Salvage)",
+      "category": "Salvaging",
+      "levelRequired": 80,
+      "experience": 162,
+      "duration": "~3:40 min",
+      "notes": "Salvage XP only"
+    },
+    {
+      "name": "Merchant shipwreck (Salvage)",
+      "category": "Salvaging",
+      "levelRequired": 87,
+      "experience": 200,
+      "duration": "~4 min",
+      "notes": "Salvage XP only"
+    },
+    {
+      "name": "Small shipwreck (Salvage + Sorting)",
+      "category": "Salvaging + Sorting",
+      "levelRequired": 15,
+      "experience": 15.5,
+      "duration": "~1 min",
+      "notes": "10 salvage + 5.5 sorting"
+    },
+    {
+      "name": "Fisherman's shipwreck (Salvage + Sorting)",
+      "category": "Salvaging + Sorting",
+      "levelRequired": 26,
+      "experience": 26,
+      "duration": "~3 min",
+      "notes": "17 salvage + 9 sorting"
+    },
+    {
+      "name": "Barracuda shipwreck (Salvage + Sorting)",
+      "category": "Salvaging + Sorting",
+      "levelRequired": 35,
+      "experience": 46.5,
+      "duration": "~3 min",
+      "notes": "31 salvage + 15.5 sorting"
+    },
+    {
+      "name": "Large shipwreck (Salvage + Sorting)",
+      "category": "Salvaging + Sorting",
+      "levelRequired": 53,
+      "experience": 72,
+      "duration": "~3 min",
+      "notes": "48 salvage + 24 sorting"
+    },
+    {
+      "name": "Pirate shipwreck (Salvage + Sorting)",
+      "category": "Salvaging + Sorting",
+      "levelRequired": 64,
+      "experience": 107.5,
+      "duration": "~3 min",
+      "notes": "76 salvage + 31.5 sorting"
+    },
+    {
+      "name": "Mercenary shipwreck (Salvage + Sorting)",
+      "category": "Salvaging + Sorting",
+      "levelRequired": 73,
+      "experience": 201.5,
+      "duration": "~3:15 min",
+      "notes": "138 salvage + 63.5 sorting"
+    },
+    {
+      "name": "Fremennik shipwreck (Salvage + Sorting)",
+      "category": "Salvaging + Sorting",
+      "levelRequired": 80,
+      "experience": 237,
+      "duration": "~3:40 min",
+      "notes": "162 salvage + 75 sorting"
+    },
+    {
+      "name": "Merchant shipwreck (Salvage + Sorting)",
+      "category": "Salvaging + Sorting",
+      "levelRequired": 87,
+      "experience": 295,
+      "duration": "~4 min",
+      "notes": "200 salvage + 95 sorting"
+    },
+    {
+      "name": "Pandemonium platebody delivery",
+      "category": "Courier Task",
+      "levelRequired": 1,
+      "experience": 71,
+      "notes": "Port Sarim → The Pandemonium"
+    },
+    {
+      "name": "Port Sarim spice delivery",
+      "category": "Courier Task",
+      "levelRequired": 1,
+      "experience": 141,
+      "notes": "The Pandemonium → Port Sarim"
+    },
+    {
+      "name": "Hosidius rope delivery",
+      "category": "Courier Task",
+      "levelRequired": 5,
+      "experience": 83,
+      "notes": "Land's End → Hosidius"
+    },
+    {
+      "name": "Land's End vegetable delivery",
+      "category": "Courier Task",
+      "levelRequired": 5,
+      "experience": 166,
+      "notes": "Hosidius → Land's End"
+    },
+    {
+      "name": "Musa Point logs delivery",
+      "category": "Courier Task",
+      "levelRequired": 10,
+      "experience": 72,
+      "notes": "Port Sarim → Musa Point"
+    },
+    {
+      "name": "Musa Point banana delivery",
+      "category": "Courier Task",
+      "levelRequired": 10,
+      "experience": 144,
+      "notes": "Port Sarim → Musa Point (round-trip)"
+    },
+    {
+      "name": "Musa Point eye patch delivery",
+      "category": "Courier Task",
+      "levelRequired": 10,
+      "experience": 162,
+      "notes": "The Pandemonium → Musa Point (round-trip)"
+    },
+    {
+      "name": "Port Piscarilius plank delivery",
+      "category": "Courier Task",
+      "levelRequired": 15,
+      "experience": 230,
+      "notes": "Land's End → Port Piscarilius"
+    },
+    {
+      "name": "Land's End fish delivery",
+      "category": "Courier Task",
+      "levelRequired": 15,
+      "experience": 460,
+      "notes": "Port Piscarilius → Land's End (round-trip)"
+    },
+    {
+      "name": "Port Sarim honey delivery",
+      "category": "Courier Task",
+      "levelRequired": 20,
+      "experience": 525,
+      "notes": "Catherby → Port Sarim"
+    },
+    {
+      "name": "Port Piscarilius book delivery",
+      "category": "Courier Task",
+      "levelRequired": 20,
+      "experience": 1838,
+      "notes": "Port Sarim → Port Piscarilius (round-trip)"
+    },
+    {
+      "name": "Brimhaven vodka delivery",
+      "category": "Courier Task",
+      "levelRequired": 25,
+      "experience": 238,
+      "notes": "Port Sarim → Brimhaven"
+    },
+    {
+      "name": "Port Piscarilius honey delivery",
+      "category": "Courier Task",
+      "levelRequired": 25,
+      "experience": 980,
+      "notes": "Catherby → Port Piscarilius"
+    },
+    {
+      "name": "Ardougne salamander delivery",
+      "category": "Courier Task",
+      "levelRequired": 28,
+      "experience": 273,
+      "notes": "Port Sarim → Ardougne"
+    },
+    {
+      "name": "Ardougne rune delivery",
+      "category": "Courier Task",
+      "levelRequired": 28,
+      "experience": 574,
+      "notes": "Port Sarim → Ardougne (round-trip)"
+    },
+    {
+      "name": "Port Sarim sword delivery",
+      "category": "Courier Task",
+      "levelRequired": 30,
+      "experience": 641,
+      "notes": "Port Khazard → Port Sarim"
+    },
+    {
+      "name": "Ardougne fur delivery",
+      "category": "Courier Task",
+      "levelRequired": 30,
+      "experience": 1880,
+      "notes": "Port Piscarilius → Ardougne"
+    },
+    {
+      "name": "Civitas illa Fortis artefact delivery",
+      "category": "Courier Task",
+      "levelRequired": 38,
+      "experience": 951,
+      "notes": "Ardougne → Civitas illa Fortis"
+    },
+    {
+      "name": "Port Khazard huasca delivery",
+      "category": "Courier Task",
+      "levelRequired": 38,
+      "experience": 1751,
+      "notes": "Civitas illa Fortis → Port Khazard"
+    },
+    {
+      "name": "Corsair Cove ship part delivery",
+      "category": "Courier Task",
+      "levelRequired": 40,
+      "experience": 1190,
+      "notes": "The Pandemonium → Corsair Cove"
+    },
+    {
+      "name": "Corsair Cove fish delivery",
+      "category": "Courier Task",
+      "levelRequired": 40,
+      "experience": 2692,
+      "notes": "Port Piscarilius → Corsair Cove"
+    },
+    {
+      "name": "Port Sarim sunbeam ale delivery",
+      "category": "Courier Task",
+      "levelRequired": 40,
+      "experience": 1842,
+      "notes": "Civitas illa Fortis → Port Sarim"
+    },
+    {
+      "name": "Summer Shore potion delivery",
+      "category": "Courier Task",
+      "levelRequired": 46,
+      "experience": 4228,
+      "notes": "Aldarin → The Summer Shore"
+    },
+    {
+      "name": "Aldarin crab paste delivery",
+      "category": "Courier Task",
+      "levelRequired": 46,
+      "experience": 2144,
+      "notes": "The Summer Shore → Aldarin"
+    },
+    {
+      "name": "Ruin of Unkah fishing supplies delivery",
+      "category": "Courier Task",
+      "levelRequired": 48,
+      "experience": 1703,
+      "notes": "Ardougne → Ruins of Unkah"
+    },
+    {
+      "name": "Void Knights' Outpost seed delivery",
+      "category": "Courier Task",
+      "levelRequired": 50,
+      "experience": 3366,
+      "notes": "Port Roberts → Void Knights' Outpost"
+    },
+    {
+      "name": "Summer Shore meat delivery",
+      "category": "Courier Task",
+      "levelRequired": 50,
+      "experience": 4866,
+      "notes": "Port Roberts → The Summer Shore"
+    },
+    {
+      "name": "Aldarin pest remains delivery",
+      "category": "Courier Task",
+      "levelRequired": 50,
+      "experience": 3695,
+      "notes": "Void Knights' Outpost → Aldarin"
+    },
+    {
+      "name": "Void Knights' Outpost mace delivery",
+      "category": "Courier Task",
+      "levelRequired": 55,
+      "experience": 4982,
+      "notes": "Civitas illa Fortis → Void Knights' Outpost"
+    },
+    {
+      "name": "Port Roberts silk delivery",
+      "category": "Courier Task",
+      "levelRequired": 55,
+      "experience": 6413,
+      "notes": "Ardougne → Port Roberts"
+    },
+    {
+      "name": "Port Roberts honey delivery",
+      "category": "Courier Task",
+      "levelRequired": 60,
+      "experience": 7830,
+      "notes": "Catherby → Port Roberts"
+    },
+    {
+      "name": "Rellekka fabric delivery",
+      "category": "Courier Task",
+      "levelRequired": 62,
+      "experience": 8688,
+      "notes": "Sunset Coast → Rellekka"
+    },
+    {
+      "name": "Sunset Coast warhammer delivery",
+      "category": "Courier Task",
+      "levelRequired": 62,
+      "experience": 4344,
+      "notes": "Rellekka → Sunset Coast"
+    },
+    {
+      "name": "Rellekka arrowtip delivery",
+      "category": "Courier Task",
+      "levelRequired": 64,
+      "experience": 8947,
+      "notes": "Void Knights' Outpost → Rellekka"
+    },
+    {
+      "name": "Etceteria sword delivery",
+      "category": "Courier Task",
+      "levelRequired": 65,
+      "experience": 9626,
+      "notes": "Sunset Coast → Etceteria"
+    },
+    {
+      "name": "Port Tyras snakeskin delivery",
+      "category": "Courier Task",
+      "levelRequired": 66,
+      "experience": 3313,
+      "notes": "Musa Point → Port Tyras"
+    },
+    {
+      "name": "Ardougne meat delivery",
+      "category": "Courier Task",
+      "levelRequired": 66,
+      "experience": 5625,
+      "notes": "Port Tyras → Ardougne"
+    },
+    {
+      "name": "Rellekka halberd delivery",
+      "category": "Courier Task",
+      "levelRequired": 66,
+      "experience": 6321,
+      "notes": "Port Tyras → Rellekka"
+    },
+    {
+      "name": "Deepfin Point warhammer delivery",
+      "category": "Courier Task",
+      "levelRequired": 72,
+      "experience": 8732,
+      "notes": "Rellekka → Deepfin Point"
+    },
+    {
+      "name": "Prifddinas silk delivery",
+      "category": "Courier Task",
+      "levelRequired": 72,
+      "experience": 6957,
+      "notes": "Ardougne → Prifddinas"
+    },
+    {
+      "name": "Aldarin monkfish delivery",
+      "category": "Courier Task",
+      "levelRequired": 75,
+      "experience": 8255,
+      "notes": "Piscatoris → Aldarin"
+    },
+    {
+      "name": "Lunar Isle coal delivery",
+      "category": "Courier Task",
+      "levelRequired": 76,
+      "experience": 8265,
+      "notes": "Deepfin Point → Lunar Isle"
+    },
+    {
+      "name": "Lunar Isle potion delivery",
+      "category": "Courier Task",
+      "levelRequired": 80,
+      "experience": 11519,
+      "notes": "Aldarin → Lunar Isle"
+    }
+  ],
+  "quests": [],
+  "outfit": null
+}

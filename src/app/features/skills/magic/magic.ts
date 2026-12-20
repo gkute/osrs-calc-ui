@@ -1,12 +1,13 @@
 import { Component, Input, OnInit, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { QuestPanel } from '../../../shared/components/quest-panel/quest-panel';
 import { SkillActionsTable } from '../../../shared/components/skill-actions-table/skill-actions-table';
 import { SkillDataService } from '../../../core/services/skill-data.service';
 import { PlayerStateService } from '../../../core/services/player-state.service';
 
 @Component({
   selector: 'app-magic',
-  imports: [SkillActionsTable, FormsModule],
+  imports: [SkillActionsTable, QuestPanel, FormsModule],
   templateUrl: './magic.html',
   styleUrl: './magic.scss',
 })
@@ -20,19 +21,10 @@ export class Magic implements OnInit {
   readonly playerState = inject(PlayerStateService);
   quests = signal<string[]>([]);
 
-
   ngOnInit(): void {
     this.skillDataService.getSkillQuests('magic').subscribe({
       next: (q) => this.quests.set(q),
       error: () => {},
     });
-  }
-
-  toggleQuest(quest: string): void {
-    this.playerState.toggleQuest(quest);
-  }
-
-  isQuestComplete(quest: string): boolean {
-    return this.playerState.completedQuests().has(quest);
   }
 }

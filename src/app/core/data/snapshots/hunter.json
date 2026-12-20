@@ -1,0 +1,492 @@
+{
+  "skill": "hunter",
+  "actions": [
+    {
+      "name": "Crimson swift",
+      "category": "Bird Snare",
+      "levelRequired": 1,
+      "experience": 34,
+      "members": true,
+      "itemId": 10088
+    },
+    {
+      "name": "Golden warbler",
+      "category": "Bird Snare",
+      "levelRequired": 5,
+      "experience": 47,
+      "members": true,
+      "itemId": 10090
+    },
+    {
+      "name": "Copper longtail",
+      "category": "Bird Snare",
+      "levelRequired": 9,
+      "experience": 61,
+      "members": true,
+      "itemId": 10091
+    },
+    {
+      "name": "Cerulean twitch",
+      "category": "Bird Snare",
+      "levelRequired": 11,
+      "experience": 64.5,
+      "members": true,
+      "itemId": 10089
+    },
+    {
+      "name": "Tropical wagtail",
+      "category": "Bird Snare",
+      "levelRequired": 19,
+      "experience": 95,
+      "members": true,
+      "itemId": 10092
+    },
+    {
+      "name": "Ruby harvest",
+      "category": "Butterfly",
+      "levelRequired": 15,
+      "experience": 24,
+      "members": true,
+      "itemId": 10020
+    },
+    {
+      "name": "Sapphire glacialis",
+      "category": "Butterfly",
+      "levelRequired": 25,
+      "experience": 34,
+      "members": true,
+      "itemId": 10018
+    },
+    {
+      "name": "Snowy knight",
+      "category": "Butterfly",
+      "levelRequired": 35,
+      "experience": 44,
+      "members": true,
+      "itemId": 10016
+    },
+    {
+      "name": "Black warlock",
+      "category": "Butterfly",
+      "levelRequired": 45,
+      "experience": 54,
+      "members": true,
+      "itemId": 10014
+    },
+    {
+      "name": "Sunlight moth",
+      "category": "Butterfly",
+      "levelRequired": 65,
+      "experience": 82,
+      "members": true,
+      "itemId": 28899
+    },
+    {
+      "name": "Moonlight moth",
+      "category": "Butterfly",
+      "levelRequired": 75,
+      "experience": 97,
+      "members": true,
+      "itemId": 28893
+    },
+    {
+      "name": "Ferret",
+      "category": "Box Trap",
+      "levelRequired": 27,
+      "experience": 115,
+      "members": true,
+      "questRequirement": "Eagles' Peak"
+    },
+    {
+      "name": "Grey chinchompa",
+      "category": "Box Trap",
+      "levelRequired": 53,
+      "experience": 198.4,
+      "members": true,
+      "itemId": 10033,
+      "questRequirement": "Eagles' Peak"
+    },
+    {
+      "name": "Red chinchompa",
+      "category": "Box Trap",
+      "levelRequired": 63,
+      "experience": 265,
+      "members": true,
+      "itemId": 10034,
+      "questRequirement": "Eagles' Peak"
+    },
+    {
+      "name": "Black chinchompa",
+      "category": "Box Trap",
+      "levelRequired": 73,
+      "experience": 315,
+      "members": true,
+      "notes": "Wilderness only",
+      "itemId": 11959,
+      "questRequirement": "Eagles' Peak"
+    },
+    {
+      "name": "Carnivorous chinchompa",
+      "category": "Box Trap",
+      "levelRequired": 80,
+      "experience": 360,
+      "members": true,
+      "itemId": 28952,
+      "questRequirement": "Eagles' Peak"
+    },
+    {
+      "name": "Wild kebbit",
+      "category": "Deadfall",
+      "levelRequired": 23,
+      "experience": 128,
+      "members": true
+    },
+    {
+      "name": "Barb-tailed kebbit",
+      "category": "Deadfall",
+      "levelRequired": 33,
+      "experience": 168,
+      "members": true
+    },
+    {
+      "name": "Prickly kebbit",
+      "category": "Deadfall",
+      "levelRequired": 37,
+      "experience": 204,
+      "members": true
+    },
+    {
+      "name": "Sabre-toothed kebbit",
+      "category": "Deadfall",
+      "levelRequired": 51,
+      "experience": 200,
+      "members": true
+    },
+    {
+      "name": "Maniacal monkey",
+      "category": "Deadfall",
+      "levelRequired": 60,
+      "experience": 1000,
+      "members": true,
+      "notes": "Crash Site Cavern; requires greegree + bananas"
+    },
+    {
+      "name": "Swamp lizard",
+      "category": "Net Trap",
+      "levelRequired": 29,
+      "experience": 152,
+      "members": true,
+      "itemId": 10149
+    },
+    {
+      "name": "Orange salamander",
+      "category": "Net Trap",
+      "levelRequired": 47,
+      "experience": 224,
+      "members": true,
+      "itemId": 10146
+    },
+    {
+      "name": "Red salamander",
+      "category": "Net Trap",
+      "levelRequired": 59,
+      "experience": 272,
+      "members": true,
+      "itemId": 10147
+    },
+    {
+      "name": "Black salamander",
+      "category": "Net Trap",
+      "levelRequired": 67,
+      "experience": 319.2,
+      "members": true,
+      "itemId": 10148
+    },
+    {
+      "name": "Tecu salamander",
+      "category": "Net Trap",
+      "levelRequired": 79,
+      "experience": 344,
+      "members": true,
+      "itemId": 28894
+    },
+    {
+      "name": "Polar kebbit",
+      "category": "Tracking",
+      "levelRequired": 1,
+      "experience": 30,
+      "members": true
+    },
+    {
+      "name": "Common kebbit",
+      "category": "Tracking",
+      "levelRequired": 3,
+      "experience": 36,
+      "members": true
+    },
+    {
+      "name": "Feldip weasel",
+      "category": "Tracking",
+      "levelRequired": 7,
+      "experience": 48,
+      "members": true
+    },
+    {
+      "name": "Desert devil",
+      "category": "Tracking",
+      "levelRequired": 13,
+      "experience": 66,
+      "members": true
+    },
+    {
+      "name": "Razor-backed kebbit",
+      "category": "Tracking",
+      "levelRequired": 49,
+      "experience": 348,
+      "members": true
+    },
+    {
+      "name": "Spotted kebbit",
+      "category": "Falconry",
+      "levelRequired": 43,
+      "experience": 104,
+      "members": true
+    },
+    {
+      "name": "Dark kebbit",
+      "category": "Falconry",
+      "levelRequired": 57,
+      "experience": 132,
+      "members": true
+    },
+    {
+      "name": "Dashing kebbit",
+      "category": "Falconry",
+      "levelRequired": 69,
+      "experience": 156,
+      "members": true
+    },
+    {
+      "name": "Spined larupia",
+      "category": "Pitfall",
+      "levelRequired": 31,
+      "experience": 180,
+      "members": true
+    },
+    {
+      "name": "Horned graahk",
+      "category": "Pitfall",
+      "levelRequired": 41,
+      "experience": 240,
+      "members": true
+    },
+    {
+      "name": "Sabre-toothed kyatt",
+      "category": "Pitfall",
+      "levelRequired": 55,
+      "experience": 300,
+      "members": true
+    },
+    {
+      "name": "Baby impling",
+      "category": "Impling",
+      "levelRequired": 17,
+      "experience": 18,
+      "members": true,
+      "itemId": 11238
+    },
+    {
+      "name": "Young impling",
+      "category": "Impling",
+      "levelRequired": 22,
+      "experience": 20,
+      "members": true,
+      "itemId": 11240
+    },
+    {
+      "name": "Gourmet impling",
+      "category": "Impling",
+      "levelRequired": 28,
+      "experience": 22,
+      "members": true,
+      "itemId": 11242
+    },
+    {
+      "name": "Earth impling",
+      "category": "Impling",
+      "levelRequired": 36,
+      "experience": 25,
+      "members": true,
+      "itemId": 11244
+    },
+    {
+      "name": "Essence impling",
+      "category": "Impling",
+      "levelRequired": 42,
+      "experience": 27,
+      "members": true,
+      "itemId": 11246
+    },
+    {
+      "name": "Eclectic impling",
+      "category": "Impling",
+      "levelRequired": 50,
+      "experience": 32,
+      "members": true,
+      "itemId": 11248
+    },
+    {
+      "name": "Nature impling",
+      "category": "Impling",
+      "levelRequired": 58,
+      "experience": 34,
+      "members": true,
+      "itemId": 11250
+    },
+    {
+      "name": "Magpie impling",
+      "category": "Impling",
+      "levelRequired": 65,
+      "experience": 44,
+      "members": true,
+      "itemId": 11252
+    },
+    {
+      "name": "Ninja impling",
+      "category": "Impling",
+      "levelRequired": 74,
+      "experience": 52,
+      "members": true,
+      "itemId": 11254
+    },
+    {
+      "name": "Crystal impling",
+      "category": "Impling",
+      "levelRequired": 80,
+      "experience": 280,
+      "members": true,
+      "itemId": 23640,
+      "questRequirement": "Song of the Elves"
+    },
+    {
+      "name": "Dragon impling",
+      "category": "Impling",
+      "levelRequired": 83,
+      "experience": 65,
+      "members": true,
+      "itemId": 11256
+    },
+    {
+      "name": "Lucky impling",
+      "category": "Impling",
+      "levelRequired": 89,
+      "experience": 380,
+      "members": true,
+      "itemId": 19732
+    },
+    {
+      "name": "Regular birdhouse",
+      "category": "Birdhouse",
+      "levelRequired": 5,
+      "experience": 280,
+      "members": true,
+      "notes": "Passive; 50 min cycle",
+      "itemId": 21512,
+      "questRequirement": "Bone Voyage"
+    },
+    {
+      "name": "Oak birdhouse",
+      "category": "Birdhouse",
+      "levelRequired": 14,
+      "experience": 420,
+      "members": true,
+      "notes": "Passive; 50 min cycle",
+      "itemId": 21515,
+      "questRequirement": "Bone Voyage"
+    },
+    {
+      "name": "Willow birdhouse",
+      "category": "Birdhouse",
+      "levelRequired": 24,
+      "experience": 560,
+      "members": true,
+      "notes": "Passive; 50 min cycle",
+      "itemId": 21518,
+      "questRequirement": "Bone Voyage"
+    },
+    {
+      "name": "Teak birdhouse",
+      "category": "Birdhouse",
+      "levelRequired": 34,
+      "experience": 700,
+      "members": true,
+      "notes": "Passive; 50 min cycle",
+      "itemId": 21521,
+      "questRequirement": "Bone Voyage"
+    },
+    {
+      "name": "Maple birdhouse",
+      "category": "Birdhouse",
+      "levelRequired": 44,
+      "experience": 820,
+      "members": true,
+      "notes": "Passive; 50 min cycle",
+      "itemId": 21524,
+      "questRequirement": "Bone Voyage"
+    },
+    {
+      "name": "Mahogany birdhouse",
+      "category": "Birdhouse",
+      "levelRequired": 49,
+      "experience": 960,
+      "members": true,
+      "notes": "Passive; 50 min cycle",
+      "itemId": 21527,
+      "questRequirement": "Bone Voyage"
+    },
+    {
+      "name": "Yew birdhouse",
+      "category": "Birdhouse",
+      "levelRequired": 59,
+      "experience": 1020,
+      "members": true,
+      "notes": "Passive; 50 min cycle",
+      "itemId": 21530,
+      "questRequirement": "Bone Voyage"
+    },
+    {
+      "name": "Magic birdhouse",
+      "category": "Birdhouse",
+      "levelRequired": 74,
+      "experience": 1140,
+      "members": true,
+      "notes": "Passive; 50 min cycle",
+      "itemId": 21533,
+      "questRequirement": "Bone Voyage"
+    },
+    {
+      "name": "Redwood birdhouse",
+      "category": "Birdhouse",
+      "levelRequired": 89,
+      "experience": 1200,
+      "members": true,
+      "notes": "Passive; 50 min cycle",
+      "itemId": 21536,
+      "questRequirement": "Bone Voyage"
+    },
+    {
+      "name": "Herbiboar",
+      "category": "Special",
+      "levelRequired": 80,
+      "experience": 1950,
+      "members": true,
+      "notes": "Fossil Island; also gives Herblore XP"
+    }
+  ],
+  "quests": [
+    "Eagles' Peak",
+    "Song of the Elves",
+    "Bone Voyage"
+  ],
+  "outfit": null
+}

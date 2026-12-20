@@ -1,0 +1,193 @@
+{
+  "skill": "agility",
+  "actions": [
+    {
+      "name": "Gnome Stronghold course",
+      "category": "Rooftop",
+      "levelRequired": 1,
+      "experience": 86.5,
+      "members": false,
+      "notes": "Marks of grace"
+    },
+    {
+      "name": "Draynor Village rooftop",
+      "category": "Rooftop",
+      "levelRequired": 10,
+      "experience": 120,
+      "members": true,
+      "notes": "Marks of grace"
+    },
+    {
+      "name": "Al Kharid rooftop",
+      "category": "Rooftop",
+      "levelRequired": 20,
+      "experience": 180,
+      "members": true,
+      "notes": "Marks of grace"
+    },
+    {
+      "name": "Varrock rooftop",
+      "category": "Rooftop",
+      "levelRequired": 30,
+      "experience": 238,
+      "members": true,
+      "notes": "Marks of grace"
+    },
+    {
+      "name": "Canifis rooftop",
+      "category": "Rooftop",
+      "levelRequired": 40,
+      "experience": 240,
+      "members": true,
+      "notes": "Marks of grace"
+    },
+    {
+      "name": "Falador rooftop",
+      "category": "Rooftop",
+      "levelRequired": 50,
+      "experience": 440,
+      "members": true,
+      "notes": "Marks of grace"
+    },
+    {
+      "name": "Seers' Village rooftop",
+      "category": "Rooftop",
+      "levelRequired": 60,
+      "experience": 570,
+      "members": true,
+      "notes": "Marks of grace; Kandarin hard diary = 20% more marks"
+    },
+    {
+      "name": "Pollnivneach rooftop",
+      "category": "Rooftop",
+      "levelRequired": 70,
+      "experience": 890,
+      "members": true,
+      "notes": "Marks of grace"
+    },
+    {
+      "name": "Rellekka rooftop",
+      "category": "Rooftop",
+      "levelRequired": 80,
+      "experience": 780,
+      "members": true,
+      "notes": "Marks of grace"
+    },
+    {
+      "name": "Ardougne rooftop",
+      "category": "Rooftop",
+      "levelRequired": 90,
+      "experience": 793,
+      "members": true,
+      "notes": "Marks of grace; best at 90+"
+    },
+    {
+      "name": "Barbarian Outpost course",
+      "category": "Course",
+      "levelRequired": 35,
+      "experience": 153.2,
+      "members": true
+    },
+    {
+      "name": "Ape Atoll course",
+      "category": "Course",
+      "levelRequired": 48,
+      "experience": 580,
+      "members": true,
+      "notes": "Requires greegree"
+    },
+    {
+      "name": "Wilderness course",
+      "category": "Course",
+      "levelRequired": 52,
+      "experience": 571.4,
+      "members": true,
+      "notes": "Wilderness; skull sceptre parts"
+    },
+    {
+      "name": "Werewolf course",
+      "category": "Course",
+      "levelRequired": 60,
+      "experience": 730,
+      "members": true
+    },
+    {
+      "name": "Dorgesh-Kaan course",
+      "category": "Course",
+      "levelRequired": 70,
+      "experience": 2750,
+      "members": true,
+      "notes": "Per lap avg; slower completion"
+    },
+    {
+      "name": "Prifddinas course",
+      "category": "Course",
+      "levelRequired": 75,
+      "experience": 1340,
+      "members": true,
+      "notes": "Crystal shards; high XP",
+      "questRequirement": "Song of the Elves"
+    },
+    {
+      "name": "Shayzien Advanced course",
+      "category": "Course",
+      "levelRequired": 45,
+      "experience": 508,
+      "members": true
+    },
+    {
+      "name": "Colossal Wyrm course",
+      "category": "Course",
+      "levelRequired": 50,
+      "experience": 600,
+      "members": true,
+      "notes": "Cam Torum"
+    },
+    {
+      "name": "Hallowed Sepulchre (Floor 1)",
+      "category": "Hallowed Sepulchre",
+      "levelRequired": 52,
+      "experience": 575,
+      "members": true,
+      "questRequirement": "Sins of the Father"
+    },
+    {
+      "name": "Hallowed Sepulchre (Floor 2)",
+      "category": "Hallowed Sepulchre",
+      "levelRequired": 62,
+      "experience": 2200,
+      "members": true,
+      "questRequirement": "Sins of the Father"
+    },
+    {
+      "name": "Hallowed Sepulchre (Floor 3)",
+      "category": "Hallowed Sepulchre",
+      "levelRequired": 72,
+      "experience": 4600,
+      "members": true,
+      "questRequirement": "Sins of the Father"
+    },
+    {
+      "name": "Hallowed Sepulchre (Floor 4)",
+      "category": "Hallowed Sepulchre",
+      "levelRequired": 82,
+      "experience": 7800,
+      "members": true,
+      "questRequirement": "Sins of the Father"
+    },
+    {
+      "name": "Hallowed Sepulchre (Floor 5)",
+      "category": "Hallowed Sepulchre",
+      "levelRequired": 92,
+      "experience": 13200,
+      "members": true,
+      "notes": "Best Agility XP/hr in the game",
+      "questRequirement": "Sins of the Father"
+    }
+  ],
+  "quests": [
+    "Song of the Elves",
+    "Sins of the Father"
+  ],
+  "outfit": null
+}

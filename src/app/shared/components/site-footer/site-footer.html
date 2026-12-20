@@ -1,0 +1,60 @@
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <nav class="site-footer__columns" aria-label="Footer">
+      <section
+        class="site-footer__column site-footer__column--wide"
+        aria-labelledby="footer-calculators"
+      >
+        <h2 id="footer-calculators" class="site-footer__heading">Skill calculators</h2>
+        <ul class="site-footer__list site-footer__list--grid">
+          @for (calculator of calculators; track calculator.path) {
+            <li>
+              <a [routerLink]="calculator.path">{{ calculator.label }}</a>
+            </li>
+          }
+        </ul>
+        <p class="site-footer__more"><a routerLink="/skills">All calculators</a></p>
+      </section>
+
+      <section class="site-footer__column" aria-labelledby="footer-guides">
+        <h2 id="footer-guides" class="site-footer__heading">Guides</h2>
+        <ul class="site-footer__list">
+          @for (guide of guides; track guide.path) {
+            <li>
+              <a [routerLink]="guide.path">{{ guide.label }}</a>
+            </li>
+          }
+          <li><a routerLink="/guides">All guides</a></li>
+        </ul>
+      </section>
+
+      <section class="site-footer__column" aria-labelledby="footer-site">
+        <h2 id="footer-site" class="site-footer__heading">Site</h2>
+        <ul class="site-footer__list">
+          @for (link of siteLinks; track link.path) {
+            <li>
+              <a [routerLink]="link.path">{{ link.label }}</a>
+            </li>
+          }
+          <li><a routerLink="/xp-calculator">XP calculator</a></li>
+        </ul>
+      </section>
+    </nav>
+
+    <div class="site-footer__legal">
+      <p>
+        Old School RuneScape is a trademark of Jagex Ltd. This is a fan-made tool, not affiliated
+        with or endorsed by Jagex.
+      </p>
+      <p>
+        Hiscores come from the official Old School RuneScape hiscores, prices from the OSRS Wiki
+        real-time prices API, and skill icons from the OSRS Wiki. Item icons are the official Grand
+        Exchange sprites.
+      </p>
+      <p class="site-footer__meta">
+        Data updated <time [attr.datetime]="dataUpdatedIso">{{ dataUpdated }}</time> &middot;
+        Version {{ version }}
+      </p>
+    </div>
+  </div>
+</footer>

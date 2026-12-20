@@ -1,32 +1,8 @@
-<div class="page" [class]="themeClass">
-  <header class="top-bar">
-    <span class="app-title">OSRS Calc Tool</span>
-    <button class="settings-btn" (click)="toggleSettings()" title="Settings">⚙</button>
-  </header>
-
-  @if (showSettings()) {
-    <div class="settings-overlay" (click)="toggleSettings()"></div>
-    <div class="settings-panel">
-      <h3>Settings</h3>
-      <label>Theme</label>
-      <select [(ngModel)]="selectedTheme">
-        <option value="system">System Default</option>
-        <option value="light">Light</option>
-        <option value="dark">Dark</option>
-      </select>
-      <button class="close-btn" (click)="toggleSettings()">Close</button>
-    </div>
-  }
-
-  <app-navbar />
-  <app-ad-banner [adSlot]="headerAdSlot" adFormat="horizontal" />
-
-  <main>
-    <article class="content">
-      <router-outlet />
-    </article>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="shell">
+  <app-site-header />
+  <main id="main" class="shell__main" tabindex="-1">
+    <router-outlet />
   </main>
-
-  <app-ad-banner [adSlot]="footerAdSlot" adFormat="horizontal" />
-  <footer class="app-footer">v{{ version }}</footer>
+  <app-site-footer />
 </div>

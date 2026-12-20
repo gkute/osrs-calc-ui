@@ -1,0 +1,162 @@
+{
+  "skill": "woodcutting",
+  "actions": [
+    {
+      "name": "Logs",
+      "category": "Tree",
+      "levelRequired": 1,
+      "experience": 25,
+      "members": false,
+      "itemId": 1511
+    },
+    {
+      "name": "Achey tree logs",
+      "category": "Tree",
+      "levelRequired": 1,
+      "experience": 25,
+      "members": true,
+      "notes": "Feldip Hills",
+      "itemId": 2862
+    },
+    {
+      "name": "Oak logs",
+      "category": "Tree",
+      "levelRequired": 15,
+      "experience": 37.5,
+      "members": false,
+      "itemId": 1521
+    },
+    {
+      "name": "Willow logs",
+      "category": "Tree",
+      "levelRequired": 30,
+      "experience": 67.5,
+      "members": false,
+      "itemId": 1519
+    },
+    {
+      "name": "Teak logs",
+      "category": "Tree",
+      "levelRequired": 35,
+      "experience": 85,
+      "members": true,
+      "itemId": 6333
+    },
+    {
+      "name": "Maple logs",
+      "category": "Tree",
+      "levelRequired": 45,
+      "experience": 100,
+      "members": false,
+      "itemId": 1517
+    },
+    {
+      "name": "Bark",
+      "category": "Tree",
+      "levelRequired": 45,
+      "experience": 82.5,
+      "members": true,
+      "notes": "Hollow trees; Canifis swamp",
+      "itemId": 3239
+    },
+    {
+      "name": "Mahogany logs",
+      "category": "Tree",
+      "levelRequired": 50,
+      "experience": 125,
+      "members": true,
+      "itemId": 6332
+    },
+    {
+      "name": "Arctic pine logs",
+      "category": "Tree",
+      "levelRequired": 54,
+      "experience": 140.2,
+      "members": true,
+      "notes": "Neitiznot",
+      "itemId": 10810
+    },
+    {
+      "name": "Yew logs",
+      "category": "Tree",
+      "levelRequired": 60,
+      "experience": 175,
+      "members": false,
+      "itemId": 1515
+    },
+    {
+      "name": "Blisterwood logs",
+      "category": "Tree",
+      "levelRequired": 62,
+      "experience": 76,
+      "members": true,
+      "notes": "Darkmeyer; Sins of the Father",
+      "itemId": 19467
+    },
+    {
+      "name": "Magic logs",
+      "category": "Tree",
+      "levelRequired": 75,
+      "experience": 250,
+      "members": true,
+      "itemId": 1513
+    },
+    {
+      "name": "Redwood logs",
+      "category": "Tree",
+      "levelRequired": 90,
+      "experience": 380,
+      "members": true,
+      "notes": "Woodcutting Guild",
+      "itemId": 19669
+    },
+    {
+      "name": "Juniper logs",
+      "category": "Special",
+      "levelRequired": 42,
+      "experience": 35,
+      "members": true,
+      "notes": "Hosidius; for juniper charcoal",
+      "itemId": 13355
+    },
+    {
+      "name": "Sulliuscep",
+      "category": "Special",
+      "levelRequired": 65,
+      "experience": 127,
+      "members": true,
+      "notes": "Fossil Island mushroom forest; no tradeable log"
+    },
+    {
+      "name": "Driftwood",
+      "category": "Sailing",
+      "levelRequired": 1,
+      "experience": 1,
+      "members": true,
+      "notes": "Sailing content"
+    }
+  ],
+  "quests": [],
+  "outfit": {
+    "outfitName": "Lumberjack",
+    "pieces": [
+      {
+        "name": "Lumberjack hat",
+        "bonusPercent": 0.4
+      },
+      {
+        "name": "Lumberjack top",
+        "bonusPercent": 0.8
+      },
+      {
+        "name": "Lumberjack legs",
+        "bonusPercent": 0.6
+      },
+      {
+        "name": "Lumberjack boots",
+        "bonusPercent": 0.2
+      }
+    ],
+    "fullSetBonusPercent": 0.5
+  }
+}

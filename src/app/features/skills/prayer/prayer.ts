@@ -1,12 +1,13 @@
-import { Component, Input, OnInit, inject, signal } from '@angular/core';
+import { Component, Input, OnInit, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { Icon } from '../../../shared/components/icon/icon';
 import { SkillActionsTable } from '../../../shared/components/skill-actions-table/skill-actions-table';
 import { SkillDataService } from '../../../core/services/skill-data.service';
 import { PrayerBonus } from '../../../core/models/osrs.models';
 
 @Component({
   selector: 'app-prayer',
-  imports: [SkillActionsTable, FormsModule],
+  imports: [SkillActionsTable, FormsModule, Icon],
   templateUrl: './prayer.html',
   styleUrl: './prayer.scss',
 })
@@ -19,8 +20,17 @@ export class Prayer implements OnInit {
   private readonly skillDataService = inject(SkillDataService);
 
   prayerBonuses = signal<PrayerBonus[]>([]);
-  selectedBonusMultiplier = signal(1.0);
-  showBonuses = true;
+  /** The option the visitor picked; options can share a multiplier, so the option itself is kept. */
+  private readonly pickedBonus = signal<PrayerBonus | null>(null);
+  /** The picked option, or, before any pick, the option that applies no bonus. */
+  readonly selectedBonus = computed(
+    () => this.pickedBonus() ?? this.prayerBonuses().find((b) => b.multiplier === 1) ?? null,
+  );
+  readonly selectedBonusMultiplier = computed(() => this.selectedBonus()?.multiplier ?? 1);
+
+  selectBonus(bonus: PrayerBonus): void {
+    this.pickedBonus.set(bonus);
+  }
 
   ngOnInit(): void {
     this.skillDataService.getPrayerBonuses().subscribe({
